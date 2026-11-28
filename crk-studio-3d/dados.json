@@ -1,6 +1,6 @@
 {
   "cliente": "CRK Studio 3D",
-  "atualizadoEm": "2026-11-27",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "id": "i20",
@@ -316,28 +316,6 @@
       ],
       "prioridade": "media",
       "ordem": 11
-    },
-    {
-      "id": "c38",
-      "etapa": "aprovado",
-      "numero": 38,
-      "pagina": "41785198-8c4e-8152-b495-f4159cfbc5e6",
-      "titulo": "Jardim Maze",
-      "formato": "Carrossel [Galeria]",
-      "funcao": "Atrair",
-      "blocos": [
-        {
-          "t": "Legenda",
-          "x": "Você apresenta seus projetos com render nessa qualidade?\nFim de ano chegando, todo mundo querendo o projeto pra ontem, e o cliente só decide quando consegue enxergar o resultado: a luz, os materiais, cada planta no lugar certo.\nÉ esse nível de imagem que faz o olho dele brilhar e o projeto virar um \"sim\", sem idas e vindas. Se falta tempo ou ferramenta para chegar nele, você desenvolve o projeto e eu cuido da representação 3D.\nClique no link da bio e me chame no WhatsApp.\nRenderização: CRK Studio 3D."
-        }
-      ],
-      "prioridade": "altissima",
-      "publicacao": "2026-11-28T12:00:00-03:00",
-      "link": {
-        "t": "Abrir no Drive",
-        "u": "https://drive.google.com/drive/folders/1QC45hB8XHoRV8FwbrueH1cX9rMOQerC2"
-      },
-      "ordem": 20
     },
     {
       "id": "c39",
