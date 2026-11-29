@@ -1,6 +1,6 @@
 {
   "cliente": "Liliane Amarante",
-  "atualizadoEm": "2026-11-27",
+  "atualizadoEm": "2026-11-29",
   "itens": [
     {
       "id": "i10",
@@ -681,27 +681,6 @@
       },
       "pagina": "41085198-8c4e-8059-8c48-fb03689d0fdb",
       "publicacao": "2026-12-02T23:59:00-03:00"
-    },
-    {
-      "id": "a65",
-      "etapa": "aprovado",
-      "numero": 65,
-      "titulo": "Que composição é essa? Projeto Haras: buganvília, capim-do-texas e aço corten",
-      "formato": "Reels/composições",
-      "funcao": "Atrair",
-      "blocos": [
-        {
-          "t": "Legenda",
-          "x": "🌿 Que composição é essa?\nAqui temos a Bouganville florida ao fundo, que foi transplantada de outra propriedade do cliente, uma forração de lavandas e um maciço de capim-do-Texas com as plumas se movendo no vento.\n\nA flor traz a cor. O maciço de capins traz leveza e movimento. A forração de lavandas fecha o canteiro e dá acabamento ao conjunto.\n\nCada planta ocupa uma altura e uma textura diferente. É isso que faz a composição parecer natural, mas com intenção.\n\n#paisagismo #composicaopaisagistica #capimdotexas #buganvilia #lavanda #jardim"
-        }
-      ],
-      "midia": {
-        "tipo": "video",
-        "arquivo": "videos/ideia-65-composicao-haras.mp4",
-        "poster": "img/c65-poster.jpg"
-      },
-      "pagina": "41085198-8c4e-8079-ace8-ff62a488663b",
-      "publicacao": "2026-11-28T23:59:00-03:00"
     },
     {
       "id": "a5",
