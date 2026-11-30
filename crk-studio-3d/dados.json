@@ -1,6 +1,6 @@
 {
   "cliente": "CRK Studio 3D",
-  "atualizadoEm": "2026-11-28",
+  "atualizadoEm": "2026-11-30",
   "itens": [
     {
       "id": "i20",
@@ -316,28 +316,6 @@
       ],
       "prioridade": "media",
       "ordem": 11
-    },
-    {
-      "id": "c39",
-      "etapa": "aprovado",
-      "numero": 39,
-      "pagina": "41785198-8c4e-8130-9d1c-cff68549c230",
-      "titulo": "Jardim Maze | imagens noturnas",
-      "formato": "Carrossel [Galeria]",
-      "funcao": "Atrair",
-      "blocos": [
-        {
-          "t": "Legenda",
-          "x": "Seu cliente consegue enxergar a iluminação do projeto com essa qualidade antes de aprovar?\nFim de ano, todo mundo com pressa, e a luz é justamente o que mais costuma ficar em dúvida no papel. Um render que mostra a luz, os materiais e o clima do espaço depois que escurece tira a dúvida e acelera a decisão.\nSe você precisa desse nível de imagem e não tem tempo de produzir, eu cuido da representação 3D.\nClique no link da bio e me chame no WhatsApp.\nRenderização: CRK Studio 3D."
-        }
-      ],
-      "prioridade": "alta",
-      "publicacao": "2026-11-30T12:00:00-03:00",
-      "link": {
-        "t": "Abrir no Drive",
-        "u": "https://drive.google.com/drive/folders/1gk9SBhdZc058aipHkJ4LTxpcGrPgnGFx"
-      },
-      "ordem": 21
     },
     {
       "id": "c44",
