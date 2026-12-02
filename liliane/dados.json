@@ -1,421 +1,1044 @@
 {
-  "cliente": "Liliane Amarante",
-  "atualizadoEm": "2026-12-01",
-  "itens": [
+ "cliente": "Liliane Amarante",
+ "atualizadoEm": "2026-12-02",
+ "itens": [
+  {
+   "id": "i14-v2",
+   "etapa": "ideia",
+   "numero": 14,
+   "titulo": "O jardim nasce na imaginação, vira projeto e então se materializa",
+   "formato": "Stories [Bastidor]",
+   "funcao": "Qualificar",
+   "blocos": [
     {
-      "id": "i14",
-      "etapa": "ideia",
-      "numero": 14,
-      "titulo": "Antes do jardim existir, o projeto nasce na mesa",
-      "formato": "Stories [Bastidor]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Por que esta ideia",
-          "x": "Quem acompanha e está avaliando contratar não vê o que acontece antes da obra. Mostra como a Liliane pensa e decide (mesa, croqui, tela) e ajuda o seguidor a avaliar se esse método combina com ele. A caixinha final revela em que momento o seguidor está."
-        },
-        {
-          "t": "Gancho",
-          "x": "\"Antes de ter jardim, tem isto aqui.\""
-        },
-        {
-          "t": "Como executar",
-          "x": "4 ou 5 stories no mesmo dia: mesa com croqui, tela com o desenho, amostras ou plantas escolhidas e uma frase curta sobre o que ela decide ali. O último é uma Caixinha: \"Em que etapa está o seu jardim? Ainda sonhando, com terreno, ou já com projeto?\""
-        },
-        {
-          "t": "O que precisamos da Liliane",
-          "x": "3 a 5 fotos ou vídeos curtos dela trabalhando em um projeto (sem dados do cliente) e uma frase sobre o que está decidindo naquele momento."
-        }
-      ],
-      "pagina": "40785198-8c4e-81d9-876c-f0ce01fe149b"
+     "t": "Dor da persona",
+     "x": "quem acompanha a Liliane e está avaliando contratar só vê o jardim pronto e não entende de onde ele vem. Sem ver o caminho (ideia, projeto, execução), não consegue julgar se o jeito dela de trabalhar combina com o que procura."
     },
     {
-      "id": "r16-v2",
-      "etapa": "roteiro",
-      "numero": 16,
-      "titulo": "Varanda, quintal, piscina ou fachada: cada espaço pede um olhar",
-      "formato": "Stories [Vitrine]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Formato",
-          "x": "5 stories no mesmo dia: quatro vitrines com foto real de projeto (uma por tipo de espaço) e uma Caixinha no final. Resposta à sua dúvida: você não precisa gravar voz. São só fotos e texto na tela. Os projetos são fotos reais suas que já estão no Drive (uma varanda, um quintal, uma área de piscina e uma fachada); a Flora Digital escolhe e você valida a seleção antes de publicar. A figurinha da Caixinha é colocada manualmente."
-        },
-        {
-          "t": "Story 1 (abertura)",
-          "x": "Texto na tela: Cada espaço da casa pede uma pergunta diferente.\nImagem: vista geral de um projeto da Liliane."
-        },
-        {
-          "t": "Story 2 (varanda)",
-          "x": "Texto na tela: Varanda: em que momentos do dia você quer estar aqui?"
-        },
-        {
-          "t": "Story 3 (quintal)",
-          "x": "Texto na tela: Quintal: quem vai usar este espaço, e para quê?"
-        },
-        {
-          "t": "Story 4 (piscina e fachada)",
-          "x": "Corte 1: Piscina: o que você quer ver, sentir e ter de privacidade ao redor?\nCorte 2: Fachada: que impressão você quer que a casa dê a quem chega?"
-        },
-        {
-          "t": "Story 5 (caixinha)",
-          "x": "Texto na tela: Qual é o seu espaço e o que te incomoda nele?\nFigurinha: Caixinha de perguntas."
-        },
-        {
-          "t": "Para a Liliane validar",
-          "x": "Confirme as 4 perguntas dos stories 2 a 4 ou troque por frases suas. Sem gravação de voz. Depois de publicado, você responde as caixinhas."
-        }
-      ],
-      "pagina": "40785198-8c4e-81cc-89c3-e56f488ffb5a"
+     "t": "Função e por quê",
+     "x": "Qualificar. Conta o processo com as palavras da própria Liliane: o jardim nasce na imaginação, se transforma em projeto e então se materializa na execução. O seguidor se reconhece em uma das três etapas, e a caixinha final revela em que momento ele está."
     },
     {
-      "id": "k59",
-      "etapa": "captacao",
-      "numero": 59,
-      "titulo": "Tem criança ou pet em casa? O que pensar antes de escolher as plantas",
-      "formato": "Reels [Tela dupla]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto. Quando a família tem criança ou animal de estimação, o jardim precisa funcionar de outro jeito. Eu começo pelo uso: onde as crianças vão correr e brincar, por onde o pet vai circular e onde fica o canto de descanso. Só depois eu escolho as plantas, com critério para cada área, pensando em quem vai estar ali todos os dias. Assim o espaço fica bonito e continua fazendo sentido para a vida da família. Salva este vídeo e me conta nos comentários: quem usa o seu jardim, crianças, pets ou os dois?"
-        },
-        {
-          "t": "Legenda",
-          "x": "Quando a casa tem criança ou pet, o jardim precisa ser pensado de outro jeito. 🌿\n\nAntes de escolher as plantas, eu observo como a família vive: onde as crianças brincam, por onde o pet circula, onde ficam os momentos de descanso. É a partir desse uso que organizo o espaço e escolho a vegetação de cada área.\n\nPorque um jardim não precisa apenas combinar com a casa. Ele precisa funcionar para quem vive nele todos os dias.\n\nQuem usa o seu jardim: crianças, pets ou os dois? Conta aqui nos comentários.\n\nSe quiser conversar sobre o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação sua (de 30 s a 1 min, sem cenário especial) falando a narração. Se quiser citar plantas a evitar ou cuidados específicos, você mesma diz quais; a narração não cita espécies.\nOpcional: fotos ou vídeos de jardins de projeto em que crianças ou pets usam o espaço (com autorização do cliente). Se não tiver, o design cria."
-        }
-      ],
-      "pagina": "40785198-8c4e-819e-830f-d5a41c8fb366",
-      "prioridade": "alta",
-      "pastaMaterial": ""
+     "t": "Por que abordar",
+     "x": "stories chegam a quem já segue, então servem para aprofundar a relação e aquecer quem pode contratar. Os bastidores publicados até agora são de obra e implantação; o caminho completo, da imaginação à execução, ainda não apareceu. Ela pediu para trocar a frase de chamada e esta é a visão dela do próprio processo."
     },
     {
-      "id": "k09",
-      "etapa": "captacao",
-      "numero": 9,
-      "titulo": "Já tenho plantas no terreno. Dá para aproveitar no projeto?",
-      "formato": "Reels [Misto]",
-      "funcao": "Qualificar",
-      "prioridade": "altissima",
-      "blocos": [
-        {
-          "t": "O que é",
-          "x": "Reels de cerca de 1 minuto: você falando na implantação do projeto Beira-Mar, com as plantas que já existiam ao fundo."
-        },
-        {
-          "t": "Narração (texto corrido)",
-          "copiar": "narração",
-          "x": "Se o seu terreno já tem plantas, elas podem entrar no projeto. Ou não. Estou aqui na implantação do projeto Beira-Mar, uma intervenção bem grande, num terreno que já tinha muitas plantas. Então, o que eu analiso? Primeiro, a saúde de cada planta. Depois, a arquitetura dela de forma geral: o porte, a forma e o volume que ocupa. Também olho o lugar onde está, para ver se não vai atrapalhar o uso do espaço nem o que será construído. E, principalmente, se combina com a proposta do projeto. Quando faz sentido, a planta fica e ganha um novo papel no jardim. Quando não faz, buscamos outra solução. Quer saber o que cabe no seu terreno? Fale comigo pelo WhatsApp. Link na bio."
-        },
-        {
-          "t": "Direção de gravação",
-          "x": "Grave na própria implantação do Beira-Mar, na vertical, com você da cintura para cima e as plantas que já existiam ao fundo; aponte para elas enquanto fala. Prefira luz natural, de manhã ou no fim da tarde, com o celular firme. Fale com calma, em frases curtas; pode repetir à vontade. Depois filme alguns takes curtos das plantas e da obra, sem placa, endereço ou rosto de cliente."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "40785198-8c4e-8125-bd0e-f624d96adbad"
+     "t": "Gancho",
+     "x": "\"O jardim nasce na imaginação.\" (primeiro story, com croqui ou mesa em primeiro plano; os seguintes: \"Vira projeto.\" e \"Então se materializa na execução.\")"
     },
     {
-      "id": "k48",
-      "etapa": "captacao",
-      "numero": 48,
-      "titulo": "Vocês fazem apenas o projeto ou também executam?",
-      "formato": "Reels [Selfie]",
-      "funcao": "Converter",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você tem vontade de fazer um projeto de paisagismo, mas está pensando: \"Depois vou ter que correr atrás de tudo sozinho\"..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa é uma preocupação muito comum. E ela faz muita gente adiar o sonho de transformar o jardim.\nAqui você pode contratar apenas o projeto. Depois, fica totalmente livre para executar com quem preferir. Mas, se desejar, também pode contar com a nossa equipe para realizar a implantação do projeto que desenvolvemos. Assim conseguimos acompanhar cada detalhe para que tudo aconteça exatamente como foi planejado.\nSe essa também era uma dúvida sua, me chama no WhatsApp. Vou explicar como funciona todo esse processo."
-        },
-        {
-          "t": "Legenda",
-          "x": "Uma dúvida muito comum é se fazemos apenas o projeto ou também a implantação.\n\nVocê pode contratar somente o projeto e executar com a equipe da sua preferência.\n\nMas também pode contar conosco para implantar o projeto que desenvolvemos.\n\n🌿 O mais importante é que você tenha liberdade para escolher o que faz mais sentido para a sua realidade."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane apoiada em uma bancada, segurando uma planta pequena em um vaso, falando o roteiro para a câmera.\nOpcional: fotos de uma implantação em andamento da equipe do Paulo, para imagem de apoio. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-80ff-b453-d4f2e759a8f7"
-    },
-    {
-      "id": "k41",
-      "etapa": "captacao",
-      "numero": 41,
-      "titulo": "Quanto custa um projeto de paisagismo?",
-      "formato": "Reels [Selfie]",
-      "funcao": "Converter",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você já deixou de pedir um orçamento porque imaginou que um projeto de paisagismo seria caro demais..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Você não está sozinho. Essa é uma das maiores barreiras que impedem muitas pessoas de dar o primeiro passo.\nO investimento varia porque cada projeto é diferente. Antes de falar em valores, eu preciso entender o espaço, a rotina da sua família e aquilo que vocês desejam viver nesse jardim. Só assim consigo apresentar uma proposta que realmente faça sentido.\nSe essa também é a sua dúvida, me chama no WhatsApp pelo link da bio. Conversar não tem custo e pode ser o começo da transformação do seu espaço."
-        },
-        {
-          "t": "Legenda",
-          "x": "Uma das perguntas mais comuns é sobre o valor de um projeto paisagístico.\n\nMas antes de falar em números, eu preciso entender o que você espera para esse espaço.\n\nCada jardim é único.\n\nCada família vive de um jeito.\n\nE cada projeto é desenvolvido para essa realidade.\n\n🌿 O primeiro passo é uma conversa."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane sentada tomando um café, em ambiente tranquilo, falando o roteiro para a câmera.\nOpcional: plano de detalhe da xícara e do ambiente; foto de um projeto como imagem de apoio. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-8003-af80-ed41d963f27b"
-    },
-    {
-      "id": "k49",
-      "etapa": "captacao",
-      "numero": 49,
-      "titulo": "Vocês pegam projeto para executar?",
-      "formato": "Reels [Misto]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você já tem um projeto de paisagismo pronto e está procurando apenas alguém para executar... deixa eu esclarecer uma dúvida importante."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa pergunta aparece com bastante frequência.\nA nossa implantação é realizada nos projetos que nós mesmos desenvolvemos. Isso acontece porque acompanhamos todo o processo desde o planejamento até a execução, garantindo que cada detalhe seja fiel ao que foi pensado. Se o seu objetivo hoje é desenvolver um projeto para o seu espaço, vou ter o maior prazer em ajudar.\nSe você quer entender como funciona esse processo, me chama no WhatsApp pelo link da bio."
-        },
-        {
-          "t": "Legenda",
-          "x": "A implantação faz parte do nosso processo de trabalho, mas ela está diretamente ligada aos projetos que desenvolvemos.\n\nIsso nos permite acompanhar cada etapa da execução e garantir que o resultado final seja fiel ao planejamento.\n\n🌿 Um bom projeto merece uma implantação feita com o mesmo cuidado com que foi pensado."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane folheando um projeto impresso sobre uma mesa e depois falando para a câmera.\nOpcional: detalhe das páginas do projeto (sem dados de cliente). Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-80ff-a68d-cedc7da29251"
-    },
-    {
-      "id": "k55",
-      "etapa": "captacao",
-      "numero": 55,
-      "titulo": "Preciso fazer um projeto completo?",
-      "formato": "Reels [Selfie]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você quer melhorar o seu jardim, mas fica pensando se realmente precisa investir em um projeto completo... esse vídeo é para você."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa dúvida aparece muito nas primeiras conversas. E eu sempre digo a mesma coisa: nem todo mundo precisa começar da mesma forma.\nAntes de falar sobre projeto, eu gosto de entender como você pretende viver esse espaço. Às vezes uma consultoria resolve. Em outros casos, um projeto completo é o que vai trazer mais segurança e aproveitar melhor todo o potencial do terreno. O importante é encontrar a solução que faz sentido para você, e não vender um serviço maior do que você precisa.\nSe você também tem essa dúvida, me chama no WhatsApp pelo link da bio. Vamos entender juntos qual é o melhor caminho para o seu jardim."
-        },
-        {
-          "t": "Legenda",
-          "x": "Quando alguém entra em contato comigo, uma das primeiras perguntas costuma ser:\n\n\"Será que eu preciso fazer um projeto completo?\"\n\nE a resposta é: depende.\n\nCada cliente tem uma necessidade diferente.\n\nAntes de indicar qualquer serviço, eu gosto de entender o espaço, a rotina da família e o objetivo daquele jardim.\n\n🌿 O melhor projeto não é o maior.\n\nÉ aquele que resolve a necessidade de quem vai viver esse espaço."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane sentada com uma cuia de chimarrão, falando para a câmera como se conversasse com um cliente.\nOpcional: foto de um projeto e de um jardim simples, para imagens de apoio. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-801a-a389-cb20a7c2605b"
-    },
-    {
-      "id": "k50",
-      "etapa": "captacao",
-      "numero": 50,
-      "titulo": "Você atende outras cidades?",
-      "formato": "Reels [Misto]",
-      "funcao": "Converter",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você acompanha meu trabalho, mas mora em outra cidade e pensa que eu só atendo Sapiranga..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa dúvida chega com bastante frequência. Muita gente deixa de entrar em contato por acreditar que estou muito longe.\nAlém de Sapiranga, também desenvolvo projetos para outras cidades da região. Se você mora dentro desse raio de atendimento, vale a pena conversar. Às vezes, a distância que você imaginava nem existe.\nMe chama no WhatsApp pelo link da bio e me conta de qual cidade você é. Vamos conversar sobre o seu projeto."
-        },
-        {
-          "t": "Legenda",
-          "x": "Recebo muitas mensagens de pessoas perguntando se atendo apenas Sapiranga.\n\nA resposta é não.\n\nTambém desenvolvo projetos para diversas cidades da região, sempre avaliando a melhor forma de acompanhar cada etapa do trabalho.\n\n🌿 Se você mora por perto e sonha em transformar o seu jardim, entre em contato. Vai ser um prazer conhecer o seu espaço."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane em pé, ao lado do carro, falando o roteiro para a câmera.\nOpcional: a lista de cidades que ela atende, para o design montar o mapa. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-8044-8ac9-e3768e851b1e"
-    },
-    {
-      "id": "k51",
-      "etapa": "captacao",
-      "numero": 51,
-      "titulo": "É possível fazer o jardim por etapas?",
-      "formato": "Reels [Misto]",
-      "funcao": "Converter",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você sonha em transformar o seu jardim, mas acha que precisa fazer tudo de uma vez..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa é uma crença muito comum. E ela faz muita gente adiar um sonho por anos.\nQuando existe um bom projeto, é possível planejar a implantação por etapas. Assim você investe conforme o seu momento, mas já sabe exatamente onde quer chegar. O mais importante é começar com um planejamento bem feito.\nSe você quer entender como isso funciona no seu caso, me chama no WhatsApp pelo link da bio. Vou ter o maior prazer em conversar sobre o seu projeto."
-        },
-        {
-          "t": "Legenda",
-          "x": "Nem sempre é preciso implantar todo o jardim de uma única vez.\n\nUm bom projeto permite organizar a execução por etapas, respeitando as prioridades da família.\n\nAssim, cada nova fase já faz parte de um planejamento maior, evitando retrabalhos e garantindo um resultado harmônico.\n\n🌿 O importante não é fazer tudo hoje.\n\nÉ começar da maneira certa."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane caminhando pelo jardim e parando perto de um canteiro, falando para a câmera.\nOpcional: fotos de um jardim em fases diferentes de implantação. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-8034-8b6d-e551405dd5bf"
-    },
-    {
-      "id": "k53",
-      "etapa": "captacao",
-      "numero": 53,
-      "titulo": "Quanto tempo leva um projeto?",
-      "formato": "Reels [Selfie]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você está pensando em fazer um projeto de paisagismo, mas fica se perguntando quanto tempo isso vai levar..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa é uma dúvida muito comum. E a resposta depende de cada projeto.\nCada jardim tem uma história, um terreno e uma família diferente. Antes de qualquer desenho existe uma etapa de conhecer o espaço, entender a rotina, desenvolver as soluções, fazer os ajustes e apresentar o projeto. Tudo isso faz parte de um processo pensado para que o resultado funcione na prática e continue fazendo sentido por muitos anos.\nSe você quer entender como seria esse processo no seu jardim, me chama no WhatsApp pelo link da bio."
-        },
-        {
-          "t": "Legenda",
-          "x": "Uma das perguntas que mais recebo é sobre o prazo de um projeto paisagístico.\n\nA verdade é que não existe uma resposta única.\n\nCada projeto possui necessidades diferentes e passa por etapas importantes de estudo, desenvolvimento e ajustes.\n\n🌿 Mais importante do que entregar rápido é entregar um projeto que realmente faça sentido para quem vai viver aquele espaço."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane no escritório, folheando um projeto ou mostrando uma planta impressa antes de olhar para a câmera.\nOpcional: imagens das etapas (croqui, planta, 3D) sem dados de cliente. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-80e9-a2fa-c9500f616394"
-    },
-    {
-      "id": "k54",
-      "etapa": "captacao",
-      "numero": 54,
-      "titulo": "Posso contratar apenas uma consultoria?",
-      "formato": "Reels [Experiência]",
-      "funcao": "Converter",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você sente que precisa de ajuda com o seu jardim, mas ainda não sabe se é o momento de fazer um projeto completo..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Muita gente passa por isso. Às vezes a pessoa só precisa de orientação para tomar decisões com mais segurança.\nE é exatamente para isso que existe a consultoria. Ela permite esclarecer dúvidas, entender possibilidades e receber uma orientação profissional antes de decidir qual será o próximo passo.\nSe esse é o seu momento, me chama no WhatsApp. Vamos conversar sobre o seu espaço."
-        },
-        {
-          "t": "Legenda",
-          "x": "Nem todo atendimento precisa começar por um projeto completo.\n\nEm muitos casos, uma consultoria já ajuda o cliente a enxergar soluções, evitar erros e tomar decisões com mais segurança.\n\n🌿 O importante é dar o primeiro passo."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane caminhando pelo jardim e parando em frente à câmera.\nOpcional: plano aberto do jardim e detalhes de plantas, para o início do vídeo. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-8037-8f7b-f002aa6b5ce3"
-    },
-    {
-      "id": "k52",
-      "etapa": "captacao",
-      "numero": 52,
-      "titulo": "Como é calculado o valor de um projeto?",
-      "formato": "Reels [Tela dupla]",
-      "funcao": "Qualificar",
-      "blocos": [
-        {
-          "t": "Gancho",
-          "x": "Se você acha que o valor de um projeto depende apenas do tamanho do terreno..."
-        },
-        {
-          "t": "Narração (roteiro aprovado)",
-          "x": "Essa é uma impressão bastante comum.\nMas existem muitos fatores envolvidos.\nCada projeto é único.\nNós avaliamos o espaço, o nível de detalhamento, a complexidade, os objetivos da família e tudo aquilo que será desenvolvido.\nPor isso não existe um valor padrão.\nExiste um projeto pensado exclusivamente para cada cliente.\nSe você quer entender como funciona no seu caso, me chama no WhatsApp pelo link da bio."
-        },
-        {
-          "t": "Legenda",
-          "x": "O valor de um projeto paisagístico vai muito além dos metros quadrados.\n\nCada cliente possui objetivos, necessidades e espaços diferentes.\n\nÉ por isso que cada orçamento é elaborado de forma personalizada.\n\n🌿 Um projeto bem desenvolvido começa entendendo as pessoas antes mesmo de pensar nas plantas."
-        },
-        {
-          "t": "Material Necessário",
-          "x": "Obrigatório: gravação da Liliane mostrando um projeto aberto sobre a mesa e apontando alguns detalhes (sem dados de cliente).\nOpcional: fotos ou vídeo de detalhes do projeto para a metade de cima da tela. Se não tiver, o design cria."
-        }
-      ],
-      "pastaMaterial": "",
-      "pagina": "3ab85198-8c4e-80eb-a96e-e8e238c40a0f"
-    },
-    {
-      "id": "a64",
-      "etapa": "aprovado",
-      "numero": 64,
-      "titulo": "Que composição é essa? Projeto Haras Textor: pedras e pitosporo",
-      "formato": "Reels/composições",
-      "funcao": "Atrair",
-      "blocos": [
-        {
-          "t": "Legenda",
-          "x": "🌿 Que composição é essa?\nAqui temos o Pitosporo anão em primeiro plano, alecrim pendente, lavandas e capim-do-Texas, com um liquidamber que muda a cada estação. E as pedras não estão ali só de enfeite: elas contêm a lateral dos pisantes de acesso.\n\nO pitosporo traz o verde intenso e o volume. O capim e as lavandas trazem textura e leveza. E a pedra dá peso, leva o olhar pelo jardim e ainda cumpre uma função.\n\nNão é sobre encher o canteiro de plantas. É sobre dar a cada elemento um papel dentro do projeto.\n\n#paisagismo #composicaopaisagistica #pitosporo #lavanda #capimdotexas #jardim"
-        }
-      ],
-      "midia": {
-        "tipo": "video",
-        "arquivo": "videos/ideia-64-composicao-pedras-pitosporo.mp4",
-        "poster": "img/c64-poster.jpg"
-      },
-      "pagina": "41085198-8c4e-8059-8c48-fb03689d0fdb",
-      "publicacao": "2026-12-02T23:59:00-03:00"
-    },
-    {
-      "id": "c60",
-      "etapa": "criativo",
-      "numero": 60,
-      "titulo": "O que dez anos de jardim me ensinaram",
-      "formato": "Estático [Leia a legenda]",
-      "funcao": "Atrair",
-      "blocos": [
-        {
-          "t": "Legenda",
-          "x": "Mais de 10 anos criando jardins me ensinaram três coisas que levo para cada projeto. 🌿\n\n1. As plantas são a parte fundamental do paisagismo. Não só pela estética, mas pela capacidade de transformar os espaços e de proporcionar boas sensações a quem vive neles.\n\n2. Cada projeto é particular e individual. É como se fosse sempre o mais importante que eu vou fazer, porque é o único daquela pessoa, e ela merece o melhor. Por isso eu entendo o que ela gosta, como quer viver aquele lugar e qual é o seu estilo de vida, faço as perguntas certas e olho o espaço para criar a melhor opção para cada cliente.\n\n3. Orientar é a minha função. Mesmo quando o cliente tem voz ativa para escolher e definir, cabe a mim apresentar as opções viáveis para ele chegar ao resultado que deseja. Algumas vezes vamos dizer não ao cliente, e isso é normal.\n\nSão esses aprendizados que guiam as minhas escolhas, do primeiro desenho à implantação.\n\nE você, o que um jardim já te ensinou? Conta aqui nos comentários e compartilhe com quem está pensando em transformar a área externa.\n\nSe quiser conversar sobre a sua visão para o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
-        }
-      ],
-      "midia": {
-        "tipo": "carrossel",
-        "arquivos": [
-          "img/c60-1.jpg?v=4"
-        ]
-      },
-      "pagina": "40785198-8c4e-81e5-b271-ce2c2d664d1e"
+     "t": "O que precisamos da Liliane",
+     "x": "Obrigatório: de 3 a 5 fotos ou vídeos curtos da Liliane trabalhando em um projeto (mesa, tela, croqui, amostras), registrados no dia, sem dados do cliente, e uma frase dela sobre o que está decidindo naquele momento.\nOpcional: print do 3D em andamento; foto do terreno ao lado do croqui. Se não tiver, o design cria."
     }
-  ]
+   ],
+   "pagina": "40785198-8c4e-81d9-876c-f0ce01fe149b"
+  },
+  {
+   "id": "i63",
+   "etapa": "ideia",
+   "numero": 63,
+   "titulo": "O que eu gostaria que todo cliente soubesse antes de começar o projeto",
+   "formato": "Reels [Selfie]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem está pensando em contratar paisagismo, mas não sabe como é trabalhar com uma arquiteta paisagista nem o que esperar do começo ao fim."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. A Liliane diz, com as palavras dela, o que o cliente precisa levar para a primeira conversa (como vive o espaço, o que espera sentir ali), e filtra quem valoriza projeto e acompanhamento."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "reforça a visão autoral e o acompanhamento completo, e ainda não existe um conteúdo dela falando diretamente sobre o que o cliente deve saber antes de começar."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Se eu pudesse contar uma coisa para todo cliente antes de começar, seria esta.\""
+    }
+   ],
+   "pagina": "42a85198-8c4e-810e-8825-fff1b093333e"
+  },
+  {
+   "id": "i83",
+   "etapa": "ideia",
+   "numero": 83,
+   "titulo": "Por que eu uso: Bulbine",
+   "formato": "Carrossel [Marcador]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem vê plantas em projetos bonitos, mas não entende o critério por trás de cada escolha."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. O formato exclusivo \"Por que eu uso\" mostra o critério técnico da Liliane e a distingue de quem só indica plantas."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "a bulbine aparece nos projetos dela (como no jardim lateral) e ainda não virou conteúdo do formato; o último \"Por que eu uso\" foi o capim-do-texas."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Por que a bulbine aparece em tantos projetos meus?\""
+    }
+   ],
+   "pagina": "42a85198-8c4e-8123-8a96-e3cb0326ab2b"
+  },
+  {
+   "id": "i88",
+   "etapa": "ideia",
+   "numero": 88,
+   "titulo": "Qual canto do jardim é o seu favorito?",
+   "formato": "Stories [Grade]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem gosta de jardins, mas ainda não sabe nomear que tipo de espaço quer para si."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Atrair. Interação leve com quem já segue, que ajuda a Liliane a ver que cantos (descanso, mesa, caminho, entrada) mais atraem o público."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "stories independentes aproximam e dão material para novas ideias, sem exigir gravação."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Se você pudesse ficar em um destes cantos agora, qual seria?\""
+    },
+    {
+     "t": "Material",
+     "x": "4 fotos reais de cantos de projetos dela, escolhidas pela Dominik."
+    }
+   ],
+   "pagina": "42a85198-8c4e-8159-9fb1-d94245e8c03c"
+  },
+  {
+   "id": "i86",
+   "etapa": "ideia",
+   "numero": 86,
+   "titulo": "Jardim recém-plantado: o que esperar das primeiras semanas",
+   "formato": "Estático [Leia a legenda]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem acabou de ter o jardim implantado e fica inseguro ao ver as plantas ainda pequenas ou se adaptando."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. Orienta com calma quem já é cliente ou está perto de decidir, e mostra acompanhamento depois da implantação."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "reforça o diferencial de acompanhamento pós-implantação e complementa a ideia 11, sem repetir o conteúdo."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Seu jardim acabou de ser plantado. O que é normal acontecer agora?\""
+    }
+   ],
+   "pagina": "42a85198-8c4e-8162-a657-e940ed761422"
+  },
+  {
+   "id": "i82",
+   "etapa": "ideia",
+   "numero": 82,
+   "titulo": "Receber ao ar livre: o que faz um jardim virar lugar de encontro",
+   "formato": "Reels [Misto]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem tem área externa, mas ela não vira lugar de reunir família e amigos, e não sabe o que falta para isso acontecer."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Atrair. Mostra, com cenas reais, a área externa como extensão da casa e atrai quem ainda está no momento de desejo."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "traduz a ideia de vivência em uma situação comum (receber pessoas) e ainda não apareceu nos conteúdos recentes."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Tem jardim que a gente olha. E tem jardim em que a gente quer ficar.\""
+    },
+    {
+     "t": "Material",
+     "x": "a Liliane aparece em um jardim de projeto e depois imagens reais de projetos dela; a captação, se precisar, vem depois da aprovação do roteiro."
+    }
+   ],
+   "pagina": "42a85198-8c4e-81c7-9bdd-d01c6cd02ec8"
+  },
+  {
+   "id": "i87",
+   "etapa": "ideia",
+   "numero": 87,
+   "titulo": "Qual é a sua maior dúvida sobre ter um jardim?",
+   "formato": "Stories [Caixinha]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem segue a Liliane e tem dúvidas sobre ter um jardim, mas não pergunta."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. Abre a conversa com quem já segue, mostra o que o público quer saber e alimenta o banco de dúvidas."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "stories alcançam sobretudo quem já segue; as respostas orientam os próximos conteúdos."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Hoje quero perguntar uma coisa para vocês.\""
+    }
+   ],
+   "pagina": "42a85198-8c4e-81ef-bc32-d06d8c4bd04b"
+  },
+  {
+   "id": "i84",
+   "etapa": "ideia",
+   "numero": 84,
+   "titulo": "Sacada ou varanda pequena: 3 decisões antes de plantar",
+   "formato": "Carrossel [Pílula]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem mora em apartamento ou casa com sacada ou varanda pequena e acha que não há o que fazer, ou planta sem pensar no uso do espaço."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. Mostra que espaço pequeno também pede projeto, com critério, e atrai quem tem pouca área mas quer um espaço vivido."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "a sacada do projeto Lucas já foi tema de carrossel, mas ainda não houve conteúdo educativo sobre decisões para espaços pequenos em vasos."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Sacada pequena também é jardim. Antes de plantar, decida estas 3 coisas.\""
+    }
+   ],
+   "pagina": "42a85198-8c4e-81fa-91c4-cf86e6452137"
+  },
+  {
+   "id": "i85",
+   "etapa": "ideia",
+   "numero": 85,
+   "titulo": "O que a luz muda no seu jardim à noite",
+   "formato": "Carrossel [Degradê]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem só usa a área externa de dia e não imagina o jardim como parte das noites da casa."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Atrair. Conteúdo sensorial e visual que mostra o jardim como extensão da casa também à noite."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "o jardim à noite ainda não apareceu nos conteúdos recentes e reforça a ideia de vivência."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"O mesmo jardim, outra casa: veja o que a noite muda.\""
+    },
+    {
+     "t": "Material",
+     "x": "fotos reais noturnas de projetos dela (a Dominik verifica no acervo; se não houver, a ideia pode esperar)."
+    }
+   ],
+   "pagina": "42a85198-8c4e-81fa-a572-cceb1c087ea4"
+  },
+  {
+   "id": "r12",
+   "etapa": "roteiro",
+   "numero": 12,
+   "titulo": "Quanto sol o seu jardim recebe de verdade?",
+   "formato": "Stories [Enquete]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Stories [Enquete] + Caixinha (par) no dia 1, e Stories [Resposta] no dia seguinte. Tom próximo e conversacional."
+    },
+    {
+     "t": "Figurinha (manual)",
+     "x": "Enquete \"Quanto sol o seu jardim recebe?\" (story 2) e Caixinha \"Conta como é o sol e a sombra no seu espaço e o que te incomoda.\" (story 3)."
+    },
+    {
+     "t": "Story 1 (chamada)",
+     "x": "vídeo curto do Banco de chamadas (\"hoje quero perguntar uma coisa para vocês\"); se não houver, texto na tela: Hoje quero perguntar uma coisa para vocês."
+    },
+    {
+     "t": "Story 2 (enquete)",
+     "x": "Quanto sol o seu jardim recebe? Opções: Sol o dia todo / Só parte do dia / Quase nada. Imagem: foto real de jardim de projeto com luz forte."
+    },
+    {
+     "t": "Story 3 (caixinha)",
+     "x": "Conta como é o sol e a sombra no seu espaço e o que te incomoda. Imagem: foto real de jardim de projeto com luz e sombra."
+    },
+    {
+     "t": "Story 4 (dia 2, Resposta)",
+     "x": "resultado da enquete em print e uma fala curta da Liliane (20 a 30 s, áudio ou vídeo) sobre o que ela observa em cada condição de luz."
+    },
+    {
+     "t": "Story 5 (dia 2, Resposta)",
+     "x": "2 ou 3 respostas da Caixinha comentadas, sem identificar quem escreveu."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada para publicar o par do dia 1. Para a Resposta do dia seguinte: o print das respostas da Caixinha que a Liliane quiser comentar e uma fala curta dela (áudio ou vídeo de 20 a 30 s) sobre cada condição de luz.\nOpcional: chamada em vídeo curto do Banco de chamadas (\"hoje quero perguntar uma coisa para vocês\"); fotos de jardins de projeto em sol pleno e em sombra. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "40785198-8c4e-810e-82cf-fb16d50a8dc2"
+  },
+  {
+   "id": "r10",
+   "etapa": "roteiro",
+   "numero": 10,
+   "titulo": "Um café, uma manhã e o jardim ao fundo",
+   "formato": "Reels [Experiência]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Reels [Experiência], 10 a 20 s, sem narração, com o som ambiente real do jardim pela manhã. Texto na tela só se a Liliane aprovar."
+    },
+    {
+     "t": "Gancho (0 a 3 s)",
+     "x": "close da xícara com vapor, o jardim desfocado ao fundo, luz da manhã."
+    },
+    {
+     "t": "Corpo (3 a 15 s)",
+     "x": "Plano 1: a xícara na mesa ou no banco, jardim ao fundo, plano estável.\nPlano 2: folhas se movendo com a luz entre as plantas.\nPlano 3: as mãos pegam a xícara e o foco passa para o jardim."
+    },
+    {
+     "t": "Texto na tela (opcional)",
+     "x": "O dia também pode começar do lado de fora."
+    },
+    {
+     "t": "CTA (últimos 2 a 3 s)",
+     "x": "texto curto \"Vamos conversar sobre a sua visão?\". O convite completo fica na legenda."
+    },
+    {
+     "t": "Narração",
+     "x": "não há. Só o som ambiente."
+    },
+    {
+     "t": "Legenda",
+     "x": "Tem manhãs que pedem só uma xícara e o jardim ao fundo.\n\nQuando a área externa é pensada para a rotina, ela deixa de ser só vista e vira parte do dia: um lugar para desacelerar antes de começar, sem pressa.\n\nIsso é vivência: projetar não só para admirar, mas para viver.\n\nSe você quer conversar sobre como o seu espaço pode entrar na sua rotina, fale comigo. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: vídeo vertical de 10 a 20 s da cena (xícara, mesa ou banco, jardim ao fundo), gravado de manhã com o som ambiente real, em jardim da Liliane ou de cliente com autorização.\nOpcional: detalhes que ajudam o design: vapor da xícara, folhas se movendo, luz entre as plantas, close das mãos na xícara. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "40785198-8c4e-8139-9400-daac9afcd6dc"
+  },
+  {
+   "id": "r16-v3",
+   "etapa": "roteiro",
+   "numero": 16,
+   "titulo": "Varanda, quintal, piscina ou fachada: cada espaço pede um olhar",
+   "formato": "Stories [Vitrine]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Stories [Vitrine], 6 stories no mesmo dia. Cinco vitrines com foto real de projeto (varanda, quintal, piscina, fachada) e uma Caixinha no final. Tom próximo e conversacional."
+    },
+    {
+     "t": "Figurinha (manual)",
+     "x": "Caixinha no story 6 (\"Se eu te dissesse que vou fazer o seu projeto, que área você gostaria de transformar?\"). Os stories 1 a 5 podem ser programados."
+    },
+    {
+     "t": "Story 1 (abertura)",
+     "x": "Texto na tela: Cada espaço da casa pede uma pergunta diferente.\nImagem: vista geral de um projeto da Liliane. Se houver, usar uma chamada em vídeo do Banco de chamadas (\"hoje quero mostrar uma coisa para vocês\"); se não houver, só texto."
+    },
+    {
+     "t": "Story 2 (varanda)",
+     "x": "Texto na tela: Varanda: em que momentos do dia você quer estar aqui?\nImagem: foto real de uma varanda de projeto."
+    },
+    {
+     "t": "Story 3 (quintal)",
+     "x": "Texto na tela: Quintal: quem vai usar este espaço, e para quê?\nImagem: foto real de um quintal de projeto."
+    },
+    {
+     "t": "Story 4 (piscina)",
+     "x": "Texto na tela: Piscina: quem vai usar? Família, crianças? Precisa de área de apoio, banheiro, pergolado? Quer um espaço mais privativo?\nImagem: foto real do jardim junto da piscina (projeto do jardim lateral, sugestão)."
+    },
+    {
+     "t": "Story 5 (fachada)",
+     "x": "Texto na tela: Fachada: você quer chamar atenção de quem vê de fora? O que você costuma observar em outras casas?\nImagem: foto real de uma fachada de projeto."
+    },
+    {
+     "t": "Story 6 (caixinha)",
+     "x": "Texto na tela: Se eu te dissesse que vou fazer o seu projeto, que área você gostaria de transformar?\nFigurinha: Caixinha de perguntas.\nImagem: foto real de um projeto convidativo, com espaço livre para a figurinha."
+    },
+    {
+     "t": "Direção",
+     "x": "Usar só fotos reais de projetos da Liliane, pouco texto, respiro e a tipografia da marca. Nos dias seguintes, responder algumas caixinhas em stories (layout Resposta), usando as respostas para orientar os próximos conteúdos."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada a gravar. As perguntas dos stories 4, 5 e 6 já são as dela (01/12); ela só valida as dos stories 2 e 3 ou troca por frases próprias (texto ou áudio curto). Não precisa gravar voz.\nEscolha das fotos: fica com a Dominik, nos projetos que já estão no Drive; a Liliane só confere.\nOpcional: fotos de espaços pouco mostrados (fachada, piscina). Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "40785198-8c4e-81cc-89c3-e56f488ffb5a"
+  },
+  {
+   "id": "r11",
+   "etapa": "roteiro",
+   "numero": 11,
+   "titulo": "Jardim pos implantação é um começo: veja o que muda em cinco meses",
+   "formato": "Reels [Antes e depois]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Reels [Antes e depois], 15 a 25 s, com as imagens do Condomínio Privilege (recém-implantado e após 5 meses). Ângulo diferente do vídeo já publicado: o foco é planejar para o tempo."
+    },
+    {
+     "t": "Gancho (0 a 3 s)",
+     "x": "o jardim recém-plantado. Texto na tela: Jardim recém-plantado é só o começo."
+    },
+    {
+     "t": "Corpo (3 a 20 s)",
+     "x": "Cena 1: o jardim logo após a implantação, plano aberto.\nCena 2: transição lenta para o mesmo ângulo após 5 meses.\nCena 3: um detalhe das plantas que se encontraram e deram corpo ao espaço.\nTexto na tela: O projeto já conta com o tempo."
+    },
+    {
+     "t": "CTA (últimos 3 s)",
+     "x": "Fale comigo para conversarmos."
+    },
+    {
+     "t": "Narração (opcional, áudio de 20 s da Liliane; sem ela, só texto na tela)",
+     "x": "Jardim recém-plantado é só o começo. Quando eu projeto, já penso em como ele vai estar daqui a alguns meses: as plantas crescem, se encontram e o espaço ganha presença. Cada jardim cresce do seu jeito, e é por isso que o projeto precisa ser pensado para o tempo. Fale comigo para conversarmos."
+    },
+    {
+     "t": "Legenda",
+     "x": "Jardim recém-plantado é só o começo.\n\nO que você vê aqui são dois momentos do mesmo espaço: logo após a implantação e cinco meses depois. As plantas crescem, se encontram e o jardim ganha a presença que foi pensada no projeto.\n\nCada jardim cresce do seu jeito, e por isso o projeto precisa considerar o tempo desde o início.\n\nSe você quer conversar sobre a sua visão para o seu espaço, fale comigo. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: as imagens do projeto Condomínio Privilege (recém-implantado e após 5 meses), que já estão com a Dominik. Confirmar se a Liliane autoriza o reuso.\nOpcional: um áudio de 20 s da Liliane contando o que ela observa no crescimento. Não depende de gravação nova.\nSe não tiver, o design cria."
+    }
+   ],
+   "pagina": "40a85198-8c4e-8128-b955-f791b80819be"
+  },
+  {
+   "id": "r76",
+   "etapa": "roteiro",
+   "numero": 76,
+   "titulo": "Você não precisa de uma árvore centenária para ter um jardim magnífico",
+   "formato": "Estático [Frase]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Estático [Frase], 1080 × 1350. Reflexão curta na imagem, com a legenda aprofundando."
+    },
+    {
+     "t": "Texto da arte",
+     "x": "Você não precisa de uma árvore centenária para ter um jardim magnífico."
+    },
+    {
+     "t": "Imagem (briefing)",
+     "x": "foto real de um jardim de projeto da Liliane, com vegetação em camadas e sensação de espaço completo, sem árvore de grande porte como protagonista. Deixar área calma da imagem livre para a frase. Evitar fotos com pessoas posando ou dados de cliente."
+    },
+    {
+     "t": "Legenda",
+     "x": "Você não precisa de uma árvore centenária para ter um jardim magnífico.\n\nO que faz um jardim ser marcante não é o tamanho nem a idade de uma planta. É a escolha certa, no lugar certo, na proporção certa, com equilíbrio e com a intenção de quem vai viver ali.\n\nUm jardim bem projetado já nasce com desenho e vai se completando com o tempo, do jeito que foi pensado.\n\nSe você quer conversar sobre a sua visão para o seu espaço, fale comigo. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada. Roteiro e legenda estão prontos.\nOpcional: uma foto real de projeto conforme o briefing. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41a85198-8c4e-812d-a51c-f819b99653c0"
+  },
+  {
+   "id": "r74",
+   "etapa": "roteiro",
+   "numero": 74,
+   "titulo": "Piscina pede um olhar próprio: o que pensar no entorno antes de plantar",
+   "formato": "Carrossel [Cartões]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Carrossel [Cartões], estrutura Tópicos, 7 slides, 1080 × 1350. Método A.P.E.C.: slide 1 atrai, slides 2 a 5 fazem permanecer, o 6 envolve e o 7 conclui. Imagem sempre real, escolhida pela Dominik no acervo a partir do briefing."
+    },
+    {
+     "t": "Slide 1 (Atrai)",
+     "x": "Antes de escolher as plantas da piscina, existe uma pergunta mais importante: como você vai viver esse espaço?\nImagem: visão ampla de um projeto com piscina e jardim integrados, luz natural, sem pessoas posando."
+    },
+    {
+     "t": "Slide 2 (Permanece)",
+     "x": "1. Por onde as pessoas vão passar? Molhadas, descalças, com crianças: o piso e o plantio precisam acompanhar o caminho.\nImagem: circulação ao redor da piscina, mostrando piso e vegetação. Evitar planos fechados demais."
+    },
+    {
+     "t": "Slide 3 (Permanece)",
+     "x": "2. Onde você quer sombra e onde o sol é bem-vindo? Isso define onde entram árvores, pergolado e forrações.\nImagem: área de estar à sombra com a piscina ao lado."
+    },
+    {
+     "t": "Slide 4 (Permanece)",
+     "x": "3. O que você quer ver, e o que prefere não ver, a partir da piscina? A vegetação pode emoldurar a vista e dar privacidade.\nImagem: vegetação de fechamento ou emoldurando a vista."
+    },
+    {
+     "t": "Slide 5 (Permanece)",
+     "x": "4. Como será a vida das plantas perto da água? Escolher com intenção evita transtorno e facilita o dia a dia do espaço.\nImagem: detalhe de folhagem junto à piscina, bem iluminado."
+    },
+    {
+     "t": "Slide 6 (Envolve)",
+     "x": "5. Quem vai usar a piscina? Família, crianças, convidados? Precisa de área de apoio, banheiro, pergolado? Quer um espaço mais privativo?\nImagem: área de apoio ou pergolado em um projeto real."
+    },
+    {
+     "t": "Slide 7 (Conclui, CTA)",
+     "x": "O entorno da piscina nasce das respostas, não de uma lista de plantas. Salve este post e fale comigo para conversarmos sobre o seu espaço.\nImagem: composição limpa, com a chamada em destaque."
+    },
+    {
+     "t": "Legenda",
+     "x": "A piscina é um dos espaços mais vividos da casa, e o entorno dela pede decisões que vão além de escolher plantas bonitas.\n\nCirculação, sombra, privacidade, uso e o dia a dia do espaço: quando essas respostas aparecem primeiro, o projeto ganha intenção e o jardim passa a funcionar na vida real.\n\nSalve este post para responder com calma e compartilhe com quem está pensando na área da piscina.\n\nSe quiser conversar sobre a sua visão para o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada. Roteiro e legenda estão prontos.\nOpcional: fotos reais de projetos com piscina da Liliane, conforme o briefing de cada slide (circulação, sombra, vegetação de fechamento, detalhe de folhagem, área de apoio). Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41a85198-8c4e-8132-9b62-e0fb1b89f26a"
+  },
+  {
+   "id": "r75",
+   "etapa": "roteiro",
+   "numero": 75,
+   "titulo": "Do tropical ao mais contido: como ler o estilo de um jardim",
+   "formato": "Carrossel [Colagem]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Carrossel [Colagem], estrutura Comparação, 6 slides, 1080 × 1350. Método A.P.E.C. Cada slide de estilo traz de 2 a 3 fotos reais de projetos, em colagem, e uma frase curta. Imagem sempre real, escolhida pela Dominik no acervo a partir do briefing."
+    },
+    {
+     "t": "Slide 1 (Atrai)",
+     "x": "Você já salvou dezenas de jardins, mas consegue dizer qual é o seu estilo?\nImagem: colagem de 3 jardins bem diferentes entre si, para provocar a comparação."
+    },
+    {
+     "t": "Slide 2 (Permanece)",
+     "x": "Tropical: folhagens grandes, verdes profundos, sensação de exuberância e abrigo.\nImagem: 2 a 3 fotos de jardins com folhagem generosa e camadas altas."
+    },
+    {
+     "t": "Slide 3 (Permanece)",
+     "x": "Contido: poucas espécies, ritmo, espaço livre. O respiro é parte do desenho.\nImagem: 2 a 3 fotos de jardins mais limpos, com poucas espécies e muita área livre."
+    },
+    {
+     "t": "Slide 4 (Permanece)",
+     "x": "Entre os dois: folhagem com respiro. Há jardins que pedem um pouco de cada.\nImagem: 2 a 3 fotos de jardins de equilíbrio, com massas de vegetação e áreas abertas."
+    },
+    {
+     "t": "Slide 5 (Envolve)",
+     "x": "Em qual deles você se reconheceu? Mais importante do que o nome do estilo é como você quer se sentir ali.\nImagem: uma foto forte, convidativa, de um espaço bem vivido."
+    },
+    {
+     "t": "Slide 6 (Conclui, CTA)",
+     "x": "Cada projeto parte de quem vai viver o espaço. Salve este post e fale comigo para conversarmos sobre a sua visão.\nImagem: composição limpa, com a chamada em destaque."
+    },
+    {
+     "t": "Legenda",
+     "x": "Muita gente guarda referências de jardim, mas tem dificuldade em explicar o que quer.\n\nDo tropical ao mais contido, cada estilo traz uma sensação diferente. Reconhecer a sua preferência ajuda a chegar na primeira conversa com mais clareza, e o projeto parte dela e do jeito que você vive o espaço.\n\nSalve este post e veja com quais jardins você mais se identifica.\n\nSe quiser conversar sobre a sua visão, fale comigo. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada. Roteiro e legenda estão prontos.\nOpcional: fotos reais de projetos de estilos diferentes (tropical, contido, equilibrado), conforme o briefing de cada slide. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41a85198-8c4e-8138-ad95-defe6ffc9a60"
+  },
+  {
+   "id": "r78",
+   "etapa": "roteiro",
+   "numero": 78,
+   "titulo": "O que eu faço na primeira visita ao terreno",
+   "formato": "Stories [Selfie]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Stories [Selfie], 4 stories no mesmo dia, a Liliane falando para a câmera. Tom próximo e conversacional. Sem figurinha interativa. Sem dados nem endereço de cliente."
+    },
+    {
+     "t": "Story 1 (abertura)",
+     "x": "Texto na tela: O que eu observo na primeira visita ou na primeira conversa.\nFala: Quer saber o que eu observo logo que chego em um espaço? Pode ser um terreno, um quintal ou até uma sacada. Vou contar."
+    },
+    {
+     "t": "Story 2 (como a pessoa vive)",
+     "x": "Texto na tela: 1. Como você vive o espaço.\nFala: A primeira coisa não é a planta. É entender como a pessoa vive ali: quem usa, em que horas, o que ela quer sentir naquele lugar."
+    },
+    {
+     "t": "Story 3 (o espaço em si)",
+     "x": "Texto na tela: 2. O que o espaço pede.\nFala: Depois eu olho o espaço: a luz, a relação com a casa, por onde se circula e o que dá para aproveitar. Cada lugar pede um olhar."
+    },
+    {
+     "t": "Story 4 (fechamento)",
+     "x": "Texto na tela: É assim que o projeto começa.\nFala: É a partir dessa conversa e desse olhar que o projeto nasce. Se você quiser conversar sobre o seu espaço, me chama."
+    },
+    {
+     "t": "Direção",
+     "x": "gravar em selfie, ambiente de trabalho ou no próprio espaço, luz natural. Fala curta e natural; a Liliane pode trocar por palavras dela."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: 4 vídeos curtos em selfie da Liliane (10 a 20 s cada), falando o que está no roteiro ou em palavras dela, na pasta Material desta ideia.\nOpcional: foto ou vídeo do espaço onde ela grava. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41a85198-8c4e-8193-8c20-d1621c5accda"
+  },
+  {
+   "id": "r77",
+   "etapa": "roteiro",
+   "numero": 77,
+   "titulo": "O que o jardim muda na sua manhã",
+   "formato": "Reels [Dinâmico]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Reels [Dinâmico], 20 a 30 s. Narração da Liliane com legenda na tela sobre imagens e vídeos reais de jardins de projetos dela, de preferência com luz da manhã."
+    },
+    {
+     "t": "Gancho (0 a 3 s)",
+     "x": "imagem de uma porta ou varanda abrindo para o jardim, luz suave. Texto na tela: E se a melhor parte da sua manhã estivesse a alguns passos da porta?"
+    },
+    {
+     "t": "Corpo (3 a 22 s)",
+     "x": "Cena 1: xícara ou mesa na varanda, jardim ao fundo.\nCena 2: folhas e luz entre as plantas.\nCena 3: caminho do jardim visto de dentro da casa.\nCena 4: um canto de descanso com vegetação ao redor."
+    },
+    {
+     "t": "CTA (22 a 30 s)",
+     "x": "Vamos conversar sobre a sua visão? Link na bio."
+    },
+    {
+     "t": "Narração (texto corrido, para a Liliane gravar)",
+     "x": "E se a melhor parte da sua manhã estivesse a alguns passos da porta? Um café, a luz entrando devagar entre as plantas, o som das folhas. O jardim não é só para olhar: ele muda o ritmo do seu dia. Quando a área externa é pensada junto com a casa, ela passa a fazer parte da rotina. Vamos conversar sobre a sua visão?"
+    },
+    {
+     "t": "Legenda",
+     "x": "E se a melhor parte da sua manhã estivesse a alguns passos da porta?\n\nQuando o jardim é pensado como extensão da casa, ele entra na rotina: o café, a luz, o ritmo mais calmo antes de o dia começar.\n\nÉ isso que eu busco em cada projeto: um espaço para vivenciar, não só para admirar.\n\nVamos conversar sobre a sua visão? Fale comigo. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: narração da Liliane (áudio de 20 a 30 s, texto corrido acima), na pasta Material desta ideia.\nOpcional: imagens e vídeos de jardins de projetos dela com luz da manhã (varanda, mesa, caminho, canto de descanso). Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41a85198-8c4e-81ee-900d-d633a0b311b0"
+  },
+  {
+   "id": "r81",
+   "etapa": "roteiro",
+   "numero": 81,
+   "titulo": "Pensar o jardim junto com a casa evita refazer depois",
+   "formato": "Carrossel [Editorial]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Carrossel [Editorial], estrutura Raciocínio, 6 slides, 1080 × 1350. Método A.P.E.C. O slide 1 usa a frase da Liliane (01/12), que ela pediu para ver \"certinho\". Imagem sempre real, escolhida pela Dominik no acervo a partir do briefing."
+    },
+    {
+     "t": "Slide 1 (Atrai)",
+     "x": "O jardim que entra no final da obra costuma custar mais caro, dar mais retrabalho e ainda não usar da melhor forma o espaço.\nImagem: foto de uma obra em fase final com a área externa ainda em terra ou entulho, ou de um espaço externo \"sobrando\" ao lado da casa."
+    },
+    {
+     "t": "Slide 2 (Permanece)",
+     "x": "Quando o jardim chega por último, pisos, níveis e instalações já foram definidos sem pensar nele.\nImagem: detalhe de piso, nível ou instalação aparente numa área externa."
+    },
+    {
+     "t": "Slide 3 (Permanece)",
+     "x": "Aí ele precisa se encaixar no que sobrou, em vez de nascer junto com a casa.\nImagem: canto estreito ou espaço restrito onde o plantio precisou se adaptar."
+    },
+    {
+     "t": "Slide 4 (Permanece)",
+     "x": "Pensado junto, o jardim define por onde passa a água, onde entra a luz, o caminho e o lugar de cada planta.\nImagem: projeto em que casa e jardim se integram, com circulação clara e vegetação bem posicionada."
+    },
+    {
+     "t": "Slide 5 (Envolve)",
+     "x": "Em que fase está a sua obra? Quanto antes o jardim entra na conversa, mais espaço ele ganha para ser bem pensado.\nImagem: vista de uma casa em construção ou projeto 3D da área externa junto da arquitetura."
+    },
+    {
+     "t": "Slide 6 (Conclui, CTA)",
+     "x": "Pensar o jardim junto com a casa evita refazer depois. Salve este post e fale comigo para conversarmos sobre a sua obra.\nImagem: composição limpa, com a chamada em destaque."
+    },
+    {
+     "t": "Legenda",
+     "x": "O jardim que entra no final da obra costuma custar mais caro, dar mais retrabalho e ainda não usar da melhor forma o espaço.\n\nQuando a área externa é pensada junto com a arquitetura, ela já nasce com piso, nível, circulação e luz resolvidos a favor do jardim. É a diferença entre encaixar o jardim no que sobrou e projetar o espaço inteiro com intenção.\n\nSe você está construindo ou reformando, vale trazer essa conversa cedo.\n\nSalve este post e fale comigo para conversarmos sobre a sua visão. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada. Roteiro e legenda estão prontos.\nOpcional: fotos reais de obra e de projeto integrado à arquitetura, conforme o briefing de cada slide. Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "41c85198-8c4e-81df-93c4-d08abfbb7746"
+  },
+  {
+   "id": "k59",
+   "etapa": "captacao",
+   "numero": 59,
+   "titulo": "Tem criança ou pet em casa? O que pensar antes de escolher as plantas",
+   "formato": "Reels [Tela dupla]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto. Quando a família tem criança ou animal de estimação, o jardim precisa funcionar de outro jeito. Eu começo pelo uso: onde as crianças vão correr e brincar, por onde o pet vai circular e onde fica o canto de descanso. Só depois eu escolho as plantas, com critério para cada área, pensando em quem vai estar ali todos os dias. Assim o espaço fica bonito e continua fazendo sentido para a vida da família. Salva este vídeo e me conta nos comentários: quem usa o seu jardim, crianças, pets ou os dois?"
+    },
+    {
+     "t": "Legenda",
+     "x": "Quando a casa tem criança ou pet, o jardim precisa ser pensado de outro jeito. 🌿\n\nAntes de escolher as plantas, eu observo como a família vive: onde as crianças brincam, por onde o pet circula, onde ficam os momentos de descanso. É a partir desse uso que organizo o espaço e escolho a vegetação de cada área.\n\nPorque um jardim não precisa apenas combinar com a casa. Ele precisa funcionar para quem vive nele todos os dias.\n\nQuem usa o seu jardim: crianças, pets ou os dois? Conta aqui nos comentários.\n\nSe quiser conversar sobre o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação sua (de 30 s a 1 min, sem cenário especial) falando a narração. Se quiser citar plantas a evitar ou cuidados específicos, você mesma diz quais; a narração não cita espécies.\nOpcional: fotos ou vídeos de jardins de projeto em que crianças ou pets usam o espaço (com autorização do cliente). Se não tiver, o design cria."
+    }
+   ],
+   "pagina": "40785198-8c4e-819e-830f-d5a41c8fb366",
+   "prioridade": "alta",
+   "pastaMaterial": ""
+  },
+  {
+   "id": "k09",
+   "etapa": "captacao",
+   "numero": 9,
+   "titulo": "Já tenho plantas no terreno. Dá para aproveitar no projeto?",
+   "formato": "Reels [Misto]",
+   "funcao": "Qualificar",
+   "prioridade": "altissima",
+   "blocos": [
+    {
+     "t": "O que é",
+     "x": "Reels de cerca de 1 minuto: você falando na implantação do projeto Beira-Mar, com as plantas que já existiam ao fundo."
+    },
+    {
+     "t": "Narração (texto corrido)",
+     "copiar": "narração",
+     "x": "Se o seu terreno já tem plantas, elas podem entrar no projeto. Ou não. Estou aqui na implantação do projeto Beira-Mar, uma intervenção bem grande, num terreno que já tinha muitas plantas. Então, o que eu analiso? Primeiro, a saúde de cada planta. Depois, a arquitetura dela de forma geral: o porte, a forma e o volume que ocupa. Também olho o lugar onde está, para ver se não vai atrapalhar o uso do espaço nem o que será construído. E, principalmente, se combina com a proposta do projeto. Quando faz sentido, a planta fica e ganha um novo papel no jardim. Quando não faz, buscamos outra solução. Quer saber o que cabe no seu terreno? Fale comigo pelo WhatsApp. Link na bio."
+    },
+    {
+     "t": "Direção de gravação",
+     "x": "Grave na própria implantação do Beira-Mar, na vertical, com você da cintura para cima e as plantas que já existiam ao fundo; aponte para elas enquanto fala. Prefira luz natural, de manhã ou no fim da tarde, com o celular firme. Fale com calma, em frases curtas; pode repetir à vontade. Depois filme alguns takes curtos das plantas e da obra, sem placa, endereço ou rosto de cliente."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "40785198-8c4e-8125-bd0e-f624d96adbad"
+  },
+  {
+   "id": "k48",
+   "etapa": "captacao",
+   "numero": 48,
+   "titulo": "Vocês fazem apenas o projeto ou também executam?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você tem vontade de fazer um projeto de paisagismo, mas está pensando: \"Depois vou ter que correr atrás de tudo sozinho\"..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa é uma preocupação muito comum. E ela faz muita gente adiar o sonho de transformar o jardim.\nAqui você pode contratar apenas o projeto. Depois, fica totalmente livre para executar com quem preferir. Mas, se desejar, também pode contar com a nossa equipe para realizar a implantação do projeto que desenvolvemos. Assim conseguimos acompanhar cada detalhe para que tudo aconteça exatamente como foi planejado.\nSe essa também era uma dúvida sua, me chama no WhatsApp. Vou explicar como funciona todo esse processo."
+    },
+    {
+     "t": "Legenda",
+     "x": "Uma dúvida muito comum é se fazemos apenas o projeto ou também a implantação.\n\nVocê pode contratar somente o projeto e executar com a equipe da sua preferência.\n\nMas também pode contar conosco para implantar o projeto que desenvolvemos.\n\n🌿 O mais importante é que você tenha liberdade para escolher o que faz mais sentido para a sua realidade."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane apoiada em uma bancada, segurando uma planta pequena em um vaso, falando o roteiro para a câmera.\nOpcional: fotos de uma implantação em andamento da equipe do Paulo, para imagem de apoio. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-80ff-b453-d4f2e759a8f7"
+  },
+  {
+   "id": "k41",
+   "etapa": "captacao",
+   "numero": 41,
+   "titulo": "Quanto custa um projeto de paisagismo?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você já deixou de pedir um orçamento porque imaginou que um projeto de paisagismo seria caro demais..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Você não está sozinho. Essa é uma das maiores barreiras que impedem muitas pessoas de dar o primeiro passo.\nO investimento varia porque cada projeto é diferente. Antes de falar em valores, eu preciso entender o espaço, a rotina da sua família e aquilo que vocês desejam viver nesse jardim. Só assim consigo apresentar uma proposta que realmente faça sentido.\nSe essa também é a sua dúvida, me chama no WhatsApp pelo link da bio. Conversar não tem custo e pode ser o começo da transformação do seu espaço."
+    },
+    {
+     "t": "Legenda",
+     "x": "Uma das perguntas mais comuns é sobre o valor de um projeto paisagístico.\n\nMas antes de falar em números, eu preciso entender o que você espera para esse espaço.\n\nCada jardim é único.\n\nCada família vive de um jeito.\n\nE cada projeto é desenvolvido para essa realidade.\n\n🌿 O primeiro passo é uma conversa."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane sentada tomando um café, em ambiente tranquilo, falando o roteiro para a câmera.\nOpcional: plano de detalhe da xícara e do ambiente; foto de um projeto como imagem de apoio. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-8003-af80-ed41d963f27b"
+  },
+  {
+   "id": "k49",
+   "etapa": "captacao",
+   "numero": 49,
+   "titulo": "Vocês pegam projeto para executar?",
+   "formato": "Reels [Misto]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você já tem um projeto de paisagismo pronto e está procurando apenas alguém para executar... deixa eu esclarecer uma dúvida importante."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa pergunta aparece com bastante frequência.\nA nossa implantação é realizada nos projetos que nós mesmos desenvolvemos. Isso acontece porque acompanhamos todo o processo desde o planejamento até a execução, garantindo que cada detalhe seja fiel ao que foi pensado. Se o seu objetivo hoje é desenvolver um projeto para o seu espaço, vou ter o maior prazer em ajudar.\nSe você quer entender como funciona esse processo, me chama no WhatsApp pelo link da bio."
+    },
+    {
+     "t": "Legenda",
+     "x": "A implantação faz parte do nosso processo de trabalho, mas ela está diretamente ligada aos projetos que desenvolvemos.\n\nIsso nos permite acompanhar cada etapa da execução e garantir que o resultado final seja fiel ao planejamento.\n\n🌿 Um bom projeto merece uma implantação feita com o mesmo cuidado com que foi pensado."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane folheando um projeto impresso sobre uma mesa e depois falando para a câmera.\nOpcional: detalhe das páginas do projeto (sem dados de cliente). Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-80ff-a68d-cedc7da29251"
+  },
+  {
+   "id": "k55",
+   "etapa": "captacao",
+   "numero": 55,
+   "titulo": "Preciso fazer um projeto completo?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você quer melhorar o seu jardim, mas fica pensando se realmente precisa investir em um projeto completo... esse vídeo é para você."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa dúvida aparece muito nas primeiras conversas. E eu sempre digo a mesma coisa: nem todo mundo precisa começar da mesma forma.\nAntes de falar sobre projeto, eu gosto de entender como você pretende viver esse espaço. Às vezes uma consultoria resolve. Em outros casos, um projeto completo é o que vai trazer mais segurança e aproveitar melhor todo o potencial do terreno. O importante é encontrar a solução que faz sentido para você, e não vender um serviço maior do que você precisa.\nSe você também tem essa dúvida, me chama no WhatsApp pelo link da bio. Vamos entender juntos qual é o melhor caminho para o seu jardim."
+    },
+    {
+     "t": "Legenda",
+     "x": "Quando alguém entra em contato comigo, uma das primeiras perguntas costuma ser:\n\n\"Será que eu preciso fazer um projeto completo?\"\n\nE a resposta é: depende.\n\nCada cliente tem uma necessidade diferente.\n\nAntes de indicar qualquer serviço, eu gosto de entender o espaço, a rotina da família e o objetivo daquele jardim.\n\n🌿 O melhor projeto não é o maior.\n\nÉ aquele que resolve a necessidade de quem vai viver esse espaço."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane sentada com uma cuia de chimarrão, falando para a câmera como se conversasse com um cliente.\nOpcional: foto de um projeto e de um jardim simples, para imagens de apoio. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-801a-a389-cb20a7c2605b"
+  },
+  {
+   "id": "k50",
+   "etapa": "captacao",
+   "numero": 50,
+   "titulo": "Você atende outras cidades?",
+   "formato": "Reels [Misto]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você acompanha meu trabalho, mas mora em outra cidade e pensa que eu só atendo Sapiranga..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa dúvida chega com bastante frequência. Muita gente deixa de entrar em contato por acreditar que estou muito longe.\nAlém de Sapiranga, também desenvolvo projetos para outras cidades da região. Se você mora dentro desse raio de atendimento, vale a pena conversar. Às vezes, a distância que você imaginava nem existe.\nMe chama no WhatsApp pelo link da bio e me conta de qual cidade você é. Vamos conversar sobre o seu projeto."
+    },
+    {
+     "t": "Legenda",
+     "x": "Recebo muitas mensagens de pessoas perguntando se atendo apenas Sapiranga.\n\nA resposta é não.\n\nTambém desenvolvo projetos para diversas cidades da região, sempre avaliando a melhor forma de acompanhar cada etapa do trabalho.\n\n🌿 Se você mora por perto e sonha em transformar o seu jardim, entre em contato. Vai ser um prazer conhecer o seu espaço."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane em pé, ao lado do carro, falando o roteiro para a câmera.\nOpcional: a lista de cidades que ela atende, para o design montar o mapa. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-8044-8ac9-e3768e851b1e"
+  },
+  {
+   "id": "k51",
+   "etapa": "captacao",
+   "numero": 51,
+   "titulo": "É possível fazer o jardim por etapas?",
+   "formato": "Reels [Misto]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você sonha em transformar o seu jardim, mas acha que precisa fazer tudo de uma vez..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa é uma crença muito comum. E ela faz muita gente adiar um sonho por anos.\nQuando existe um bom projeto, é possível planejar a implantação por etapas. Assim você investe conforme o seu momento, mas já sabe exatamente onde quer chegar. O mais importante é começar com um planejamento bem feito.\nSe você quer entender como isso funciona no seu caso, me chama no WhatsApp pelo link da bio. Vou ter o maior prazer em conversar sobre o seu projeto."
+    },
+    {
+     "t": "Legenda",
+     "x": "Nem sempre é preciso implantar todo o jardim de uma única vez.\n\nUm bom projeto permite organizar a execução por etapas, respeitando as prioridades da família.\n\nAssim, cada nova fase já faz parte de um planejamento maior, evitando retrabalhos e garantindo um resultado harmônico.\n\n🌿 O importante não é fazer tudo hoje.\n\nÉ começar da maneira certa."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane caminhando pelo jardim e parando perto de um canteiro, falando para a câmera.\nOpcional: fotos de um jardim em fases diferentes de implantação. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-8034-8b6d-e551405dd5bf"
+  },
+  {
+   "id": "k53",
+   "etapa": "captacao",
+   "numero": 53,
+   "titulo": "Quanto tempo leva um projeto?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você está pensando em fazer um projeto de paisagismo, mas fica se perguntando quanto tempo isso vai levar..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa é uma dúvida muito comum. E a resposta depende de cada projeto.\nCada jardim tem uma história, um terreno e uma família diferente. Antes de qualquer desenho existe uma etapa de conhecer o espaço, entender a rotina, desenvolver as soluções, fazer os ajustes e apresentar o projeto. Tudo isso faz parte de um processo pensado para que o resultado funcione na prática e continue fazendo sentido por muitos anos.\nSe você quer entender como seria esse processo no seu jardim, me chama no WhatsApp pelo link da bio."
+    },
+    {
+     "t": "Legenda",
+     "x": "Uma das perguntas que mais recebo é sobre o prazo de um projeto paisagístico.\n\nA verdade é que não existe uma resposta única.\n\nCada projeto possui necessidades diferentes e passa por etapas importantes de estudo, desenvolvimento e ajustes.\n\n🌿 Mais importante do que entregar rápido é entregar um projeto que realmente faça sentido para quem vai viver aquele espaço."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane no escritório, folheando um projeto ou mostrando uma planta impressa antes de olhar para a câmera.\nOpcional: imagens das etapas (croqui, planta, 3D) sem dados de cliente. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-80e9-a2fa-c9500f616394"
+  },
+  {
+   "id": "k54",
+   "etapa": "captacao",
+   "numero": 54,
+   "titulo": "Posso contratar apenas uma consultoria?",
+   "formato": "Reels [Experiência]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você sente que precisa de ajuda com o seu jardim, mas ainda não sabe se é o momento de fazer um projeto completo..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Muita gente passa por isso. Às vezes a pessoa só precisa de orientação para tomar decisões com mais segurança.\nE é exatamente para isso que existe a consultoria. Ela permite esclarecer dúvidas, entender possibilidades e receber uma orientação profissional antes de decidir qual será o próximo passo.\nSe esse é o seu momento, me chama no WhatsApp. Vamos conversar sobre o seu espaço."
+    },
+    {
+     "t": "Legenda",
+     "x": "Nem todo atendimento precisa começar por um projeto completo.\n\nEm muitos casos, uma consultoria já ajuda o cliente a enxergar soluções, evitar erros e tomar decisões com mais segurança.\n\n🌿 O importante é dar o primeiro passo."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane caminhando pelo jardim e parando em frente à câmera.\nOpcional: plano aberto do jardim e detalhes de plantas, para o início do vídeo. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-8037-8f7b-f002aa6b5ce3"
+  },
+  {
+   "id": "k52",
+   "etapa": "captacao",
+   "numero": 52,
+   "titulo": "Como é calculado o valor de um projeto?",
+   "formato": "Reels [Tela dupla]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Gancho",
+     "x": "Se você acha que o valor de um projeto depende apenas do tamanho do terreno..."
+    },
+    {
+     "t": "Narração (roteiro aprovado)",
+     "x": "Essa é uma impressão bastante comum.\nMas existem muitos fatores envolvidos.\nCada projeto é único.\nNós avaliamos o espaço, o nível de detalhamento, a complexidade, os objetivos da família e tudo aquilo que será desenvolvido.\nPor isso não existe um valor padrão.\nExiste um projeto pensado exclusivamente para cada cliente.\nSe você quer entender como funciona no seu caso, me chama no WhatsApp pelo link da bio."
+    },
+    {
+     "t": "Legenda",
+     "x": "O valor de um projeto paisagístico vai muito além dos metros quadrados.\n\nCada cliente possui objetivos, necessidades e espaços diferentes.\n\nÉ por isso que cada orçamento é elaborado de forma personalizada.\n\n🌿 Um projeto bem desenvolvido começa entendendo as pessoas antes mesmo de pensar nas plantas."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: gravação da Liliane mostrando um projeto aberto sobre a mesa e apontando alguns detalhes (sem dados de cliente).\nOpcional: fotos ou vídeo de detalhes do projeto para a metade de cima da tela. Se não tiver, o design cria."
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "3ab85198-8c4e-80eb-a96e-e8e238c40a0f"
+  },
+  {
+   "id": "a64",
+   "etapa": "aprovado",
+   "numero": 64,
+   "titulo": "Que composição é essa? Projeto Haras Textor: pedras e pitosporo",
+   "formato": "Reels/composições",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "🌿 Que composição é essa?\nAqui temos o Pitosporo anão em primeiro plano, alecrim pendente, lavandas e capim-do-Texas, com um liquidamber que muda a cada estação. E as pedras não estão ali só de enfeite: elas contêm a lateral dos pisantes de acesso.\n\nO pitosporo traz o verde intenso e o volume. O capim e as lavandas trazem textura e leveza. E a pedra dá peso, leva o olhar pelo jardim e ainda cumpre uma função.\n\nNão é sobre encher o canteiro de plantas. É sobre dar a cada elemento um papel dentro do projeto.\n\n#paisagismo #composicaopaisagistica #pitosporo #lavanda #capimdotexas #jardim"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/ideia-64-composicao-pedras-pitosporo.mp4",
+    "poster": "img/c64-poster.jpg"
+   },
+   "pagina": "41085198-8c4e-8059-8c48-fb03689d0fdb",
+   "publicacao": "2026-12-02T23:59:00-03:00"
+  },
+  {
+   "id": "c60",
+   "etapa": "criativo",
+   "numero": 60,
+   "titulo": "O que dez anos de jardim me ensinaram",
+   "formato": "Estático [Leia a legenda]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Mais de 10 anos criando jardins me ensinaram três coisas que levo para cada projeto. 🌿\n\n1. As plantas são a parte fundamental do paisagismo. Não só pela estética, mas pela capacidade de transformar os espaços e de proporcionar boas sensações a quem vive neles.\n\n2. Cada projeto é particular e individual. É como se fosse sempre o mais importante que eu vou fazer, porque é o único daquela pessoa, e ela merece o melhor. Por isso eu entendo o que ela gosta, como quer viver aquele lugar e qual é o seu estilo de vida, faço as perguntas certas e olho o espaço para criar a melhor opção para cada cliente.\n\n3. Orientar é a minha função. Mesmo quando o cliente tem voz ativa para escolher e definir, cabe a mim apresentar as opções viáveis para ele chegar ao resultado que deseja. Algumas vezes vamos dizer não ao cliente, e isso é normal.\n\nSão esses aprendizados que guiam as minhas escolhas, do primeiro desenho à implantação.\n\nE você, o que um jardim já te ensinou? Conta aqui nos comentários e compartilhe com quem está pensando em transformar a área externa.\n\nSe quiser conversar sobre a sua visão para o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/c60-1.jpg?v=4"
+    ]
+   },
+   "pagina": "40785198-8c4e-81e5-b271-ce2c2d664d1e"
+  }
+ ]
 }
