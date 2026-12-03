@@ -1,6 +1,6 @@
 {
  "cliente": "Liliane Amarante",
- "atualizadoEm": "2026-12-02",
+ "atualizadoEm": "2026-12-03",
  "itens": [
   {
    "id": "i14-v2",
@@ -969,55 +969,6 @@
    ],
    "pastaMaterial": "",
    "pagina": "3ab85198-8c4e-8037-8f7b-f002aa6b5ce3"
-  },
-  {
-   "id": "k52",
-   "etapa": "captacao",
-   "numero": 52,
-   "titulo": "Como é calculado o valor de um projeto?",
-   "formato": "Reels [Tela dupla]",
-   "funcao": "Qualificar",
-   "blocos": [
-    {
-     "t": "Gancho",
-     "x": "Se você acha que o valor de um projeto depende apenas do tamanho do terreno..."
-    },
-    {
-     "t": "Narração (roteiro aprovado)",
-     "x": "Essa é uma impressão bastante comum.\nMas existem muitos fatores envolvidos.\nCada projeto é único.\nNós avaliamos o espaço, o nível de detalhamento, a complexidade, os objetivos da família e tudo aquilo que será desenvolvido.\nPor isso não existe um valor padrão.\nExiste um projeto pensado exclusivamente para cada cliente.\nSe você quer entender como funciona no seu caso, me chama no WhatsApp pelo link da bio."
-    },
-    {
-     "t": "Legenda",
-     "x": "O valor de um projeto paisagístico vai muito além dos metros quadrados.\n\nCada cliente possui objetivos, necessidades e espaços diferentes.\n\nÉ por isso que cada orçamento é elaborado de forma personalizada.\n\n🌿 Um projeto bem desenvolvido começa entendendo as pessoas antes mesmo de pensar nas plantas."
-    },
-    {
-     "t": "Material Necessário",
-     "x": "Obrigatório: gravação da Liliane mostrando um projeto aberto sobre a mesa e apontando alguns detalhes (sem dados de cliente).\nOpcional: fotos ou vídeo de detalhes do projeto para a metade de cima da tela. Se não tiver, o design cria."
-    }
-   ],
-   "pastaMaterial": "",
-   "pagina": "3ab85198-8c4e-80eb-a96e-e8e238c40a0f"
-  },
-  {
-   "id": "a64",
-   "etapa": "aprovado",
-   "numero": 64,
-   "titulo": "Que composição é essa? Projeto Haras Textor: pedras e pitosporo",
-   "formato": "Reels/composições",
-   "funcao": "Atrair",
-   "blocos": [
-    {
-     "t": "Legenda",
-     "x": "🌿 Que composição é essa?\nAqui temos o Pitosporo anão em primeiro plano, alecrim pendente, lavandas e capim-do-Texas, com um liquidamber que muda a cada estação. E as pedras não estão ali só de enfeite: elas contêm a lateral dos pisantes de acesso.\n\nO pitosporo traz o verde intenso e o volume. O capim e as lavandas trazem textura e leveza. E a pedra dá peso, leva o olhar pelo jardim e ainda cumpre uma função.\n\nNão é sobre encher o canteiro de plantas. É sobre dar a cada elemento um papel dentro do projeto.\n\n#paisagismo #composicaopaisagistica #pitosporo #lavanda #capimdotexas #jardim"
-    }
-   ],
-   "midia": {
-    "tipo": "video",
-    "arquivo": "videos/ideia-64-composicao-pedras-pitosporo.mp4",
-    "poster": "img/c64-poster.jpg"
-   },
-   "pagina": "41085198-8c4e-8059-8c48-fb03689d0fdb",
-   "publicacao": "2026-12-02T23:59:00-03:00"
   },
   {
    "id": "c60",
