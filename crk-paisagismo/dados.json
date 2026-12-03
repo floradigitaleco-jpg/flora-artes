@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-11-23",
+ "atualizadoEm": "2026-12-03",
  "itens": [
   {
    "id": "ideia-19",
@@ -253,6 +253,46 @@
    ],
    "pagina": "40a851988c4e81eaa1d4e9f172361d9c",
    "prioridade": "média"
+  },
+  {
+   "id": "roteiro-34",
+   "etapa": "roteiro",
+   "numero": 34,
+   "titulo": "Arquiteto, quando o cliente pergunta \"e lá fora, o que a gente coloca?\", você tem a resposta pronta?",
+   "formato": "Reels [Misto]",
+   "funcao": "Converter",
+   "prioridade": "altissima",
+   "pagina": "42b851988c4e81c5a5b5cc79ab920fa3",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Reels [Misto] · gancho, corpo, CTA · 35 a 40 s · a Camila fala para a câmera, intercalada com imagens de projetos (plantas, mobiliário e iluminação à noite)."
+    },
+    {
+     "t": "Gancho (0 a 3 s)",
+     "x": "Texto na tela: PLANTAS, MOBILIÁRIO E LUZ EXTERNA: QUEM DECIDE NO SEU PROJETO?\nFala: “Arquiteto, quando o seu cliente pergunta ‘e lá fora, o que a gente coloca?’, você tem essa resposta pronta?”\nImagem: Camila em pé num espaço externo de projeto da CRK, olhando para a câmera."
+    },
+    {
+     "t": "Corpo (3 a 30 s)",
+     "x": "(3 a 10 s) Fala: “Porque é aí que muito projeto bonito perde força: uma espécie que não aguenta o vento do litoral, um móvel que não foi feito pra ficar no sol, uma luminária que ofusca em vez de valorizar a fachada.”\nTexto na tela: VENTO · SOL · MARESIA\nImagem: cortes rápidos de folhagem ao vento, mobiliário externo e fachada iluminada à noite.\n\n(10 a 13 s) Fala: “E o pior: isso só aparece depois da entrega, quando quem assina o projeto é você.”\nTexto na tela: O PROBLEMA APARECE DEPOIS DA ENTREGA\n\n(13 a 25 s) Fala: “Eu sou a Camila, da CRK, e faço consultoria para arquitetos justamente nessa parte. Eu entro no seu projeto para escolher com você as plantas certas para o clima e para a rotina do cliente, o mobiliário externo e a iluminação que valoriza a arquitetura à noite.” [ajuste: Camila, inclua em uma frase como a consultoria funciona, por exemplo online ou presencial e o que o arquiteto recebe no final]\nTexto na tela: CONSULTORIA PARA ARQUITETOS: PLANTAS · MOBILIÁRIO · ILUMINAÇÃO EXTERNA\nImagem: sequência de projetos.\n\n(25 a 30 s) Fala: “Você continua com o projeto e com o cliente. Eu cuido para o lado de fora estar à altura do que você desenhou.”\nTexto na tela: O PROJETO CONTINUA SEU"
+    },
+    {
+     "t": "Chamada final (30 a 36 s)",
+     "x": "Fala: “Se você quer entregar o lado de fora com a mesma segurança do lado de dentro, clica no link da bio e me chama no WhatsApp.”\nTexto na tela: Clique no link da bio e me chame no WhatsApp"
+    },
+    {
+     "t": "Narração (texto corrido)",
+     "x": "Arquiteto, quando o seu cliente pergunta “e lá fora, o que a gente coloca?”, você tem essa resposta pronta? Porque é aí que muito projeto bonito perde força: uma espécie que não aguenta o vento do litoral, um móvel que não foi feito pra ficar no sol, uma luminária que ofusca em vez de valorizar a fachada. E o pior: isso só aparece depois da entrega, quando quem assina o projeto é você. Eu sou a Camila, da CRK, e faço consultoria para arquitetos justamente nessa parte. Eu entro no seu projeto para escolher com você as plantas certas para o clima e para a rotina do cliente, o mobiliário externo e a iluminação que valoriza a arquitetura à noite. Você continua com o projeto e com o cliente. Eu cuido para o lado de fora estar à altura do que você desenhou. Se você quer entregar o lado de fora com a mesma segurança do lado de dentro, clica no link da bio e me chama no WhatsApp."
+    },
+    {
+     "t": "Legenda",
+     "x": "Arquiteto, o lado de fora também assina o seu projeto. 🌿\n\nEscolher as espécies certas para o clima do litoral, o mobiliário que aguenta sol e chuva e a iluminação que valoriza a fachada à noite são decisões que fazem a área externa conversar com a arquitetura, ou desfazer o que foi pensado por dentro.\n\nNa consultoria da CRK para arquitetos, eu entro no seu projeto para tomar essas decisões com você: plantas, mobiliário e luminárias externas. O projeto e o cliente continuam seus.\n\nAtendo Florianópolis e região.\n\nQuer entregar o espaço externo com a mesma segurança do interior? Clique no link da bio e me chame no WhatsApp.\n\n#paisagismo #arquitetura #arquitetos #paisagismoflorianopolis #arquiteturaflorianopolis #consultoriadepaisagismo #iluminacaoexterna #mobiliarioexterno #crkpaisagismo"
+    },
+    {
+     "t": "O que precisamos",
+     "x": "Obrigatório: vídeo da Camila falando a narração para a câmera, na vertical, de preferência num espaço externo de projeto (pode gravar em partes).\nOpcional: imagens de projetos com espécies em destaque, mobiliário externo e iluminação à noite; renders do Studio 3D com área externa. Se não tiver, o design usa o acervo de projetos reais da CRK."
+    }
+   ]
   },
   {
    "id": "roteiro-14",
