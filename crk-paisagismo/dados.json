@@ -759,34 +759,6 @@
    "prioridade": "média"
   },
   {
-   "id": "ideia-28",
-   "etapa": "ideia",
-   "numero": 28,
-   "titulo": "Fotos do projeto pronto Bosco di Pietra",
-   "formato": "Carrossel",
-   "funcao": "",
-   "blocos": [
-    {
-     "t": "Análise",
-     "x": "**A dor:** a definir.\n**Função do conteúdo:** caso real, com as fotos do projeto pronto Bosco di Pietra."
-    },
-    {
-     "t": "Gancho",
-     "x": "A definir."
-    },
-    {
-     "t": "Formato de execução",
-     "x": "**Carrossel:** formato e legenda ainda a definir.\n**Faz sentido este formato? Ou prefere outro?** Responda na observação."
-    },
-    {
-     "t": "O que precisamos",
-     "x": "**Obrigatório:** fotos do projeto pronto Bosco di Pietra (o link do material ainda está pendente).\n**Opcional:** nada."
-    }
-   ],
-   "pagina": "407851988c4e81d18a46db9f155e1101",
-   "prioridade": "alta"
-  },
-  {
    "id": "roteiro-29",
    "etapa": "roteiro",
    "numero": 29,
