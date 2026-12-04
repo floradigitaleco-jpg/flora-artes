@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-03",
+ "atualizadoEm": "2026-12-04",
  "itens": [
   {
    "id": "ideia-19",
@@ -252,6 +252,34 @@
     }
    ],
    "pagina": "40a851988c4e81eaa1d4e9f172361d9c",
+   "prioridade": "média"
+  },
+  {
+   "id": "ideia-35",
+   "etapa": "ideia",
+   "numero": 35,
+   "titulo": "Casa nova, rotina nova: o espaço externo é onde ela começa a ganhar forma",
+   "formato": "Carrossel [Editorial]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Análise",
+     "x": "**A dor:** quem está se mudando ou terminando a casa nova imagina uma rotina diferente (café ao ar livre, filhos brincando, receber amigos), mas pensa no espaço externo como algo para \"ver depois\" e acaba repetindo a vida da casa antiga.\n**Função do conteúdo:** Atrair. Fala de um desejo que muita gente vive na mudança e apresenta o olhar da Camila: o projeto começa pela vida que a pessoa quer ter, não pelas plantas."
+    },
+    {
+     "t": "Gancho",
+     "x": "“Casa nova é a chance de viver diferente. E boa parte dessa vida nova acontece do lado de fora.”"
+    },
+    {
+     "t": "Formato de execução",
+     "x": "**Carrossel [Editorial] (Raciocínio):** texto mais reflexivo, com fotos reais de projetos da CRK em clima de revista.\n**Faz sentido este formato? Ou prefere outro?** Responda na observação."
+    },
+    {
+     "t": "O que precisamos",
+     "x": "**Obrigatório:** nada.\n**Opcional:** 2 ou 3 fotos reais de áreas externas de projetos da CRK em uso (mesa posta, rede, criança brincando, de costas ou sem identificar o cliente), de preferência com luz da manhã ou fim de tarde. Se não tiver, o design cria a partir do acervo."
+    }
+   ],
+   "pagina": "42c851988c4e818a9bb4c56a1a12d14f",
    "prioridade": "média"
   },
   {
