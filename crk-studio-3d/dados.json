@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Studio 3D",
- "atualizadoEm": "2026-12-02",
+ "atualizadoEm": "2026-12-05",
  "itens": [
   {
    "id": "i20",
@@ -316,6 +316,58 @@
    ],
    "prioridade": "media",
    "ordem": 11
+  },
+  {
+   "id": "r46",
+   "etapa": "roteiro",
+   "numero": 46,
+   "pagina": "42885198-8c4e-8033-90ca-c7813095b143",
+   "titulo": "Projeto @cs_paisagismo",
+   "formato": "Carrossel [Véu]",
+   "blocos": [
+    {
+     "t": "Formato",
+     "x": "Carrossel [Véu], estrutura Imagem e legenda, 7 slides (A.P.E.C.). Cada slide é um render do projeto em tela cheia com um véu suave sobre a faixa do texto. Texto curto, pensado para o celular."
+    },
+    {
+     "t": "Slide 1 (Atrair)",
+     "x": "Seu cliente aprovaria esse jardim antes da obra?\nImagem: o render mais completo do projeto, vista geral, com o jardim inteiro e a casa ao fundo. Luz de dia, cores fiéis."
+    },
+    {
+     "t": "Slide 2 (Permanecer)",
+     "x": "Planta baixa mostra onde. O render mostra como vai ser viver ali.\nImagem: vista aérea ou de cima, em que dê para ler os caminhos e as áreas do jardim."
+    },
+    {
+     "t": "Slide 3 (Permanecer)",
+     "x": "Cada volume e cada cor no lugar certo.\nImagem: render que mostre a composição das plantas (alturas, cores e texturas) em primeiro plano."
+    },
+    {
+     "t": "Slide 4 (Permanecer)",
+     "x": "Materiais que o cliente reconhece de longe.\nImagem: render com piso, pergolado, deck ou mobiliário em evidência, mostrando textura e acabamento."
+    },
+    {
+     "t": "Slide 5 (Envolver)",
+     "x": "Quanto tempo você gasta explicando o que o cliente ainda não enxerga?\nImagem: render em perspectiva de quem caminha pelo jardim (altura dos olhos)."
+    },
+    {
+     "t": "Slide 6 (Permanecer)",
+     "x": "Com a imagem, a dúvida vira um \"sim\".\nImagem: o render mais acolhedor do projeto (área de estar, luz suave)."
+    },
+    {
+     "t": "Slide 7 (Concluir, CTA)",
+     "x": "Você desenvolve o projeto. Eu cuido da representação 3D. Fale comigo pelo link da bio.\nProjeto: @cs_paisagismo · Renderização: CRK Studio 3D\nImagem: um detalhe do projeto desfocado ao fundo, com o véu mais forte para dar leitura ao texto. Logo da CRK Studio 3D."
+    },
+    {
+     "t": "Legenda",
+     "x": "Seu cliente consegue ver a composição das plantas com esse acabamento antes da obra?\n\nNo paisagismo, o desafio é fazer o cliente enxergar o que ainda não existe. Planta baixa e lista de espécies não mostram como os volumes, as cores e as texturas vão conversar no jardim. Sem imagem, a dúvida trava a aprovação.\n\nCom o render, ele vê o jardim de cima e de dentro: os caminhos, o pergolado, as forrações e cada planta no lugar certo. A decisão fica mais rápida e o projeto ganha valor aos olhos dele.\n\nVocê desenvolve o projeto. Eu cuido da representação 3D.\n\nQuer apresentar seu próximo jardim assim? Me chame pelo link da bio ou pelo WhatsApp.\n\nProjeto: @cs_paisagismo\nRenderização: CRK Studio 3D\n\n#render3d #renderização3d #paisagismo #projetodepaisagismo #paisagismo3d #jardim #visualização3d #paisagista"
+    },
+    {
+     "t": "Material Necessário",
+     "x": "Obrigatório: nada. As 6 imagens do projeto já estão na pasta do material.\nOpcional: confirmar que as 6 imagens da pasta são os renders finais do projeto @cs_paisagismo e que a autora autoriza a divulgação com a marcação.\nOpcional: se houver uma imagem noturna ou um detalhe de material do mesmo projeto, ela entra no slide 4 ou 6."
+    }
+   ],
+   "pastaMaterial": "https://drive.google.com/drive/folders/1nOEbf0AeXZOIzL2Wxtr8sTNS0wzPJOgy?usp=drive_link",
+   "ordem": 12
   }
  ]
 }
