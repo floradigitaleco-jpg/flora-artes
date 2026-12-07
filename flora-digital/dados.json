@@ -1,6 +1,6 @@
 {
  "cliente": "Flora Digital",
- "atualizadoEm": "2026-12-06",
+ "atualizadoEm": "2026-12-07",
  "itens": [
   {
    "id": "i38",
@@ -1135,6 +1135,125 @@
     ]
    },
    "pagina": "40585198-8c4e-81ba-9933-e65946e1e332"
+  },
+  {
+   "id": "cr15",
+   "pagina": "40685198-8c4e-812e-a7af-e26bdf27b1e2",
+   "etapa": "criativo",
+   "numero": 15,
+   "titulo": "O cliente que fecha hoje te viu pela primeira vez há muito tempo",
+   "formato": "Stories [Lembrete]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Publicação",
+     "x": "1 story, sem figurinha. Pode ser programado."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/ideia15-stories-lembrete.png"
+    ]
+   }
+  },
+  {
+   "id": "cr17",
+   "pagina": "40685198-8c4e-817c-ad34-c0ab25506d21",
+   "etapa": "criativo",
+   "numero": 17,
+   "titulo": "O erro de copiar o estilo de quem você admira",
+   "formato": "Estático [Leia a legenda]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Admirar o trabalho de outra paisagista é saudável. O erro começa quando a referência vira modelo: mesma paleta, mesmo tom de voz, mesmo tipo de post. O perfil fica bonito, mas deixa de parecer com você.\n\nO que costuma acontecer: o cliente que gostaria do seu estilo não reconhece o seu trabalho, e quem gosta do estilo copiado procura a referência original.\n\nUm caminho mais seguro: use a referência para entender o que você gosta, mas parta do seu trabalho. Quais são as cores, os materiais e o jeito de explicar que só você tem?\n\nSe quiser conversar sobre como o seu perfil pode refletir o seu estilo, me chama no direct."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/ideia17-estatico.png"
+    ]
+   }
+  },
+  {
+   "id": "cr21",
+   "pagina": "40885198-8c4e-8186-bfe3-c3e5010175dc",
+   "etapa": "criativo",
+   "numero": 21,
+   "titulo": "Seu projeto é premiado, mas o perfil parece de outra pessoa: o cliente percebe",
+   "formato": "Carrossel [Véu]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Um projeto premiado merece um perfil que acompanhe o nível do trabalho. Quando a imagem do perfil fica distante da qualidade do projeto, o cliente percebe, mesmo sem saber explicar. Se um cliente abrisse o seu perfil agora, ele reconheceria o seu projeto? Se quiser conversar sobre como aproximar as duas coisas, me chama no direct."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/ideia21-carrossel-veu-slide-1.png",
+     "img/ideia21-carrossel-veu-slide-2.png",
+     "img/ideia21-carrossel-veu-slide-3.png",
+     "img/ideia21-carrossel-veu-slide-4.png",
+     "img/ideia21-carrossel-veu-slide-5.png",
+     "img/ideia21-carrossel-veu-slide-6.png",
+     "img/ideia21-carrossel-veu-slide-7.png"
+    ]
+   }
+  },
+  {
+   "id": "cr24",
+   "pagina": "40a85198-8c4e-81e4-a7e9-cd0cd27537ef",
+   "etapa": "criativo",
+   "numero": 24,
+   "titulo": "Complete a frase: meu último cliente chegou por...",
+   "formato": "Stories [Moldura]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Publicação",
+     "x": "3 stories, publicar à mão.\nFigurinha (manual): Moldura \"Meu último cliente chegou por...\" no story 1. No story 2, colocar as respostas nos espaços pontilhados, sem nomes."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/ideia24-stories-moldura-1.png",
+     "img/ideia24-stories-moldura-2.png",
+     "img/ideia24-stories-moldura-3.png"
+    ]
+   }
+  },
+  {
+   "id": "cr25",
+   "pagina": "40a85198-8c4e-811e-95eb-d2ec42bb1d40",
+   "etapa": "criativo",
+   "numero": 25,
+   "titulo": "O depoimento que o cliente aceita dar, se você pedir do jeito certo",
+   "formato": "Carrossel [Marcador]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Pedir depoimento não precisa ser desconfortável. Peça no momento certo, com perguntas específicas, facilite a resposta e confirme a autorização de uso. O depoimento vira prova para o próximo cliente decidir. Quando foi a última vez que você pediu um? Se quiser conversar sobre como organizar isso, me chama no direct."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "img/ideia25-carrossel-marcador-slide-1.png",
+     "img/ideia25-carrossel-marcador-slide-2.png",
+     "img/ideia25-carrossel-marcador-slide-3.png",
+     "img/ideia25-carrossel-marcador-slide-4.png",
+     "img/ideia25-carrossel-marcador-slide-5.png",
+     "img/ideia25-carrossel-marcador-slide-6.png",
+     "img/ideia25-carrossel-marcador-slide-7.png"
+    ]
+   }
   }
  ]
 }
