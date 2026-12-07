@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-04",
+ "atualizadoEm": "2026-12-07",
  "itens": [
   {
    "id": "ideia-19",
@@ -904,6 +904,33 @@
    "pastaMaterial": "",
    "pagina": "407851988c4e818796e4ddc4a99fbbb5",
    "prioridade": "média"
+  },
+  {
+   "id": "criativo-20",
+   "etapa": "criativo",
+   "numero": 20,
+   "titulo": "Com orçamento limitado, a ordem das decisões importa mais do que a quantidade de plantas",
+   "formato": "Carrossel [Numerado]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Orçamento curto não precisa virar espaço externo improvisado. O que faz diferença é a ordem das decisões: primeiro o que organiza o espaço (níveis, circulação, drenagem), depois o que é difícil de refazer (irrigação, iluminação, infraestrutura) e só então o plantio, que pode acontecer por fases. Assim, o projeto fica completo no papel e a execução acompanha o seu momento. Se você está planejando a área externa e quer entender por onde começar, clique na bio e fale comigo."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "criativos/i20-1.jpg",
+     "criativos/i20-2.jpg",
+     "criativos/i20-3.jpg",
+     "criativos/i20-4.jpg",
+     "criativos/i20-5.jpg",
+     "criativos/i20-6.jpg",
+     "criativos/i20-7.jpg"
+    ]
+   },
+   "pagina": "407851988c4e81008776e769b6ba13ee"
   }
  ]
 }
