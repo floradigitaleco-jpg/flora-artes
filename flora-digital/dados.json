@@ -1,6 +1,6 @@
 {
  "cliente": "Flora Digital",
- "atualizadoEm": "2026-12-07",
+ "atualizadoEm": "2026-12-09",
  "itens": [
   {
    "id": "i38",
@@ -930,38 +930,6 @@
    "pagina": "40685198-8c4e-811a-aac5-da9e74544424"
   },
   {
-   "id": "c23",
-   "pagina": "40a85198-8c4e-81cf-bcc4-c60050cb7b1a",
-   "etapa": "captacao",
-   "numero": 23,
-   "titulo": "Pesquise o seu nome no Google: é isso que o cliente vê antes de te chamar",
-   "formato": "Reels [Misto] · 35 a 40 s",
-   "funcao": "Atrair",
-   "prioridade": "media",
-   "blocos": [
-    {
-     "t": "Formato",
-     "x": "Reels [Misto] · 35 a 40 s · método Giullya Becker (início, desenvolvimento, fechamento) com gancho, corpo e CTA. A Dominik fala para a câmera e a gravação da busca no Google entra sobre a fala. Capa sugerida: Pessoa (a Dominik em quadro, com a barra de busca do Google e o texto VOCÊ JÁ FEZ ISSO?)."
-    },
-    {
-     "t": "O que falta captar",
-     "x": "**Obrigatório:** (1) gravação da Dominik falando para a câmera, 35 a 40 s, meio corpo, luz natural, na pasta Material da ideia; (2) gravação de tela da busca: digitando o nome, os resultados, rolando até as avaliações e abrindo uma aba anônima. Preferir a busca real do seu próprio nome ou da Flora Digital, sem dados de clientes. Se usar um nome fictício, escrever \"exemplo ilustrativo\" na tela.\n**Opcional:** um print de como o seu perfil do Instagram e o seu site aparecem na busca, sem dados de clientes. Se não tiver, o design cria a arte e a simulação da busca na identidade visual da Flora."
-    },
-    {
-     "t": "Roteiro (resumo)",
-     "x": "**Gancho · 0 a 3 s:** \"Pesquise o seu nome no Google agora.\" Texto na tela: VOCÊ JÁ FEZ ISSO?\n**Corpo · 3 a 28 s:** \"É isso que o cliente vê antes de te chamar. Quando alguém te indica, ele costuma pesquisar você antes de ligar. E o que aparece? Instagram, site, avaliações, fotos. Tudo isso conta a história do seu trabalho antes de você falar uma palavra. Se for pouco, antigo ou não combinar com o seu projeto, a conversa pode acabar antes de começar. E o problema nem é o seu trabalho.\"\n**Fechamento · 28 a 40 s:** \"Faça isso hoje: aba anônima, pesquise o seu nome e anote o que aparece.\" CTA: \"Quer ser encontrada por quem já procura paisagista? Me segue: no próximo vídeo eu mostro [ajuste: tema do próximo vídeo].\""
-    },
-    {
-     "t": "Narração (texto corrido)",
-     "x": "Pesquise o seu nome no Google agora. É isso que o cliente vê antes de te chamar. Quando alguém te indica, ele costuma pesquisar você antes de ligar. E o que aparece? Instagram, site, avaliações, fotos. Tudo isso conta a história do seu trabalho antes de você falar uma palavra. Se for pouco, antigo ou não combinar com o seu projeto, a conversa pode acabar antes de começar. E o problema nem é o seu trabalho. Faça isso hoje: aba anônima, pesquise o seu nome e anote o que aparece. Quer ser encontrada por quem já procura paisagista? Me segue: no próximo vídeo eu mostro [ajuste: tema do próximo vídeo]."
-    },
-    {
-     "t": "Observação",
-     "x": "Para Captação. Falta a gravação da Dominik e a gravação de tela da busca. A pasta de material da ideia 23 ainda não existe no Drive. Sem promessa de posição no Google: o que cada pessoa vê varia com local e histórico de busca, por isso a aba anônima. Não mostrar dados de clientes. Falta definir o tema do próximo vídeo."
-    }
-   ]
-  },
-  {
    "id": "c20",
    "pagina": "40885198-8c4e-812e-8375-c4f2b22bb6fa",
    "etapa": "captacao",
@@ -1137,9 +1105,9 @@
    "pagina": "40585198-8c4e-81ba-9933-e65946e1e332"
   },
   {
-   "id": "cr15",
+   "id": "a15",
    "pagina": "40685198-8c4e-812e-a7af-e26bdf27b1e2",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 15,
    "titulo": "O cliente que fecha hoje te viu pela primeira vez há muito tempo",
    "formato": "Stories [Lembrete]",
@@ -1158,9 +1126,9 @@
    }
   },
   {
-   "id": "cr17",
+   "id": "a17",
    "pagina": "40685198-8c4e-817c-ad34-c0ab25506d21",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 17,
    "titulo": "O erro de copiar o estilo de quem você admira",
    "formato": "Estático [Leia a legenda]",
@@ -1179,9 +1147,9 @@
    }
   },
   {
-   "id": "cr21",
+   "id": "a21",
    "pagina": "40885198-8c4e-8186-bfe3-c3e5010175dc",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 21,
    "titulo": "Seu projeto é premiado, mas o perfil parece de outra pessoa: o cliente percebe",
    "formato": "Carrossel [Véu]",
