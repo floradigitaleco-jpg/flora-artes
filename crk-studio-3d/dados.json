@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Studio 3D",
- "atualizadoEm": "2026-12-07",
+ "atualizadoEm": "2026-12-16",
  "itens": [
   {
    "id": "i20",
@@ -318,56 +318,50 @@
    "ordem": 11
   },
   {
-   "id": "r46",
+   "id": "r47",
    "etapa": "roteiro",
-   "numero": 46,
-   "pagina": "42885198-8c4e-8033-90ca-c7813095b143",
-   "titulo": "Projeto @cs_paisagismo",
-   "formato": "Carrossel [Véu]",
+   "numero": 47,
+   "pagina": "43885198-8c4e-8104-ac3c-c44277a72e87",
+   "titulo": "Vídeo 1 | Vídeos 3D: para que serve e como funciona",
+   "formato": "Reels",
    "blocos": [
     {
-     "t": "Formato",
-     "x": "Carrossel [Véu], estrutura Imagem e legenda, 7 slides (A.P.E.C.). Cada slide é um render do projeto em tela cheia com um véu suave sobre a faixa do texto. Texto curto, pensado para o celular."
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Imagina se você conseguisse mostrar todos os ângulos do seu projeto para o cliente, num só vídeo.\n2. E se o seu cliente pudesse ver o projeto em vídeo, como se já estivesse lá dentro?\n3. Você sabia que dá para apresentar o seu projeto em vídeo?\n4. Seu cliente entende cada ambiente, mas não consegue imaginar como é passar de um para o outro?\n5. Imagina apresentar o seu projeto e o cliente pedir para ver o vídeo de novo."
     },
     {
-     "t": "Slide 1 (Atrair)",
-     "x": "Seu cliente aprovaria esse jardim antes da obra?\nImagem: o render mais completo do projeto, vista geral, com o jardim inteiro e a casa ao fundo. Luz de dia, cores fiéis."
+     "t": "Corpo",
+     "x": "É para isso que serve o vídeo 3D: ele leva o seu cliente para dentro do projeto e mostra cada ângulo, do jeito que ele vai viver o espaço.\n\nO vídeo é um percurso pelo seu projeto. A câmera caminha pelos ambientes e mostra como um espaço se conecta ao outro.\n\nNa planta, o cliente vê onde cada coisa fica. No vídeo, ele sente como é estar ali.\n\nE é aí que a reunião muda.\n\nO cliente para de tentar imaginar e começa a decidir. Você tira as dúvidas antes da obra e chega mais rápido ao \"sim\".\n\nEle é para arquitetos e paisagistas que querem vender o projeto com mais clareza, aprovar com o cliente e apresentar tudo antes de executar.\n\nE como funciona na prática?\n\nVocê me envia o projeto: [ajuste: plantas, cortes, arquivo 3D, referências de materiais e de plantas].\n\nEu monto o modelo e defino com você o caminho da câmera.\n\nVocê recebe uma prévia e pede os ajustes. São [ajuste: número] rodadas de revisão.\n\nEm [ajuste: prazo médio], você recebe o vídeo pronto em [ajuste: formato], para mostrar na reunião ou enviar ao cliente.\n\nTudo online, de onde você estiver. O projeto continua sendo seu. Eu cuido da representação."
     },
     {
-     "t": "Slide 2 (Permanecer)",
-     "x": "Planta baixa mostra onde. O render mostra como vai ser viver ali.\nImagem: vista aérea ou de cima, em que dê para ler os caminhos e as áreas do jardim."
-    },
-    {
-     "t": "Slide 3 (Permanecer)",
-     "x": "Cada volume e cada cor no lugar certo.\nImagem: render que mostre a composição das plantas (alturas, cores e texturas) em primeiro plano."
-    },
-    {
-     "t": "Slide 4 (Permanecer)",
-     "x": "Materiais que o cliente reconhece de longe.\nImagem: render com piso, pergolado, deck ou mobiliário em evidência, mostrando textura e acabamento."
-    },
-    {
-     "t": "Slide 5 (Envolver)",
-     "x": "Quanto tempo você gasta explicando o que o cliente ainda não enxerga?\nImagem: render em perspectiva de quem caminha pelo jardim (altura dos olhos)."
-    },
-    {
-     "t": "Slide 6 (Permanecer)",
-     "x": "Com a imagem, a dúvida vira um \"sim\".\nImagem: o render mais acolhedor do projeto (área de estar, luz suave)."
-    },
-    {
-     "t": "Slide 7 (Concluir, CTA)",
-     "x": "Você desenvolve o projeto. Eu cuido da representação 3D. Fale comigo pelo link da bio.\nProjeto: @cs_paisagismo · Renderização: CRK Studio 3D\nImagem: um detalhe do projeto desfocado ao fundo, com o véu mais forte para dar leitura ao texto. Logo da CRK Studio 3D."
-    },
-    {
-     "t": "Legenda",
-     "x": "Seu cliente consegue ver a composição das plantas com esse acabamento antes da obra?\n\nNo paisagismo, o desafio é fazer o cliente enxergar o que ainda não existe. Planta baixa e lista de espécies não mostram como os volumes, as cores e as texturas vão conversar no jardim. Sem imagem, a dúvida trava a aprovação.\n\nCom o render, ele vê o jardim de cima e de dentro: os caminhos, o pergolado, as forrações e cada planta no lugar certo. A decisão fica mais rápida e o projeto ganha valor aos olhos dele.\n\nVocê desenvolve o projeto. Eu cuido da representação 3D.\n\nQuer apresentar seu próximo jardim assim? Me chame pelo link da bio ou pelo WhatsApp.\n\nProjeto: @cs_paisagismo\nRenderização: CRK Studio 3D\n\n#render3d #renderização3d #paisagismo #projetodepaisagismo #paisagismo3d #jardim #visualização3d #paisagista"
-    },
-    {
-     "t": "Material Necessário",
-     "x": "Obrigatório: nada. As 6 imagens do projeto já estão na pasta do material.\nOpcional: confirmar que as 6 imagens da pasta são os renders finais do projeto @cs_paisagismo e que a autora autoriza a divulgação com a marcação.\nOpcional: se houver uma imagem noturna ou um detalhe de material do mesmo projeto, ela entra no slide 4 ou 6."
+     "t": "Chamada final",
+     "x": "Para contratar, me chama no WhatsApp do link da bio [ajuste: confirmar canal] e me conta sobre o seu projeto. E se você quer apresentar melhor até os projetos que não pedem vídeo, me segue: no próximo eu mostro como funcionam as imagens 3D."
     }
    ],
-   "pastaMaterial": "https://drive.google.com/drive/folders/1nOEbf0AeXZOIzL2Wxtr8sTNS0wzPJOgy?usp=drive_link",
-   "ordem": 12
+   "prioridade": "altissima"
+  },
+  {
+   "id": "r48",
+   "etapa": "roteiro",
+   "numero": 48,
+   "pagina": "43885198-8c4e-811d-8781-d9c626a101b8",
+   "titulo": "Vídeo 2 | Imagens 3D: para que serve e como funciona",
+   "formato": "Reels",
+   "blocos": [
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Seu cliente olha a planta, concorda com tudo… e sai da reunião sem conseguir imaginar como vai ficar?\n2. Seu projeto pode estar impecável e, mesmo assim, não ganhar o \"sim\" do cliente.\n3. Você cobra pelo seu conhecimento, mas o cliente só valoriza o que consegue ver.\n4. Quantas vezes você já explicou o mesmo projeto para o mesmo cliente?\n5. \"Eu entendi onde fica cada coisa, mas não consigo ver.\" Você já ouviu isso de um cliente?"
+    },
+    {
+     "t": "Corpo",
+     "x": "É para isso que serve a imagem 3D: ela mostra ao seu cliente como o projeto vai ficar, antes de qualquer coisa ser construída.\n\nÉ o seu projeto em imagem, com luz, materiais e plantas no lugar.\n\nO cliente não precisa mais traduzir planta, corte e referência. Ele olha e entende.\n\nE quando ele entende, ele valoriza.\n\nA imagem mostra o trabalho que estava escondido no desenho. Ajuda você a vender o projeto, aprovar com o cliente e apresentar tudo antes de executar.\n\nÉ para arquitetos e paisagistas que querem apresentar com mais segurança, sem precisar aprender 3D ou montar uma equipe para isso.\n\nE tem um detalhe que faz diferença.\n\nEu também sou paisagista. Então as plantas entram com o porte, a composição e o lugar que você projetou.\n\nComo funciona: você me envia o projeto [ajuste: o que enviar].\n\nA gente define juntos os ângulos mais importantes [ajuste: quantidade de imagens].\n\nEu produzo e te mando para revisar. São [ajuste: número] rodadas de revisão.\n\nEm [ajuste: prazo médio], você recebe as imagens em [ajuste: formato e resolução], prontas para a apresentação.\n\nO projeto continua sendo seu. Eu cuido da representação."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Para contratar, me chama no WhatsApp do link da bio [ajuste: confirmar canal] e me conta sobre o seu projeto. E se você ainda não viu, volta no vídeo anterior: lá eu mostro como funciona o vídeo 3D."
+    }
+   ],
+   "prioridade": "altissima"
   },
   {
    "id": "c07",

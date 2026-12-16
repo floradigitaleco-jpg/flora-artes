@@ -1,6 +1,6 @@
 {
  "cliente": "Liliane Amarante",
- "atualizadoEm": "2026-12-15",
+ "atualizadoEm": "2026-12-16",
  "itens": [
   {
    "id": "i14-v2",
@@ -690,39 +690,6 @@
     }
    ],
    "pagina": "41c85198-8c4e-81df-93c4-d08abfbb7746"
-  },
-  {
-   "id": "k59-v2",
-   "etapa": "captacao",
-   "numero": 59,
-   "titulo": "Tem criança ou pet em casa? O que pensar antes de escolher as plantas",
-   "formato": "Reels [Tela dupla]",
-   "funcao": "Qualificar",
-   "blocos": [
-    {
-     "t": "Falta só o áudio",
-     "x": "O vídeo já foi gravado, obrigada! Falta só você enviar o resto da narração em áudio. Assim que mandar, este conteúdo segue para a edição."
-    },
-    {
-     "t": "Gancho",
-     "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto."
-    },
-    {
-     "t": "Narração (roteiro aprovado)",
-     "x": "Tem criança ou pet em casa? Antes de escolher as plantas, pense nisto. Quando a família tem criança ou animal de estimação, o jardim precisa funcionar de outro jeito. Eu começo pelo uso: onde as crianças vão correr e brincar, por onde o pet vai circular e onde fica o canto de descanso. Só depois eu escolho as plantas, com critério para cada área, pensando em quem vai estar ali todos os dias. Assim o espaço fica bonito e continua fazendo sentido para a vida da família. Salva este vídeo e me conta nos comentários: quem usa o seu jardim, crianças, pets ou os dois?"
-    },
-    {
-     "t": "Legenda",
-     "x": "Quando a casa tem criança ou pet, o jardim precisa ser pensado de outro jeito. 🌿\n\nAntes de escolher as plantas, eu observo como a família vive: onde as crianças brincam, por onde o pet circula, onde ficam os momentos de descanso. É a partir desse uso que organizo o espaço e escolho a vegetação de cada área.\n\nPorque um jardim não precisa apenas combinar com a casa. Ele precisa funcionar para quem vive nele todos os dias.\n\nQuem usa o seu jardim: crianças, pets ou os dois? Conta aqui nos comentários.\n\nSe quiser conversar sobre o seu espaço, fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
-    },
-    {
-     "t": "Material Necessário",
-     "x": "Obrigatório: gravação sua (de 30 s a 1 min, sem cenário especial) falando a narração. Se quiser citar plantas a evitar ou cuidados específicos, você mesma diz quais; a narração não cita espécies.\nOpcional: fotos ou vídeos de jardins de projeto em que crianças ou pets usam o espaço (com autorização do cliente). Se não tiver, o design cria."
-    }
-   ],
-   "pagina": "40785198-8c4e-819e-830f-d5a41c8fb366",
-   "prioridade": "alta",
-   "pastaMaterial": ""
   },
   {
    "id": "k09",
