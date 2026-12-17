@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-16",
+ "atualizadoEm": "2026-12-17",
  "itens": [
   {
    "id": "ideia-19",
@@ -803,124 +803,424 @@
    "prioridade": "média"
   },
   {
-   "id": "roteiro-37",
+   "id": "roteiro-42",
    "etapa": "roteiro",
-   "numero": 37,
-   "titulo": "Serviço · Consultoria de paisagismo",
+   "numero": 42,
+   "titulo": "Privacidade com paisagismo",
    "formato": "Reels",
-   "funcao": "Converter",
+   "funcao": "Atrair",
    "blocos": [
     {
+     "t": "Como usar",
+     "x": "Este roteiro combina com os ganchos 1, 2 e 3."
+    },
+    {
      "t": "Gancho (0 a 3 s), escolha um",
-     "x": "1. A planta mais bonita do garden pode ser a pior escolha para a sua casa.\n2. Você já comprou uma planta linda que morreu em poucos meses? A culpa provavelmente não foi sua.\n3. Quase todo mundo começa a área externa pelo lugar errado: comprando planta.\n4. Se você olha para a sua área externa e não sabe por onde começar, presta atenção.\n5. Nem todo espaço externo precisa de projeto. Às vezes, uma boa orientação resolve."
+     "x": "1. Você evita usar a sua área externa porque sente que alguém está olhando?\n2. Você sabia que a falta de privacidade pode ser resolvida com paisagismo?\n3. Você sabia que dá para ter privacidade sem muro, só com plantas?"
     },
     {
      "t": "Corpo",
-     "x": "Sol, vento, tamanho do espaço e a sua rotina mudam tudo na hora de escolher. E escolher no olho costuma sair caro.\n\nÉ para isso que existe a consultoria de paisagismo.\n\nEu vou até a sua casa, olho o espaço com você e a gente decide junto: quais plantas usar, onde colocar e como cuidar. [ajuste: em uma frase, o que a pessoa recebe no final.]\n\nÉ para quem já tem a casa pronta, ou está terminando a obra, e quer acertar sem precisar de um projeto completo.\n\nAtendo de preferência presencialmente, em Florianópolis e região. E também online, para o Brasil e o exterior, com as fotos e medidas que eu te peço.\n\nMas atenção: se o seu espaço precisa de obra, de estrutura ou de começar do zero, a consultoria não basta. Aí o caminho é o projeto, e é dele que eu falo no próximo vídeo."
+     "x": "A privacidade pode ser resolvida com um projeto de paisagismo bem pensado.\n\nO paisagismo cria uma barreira verde: plantas escolhidas e posicionadas para bloquear a vista de quem está de fora.\n\nMas não é só plantar qualquer coisa na divisa.\n\nPrimeiro, eu olho de onde vem a vista: do vizinho, da rua, de um prédio mais alto. Isso define a altura que a barreira precisa ter.\n\nDepois, eu monto camadas. Plantas mais baixas na frente, médias no meio e altas atrás. Assim a privacidade começa no chão e vai até onde precisa.\n\nE a escolha da planta faz toda a diferença. Ela precisa ser cheia desde a parte de baixo, crescer no ritmo certo e ter uma manutenção que caiba na sua rotina.\n\nO resultado é uma área externa protegida, sem levantar um muro alto e sem perder o verde, a luz e a ventilação."
     },
     {
      "t": "Chamada final",
-     "x": "Quer saber se a consultoria resolve o seu caso?\nClique no link da bio e me chame no WhatsApp."
+     "x": "Quer usar a sua área externa sem a sensação de estar sendo observada?\nClique no link da bio e me chame no WhatsApp."
     }
    ],
-   "pagina": "438851988c4e81b6900ccc6d10048a2d",
-   "prioridade": "altissima"
+   "pagina": "438851988c4e818b83c6e63efc21d7fa",
+   "prioridade": "alta"
   },
   {
-   "id": "roteiro-38",
+   "id": "roteiro-44",
    "etapa": "roteiro",
-   "numero": 38,
-   "titulo": "Serviço · Projeto de paisagismo completo",
+   "numero": 44,
+   "titulo": "Preparo da terra depois da obra",
    "formato": "Reels",
-   "funcao": "Converter",
+   "funcao": "Atrair",
    "blocos": [
     {
-     "t": "Gancho (0 a 3 s), escolha um",
-     "x": "1. Você sabe exatamente como quer a sua sala. Mas e o lado de fora?\n2. Sua casa ficou linda por dentro. Mas lá fora ainda não parece a sua casa.\n3. Medo de investir na área externa e não gostar do resultado?\n4. Você quer uma área externa bonita, mas sem virar mais uma tarefa na sua rotina?\n5. Ter uma área externa que a família realmente usa não depende de mais plantas."
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra, mostrando a terra."
     },
     {
-     "t": "Corpo",
-     "x": "É para isso que existe o projeto de paisagismo completo: pensar o lado de fora com o mesmo cuidado que você pensou a casa, e do jeito que a sua família vive.\n\nTudo começa com uma conversa. Eu quero entender como vocês usam a casa, o que gostariam de viver lá fora e o que não querem de jeito nenhum.\n\nDepois eu estudo o espaço e a arquitetura, para o exterior parecer parte da casa, e não algo colocado depois.\n\nAí vem a parte que mais tranquiliza: eu te mostro o projeto em imagens 3D. Você vê a sua área externa pronta antes de ela existir, e a gente ajusta o que for preciso.\n\nCom tudo aprovado, você recebe o projeto detalhado, com cada planta, cada medida e cada material, para a execução acontecer sem improviso. E também um manual de manutenção, para o espaço continuar bonito sem pesar na rotina.\n\nE quanto antes o projeto entra, mais possibilidades você tem. Se a casa ainda está em obra, esse é o melhor momento.\n\nAtendo presencialmente em Florianópolis e região, e online para o Brasil e o exterior.\n\nNo próximo vídeo, eu falo da parte que transforma esse espaço à noite."
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Você também acha que é só fazer um buraco e plantar?\n2. Terminou a obra? A terra do seu terreno ainda não está pronta para plantar.\n3. Depois de uma obra, a terra fica cheia de cimento e entulho. E é ali que vão plantar.\n4. Planta não vive em qualquer terra. Principalmente na terra que sobra de uma obra.\n5. Antes de plantar, tem que arrumar a terra. E quase ninguém faz isso."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O que as pessoas pensam:** que é só cavar e colocar a planta.\n- **O que acontece numa obra ou reforma:** a terra fica dura, com cimento, restos de material e, às vezes, entulho enterrado.\n- **O que isso causa:** a planta não cresce, fica fraca ou morre, mesmo sendo a planta certa.\n- **Como a gente arruma a terra:** tira o entulho e o cimento, solta a terra e coloca matéria orgânica e adubo. Se tiver muito entulho, troca por terra nova.\n- **Fechamento:** com a terra preparada, as plantas crescem saudáveis e o espaço externo se desenvolve como foi pensado."
     },
     {
      "t": "Chamada final",
-     "x": "Se você quer um espaço externo pensado para a sua casa e para a sua rotina,\nclique no link da bio e me chame no WhatsApp."
+     "x": "Vai plantar depois da obra?\nClique no link da bio e me chame no WhatsApp."
     }
    ],
-   "pagina": "438851988c4e8150aa98f494eb2de7fc",
-   "prioridade": "altissima"
+   "pagina": "438851988c4e81c48d0de068030df94f",
+   "prioridade": "alta"
   },
   {
-   "id": "roteiro-39",
+   "id": "roteiro-46",
    "etapa": "roteiro",
-   "numero": 39,
-   "titulo": "Serviço · Projeto luminotécnico",
+   "numero": 46,
+   "titulo": "A areca-bambu de 7 metros",
    "formato": "Reels",
-   "funcao": "Converter",
+   "funcao": "Atrair",
    "blocos": [
     {
-     "t": "Gancho (0 a 3 s), escolha um",
-     "x": "1. Você investiu na sua área externa, mas só aproveita ela de dia?\n2. É à noite que você está em casa. E a sua área externa, está pronta para isso?\n3. Você passa o dia fora. Quando chega, a sua área externa já está no escuro?\n4. A sua área externa acompanha a sua rotina, ou só funciona em horário comercial?\n5. Quando escurece, você ainda usa a sua área externa?"
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra, junto à areca já plantada."
     },
     {
-     "t": "Corpo",
-     "x": "É isso que o projeto luminotécnico resolve: a luz pensada para o seu espaço e para o jeito que vocês vivem à noite.\n\nE não é colocar mais luz. Um refletor branco na parede ilumina, mas ofusca e deixa tudo sem graça.\n\nNo projeto, cada luz tem uma função. Uma guia o caminho. Outra destaca uma árvore ou a fachada. Outra deixa aconchegante onde a família se reúne.\n\nEu defino o tipo de luminária, a posição e a cor da luz. Te mostro tudo em imagem antes. E entrego o projeto para a obra instalar do jeito certo.\n\nUm detalhe importante: os pontos de energia precisam ser previstos durante a obra, antes do piso e do plantio.\n\nDá para contratar junto com o projeto de paisagismo, ou separado, se o seu espaço já está pronto.\n\nNo próximo vídeo, eu conto por que um projeto bem feito pode não sair do papel do jeito que foi pensado."
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Essa palmeira chegou aqui com 7 metros de altura.\n2. Plantar uma palmeira de 7 metros não é só abrir um buraco.\n3. Por que plantar uma palmeira já grande, em vez de esperar ela crescer?\n4. Para colocar essa palmeira aqui, precisou de caminhão e guindaste.\n5. Sete metros de planta. E ela foi escolhida para esse lugar exato."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O tamanho:** de onde ela veio e como chegou (caminhão, içamento).\n- **Por que grande:** o efeito já aparece no primeiro dia, sem esperar anos.\n- **O que ela faz no projeto:** [ajuste: privacidade, sombra ou destaque na fachada].\n- **O cuidado no plantio:** cova do tamanho certo, terra preparada e firmeza para ela não tombar.\n- **Fechamento:** como ela vai ficar com o tempo."
     },
     {
      "t": "Chamada final",
-     "x": "Quer aproveitar a sua área externa também à noite?\nClique no link da bio e me chame no WhatsApp."
+     "x": "Você teria coragem de plantar uma palmeira de 7 metros?\nMe conta aqui nos comentários."
     }
    ],
-   "pagina": "438851988c4e81c38639f7a679c800df",
-   "prioridade": "altissima"
+   "pagina": "438851988c4e8117a593ca37175086a1",
+   "prioridade": "alta"
   },
   {
-   "id": "roteiro-40",
+   "id": "roteiro-47",
    "etapa": "roteiro",
-   "numero": 40,
-   "titulo": "Serviço · Acompanhamento de obra",
+   "numero": 47,
+   "titulo": "Painel de MDF ripado e pergolado",
    "formato": "Reels",
    "funcao": "Converter",
    "blocos": [
     {
-     "t": "Gancho (0 a 3 s), escolha um",
-     "x": "1. Quem garante que o seu espaço externo vai ficar igual ao projeto de paisagismo?\n2. Você não tem tempo de ficar na obra todo dia. E nem precisa.\n3. E se, no final, a sua área externa não ficar como no projeto?\n4. Na obra, alguém vai tomar decisões pela sua área externa. A pergunta é quem.\n5. Você investiu no projeto. Agora, quem cuida para ele sair do papel do jeito certo?"
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra, em frente ao painel e ao pergolado."
     },
     {
-     "t": "Corpo",
-     "x": "Entre o projeto e o espaço pronto existe a obra. E é nela que aparecem decisões que não estavam no papel.\n\nA planta do projeto que não tem no fornecedor. O solo que precisa ser preparado. Às vezes, até entulho da construção enterrado bem onde vai entrar uma árvore.\n\nSe ninguém que conhece o projeto estiver lá, essas decisões ficam com quem não participou dele.\n\nÉ para isso que existe o acompanhamento de obra.\n\nEu venho nas etapas importantes da implantação, oriento a equipe, confiro o solo, as plantas e o posicionamento, e resolvo com você o que só aparece na hora.\n\nEle é contratado à parte do projeto, por visita. Você escolhe quanto acompanhamento faz sentido para a sua obra.\n\nE se você é arquiteto, o próximo vídeo é para você."
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Esse painel não está aqui só para ficar bonito.\n2. Tem coisa que a gente não quer ver na área externa. Esse painel resolve.\n3. Um painel, três funções. Olha só.\n4. O pergolado muda o espaço antes mesmo das plantas chegarem.\n5. Por que eu desenhei um painel ripado aqui?"
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O que ele esconde:** [ajuste: o que ficou atrás do painel].\n- **A sombra:** o pergolado filtra o sol e deixa o espaço mais agradável.\n- **O fundo para as plantas:** o ripado valoriza o verde que fica na frente.\n- **A ligação com a casa:** material e desenho conversam com a arquitetura.\n- **Fechamento:** como o espaço vai ficar com as plantas."
     },
     {
      "t": "Chamada final",
-     "x": "Vai começar a implantação?\nClique no link da bio e me chame no WhatsApp."
+     "x": "Quer um espaço externo pensado junto com a arquitetura da casa?\nClique no link da bio e me chame no WhatsApp."
     }
    ],
-   "pagina": "438851988c4e81709ff5ff96accb4d8e",
-   "prioridade": "altissima"
+   "pagina": "438851988c4e81639637dc0a9b56325a",
+   "prioridade": "alta"
   },
   {
-   "id": "roteiro-41",
+   "id": "roteiro-49",
    "etapa": "roteiro",
-   "numero": 41,
-   "titulo": "Serviço · Consultoria de paisagismo para arquitetos",
+   "numero": 49,
+   "titulo": "O que eu olho na primeira visita ao terreno",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra, caminhando pelo espaço e mostrando cada ponto."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Antes de desenhar qualquer coisa, eu faço isso no terreno.\n2. O projeto não começa na prancheta. Começa aqui.\n3. Na primeira visita, eu não olho as plantas. Olho três coisas.\n4. Tem coisa que só dá para ver pisando no terreno.\n5. O que eu observo antes de desenhar uma única linha."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O sol:** de onde vem o sol da tarde e onde faz sombra.\n- **A vista:** de onde as pessoas enxergam o terreno e o que vale mostrar ou esconder.\n- **A água:** para onde a água da chuva escorre.\n- **A rotina:** como a família vai usar o espaço no dia a dia.\n- **Fechamento:** tudo isso define o projeto antes da primeira planta."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Quer começar o seu projeto do jeito certo?\nClique no link da bio e me chame no WhatsApp."
+    }
+   ],
+   "pagina": "438851988c4e81c3b97cec3fde5cdc88",
+   "prioridade": "alta"
+  },
+  {
+   "id": "roteiro-51",
+   "etapa": "roteiro",
+   "numero": 51,
+   "titulo": "Três níveis, um projeto só",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra: o videomaker filma caminhando do subsolo ao andar de cima. A fala pode ser gravada depois, como narração."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Essa casa tem três espaços externos. Mas é um projeto só.\n2. Subsolo, térreo e andar de cima. Cada um pede uma coisa.\n3. Como fazer três andares parecerem uma casa só?\n4. Do subsolo ao andar de cima, nada aqui foi por acaso.\n5. Uma casa, três níveis, uma mesma linguagem."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O subsolo:** [ajuste: o papel do verde ali].\n- **O térreo:** fachada e lateral: a primeira impressão de quem chega.\n- **O andar de cima:** [ajuste: o papel do verde ali].\n- **O que une tudo:** as mesmas plantas, cores e materiais se repetem nos três níveis.\n- **Fechamento:** de qualquer andar, a casa conversa com o verde."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Na sua casa, qual espaço ficou esquecido?\nMe conta aqui nos comentários."
+    }
+   ],
+   "pagina": "438851988c4e81bfb80bc10f709b0314",
+   "prioridade": "alta"
+  },
+  {
+   "id": "roteiro-52",
+   "etapa": "roteiro",
+   "numero": 52,
+   "titulo": "Esperas elétricas: o que se decide antes de plantar",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar na obra, com close nos pontos e tubos de espera elétrica."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. A luz do espaço externo começa antes da primeira planta.\n2. Esses tubos no chão vão virar a iluminação do espaço externo.\n3. Se esquecer isso antes de plantar, depois vai ter que quebrar tudo.\n4. Antes de plantar, a gente decide onde vai cada luz.\n5. O que esses pontos no chão estão fazendo aqui?"
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O que são:** pontos e tubos deixados prontos para a iluminação.\n- **Por que antes:** depois de plantar e assentar o piso, mexer vira obra de novo.\n- **Como decide:** a luz é desenhada junto com as plantas: o que destacar e quais caminhos iluminar.\n- **Fechamento:** ninguém vê, mas é o que faz a luz funcionar à noite."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Ainda dá tempo de pensar a luz do seu espaço externo?\nClique no link da bio e me chame no WhatsApp."
+    }
+   ],
+   "pagina": "438851988c4e817daaf6d55f55fe8ca4",
+   "prioridade": "alta"
+  },
+  {
+   "id": "roteiro-53",
+   "etapa": "roteiro",
+   "numero": 53,
+   "titulo": "A árvore que ficou, preservada no vaso",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "Vídeo sem fala, só imagem e som ambiente. Escolher um texto para a tela e seguir as cenas. Gravar na obra, junto à árvore preservada."
+    },
+    {
+     "t": "Texto na tela, escolha um",
+     "x": "1. A árvore que já estava aqui continua aqui.\n2. Em vez de cortar, a gente preservou.\n3. Ela chegou antes da casa. E vai ficar."
+    },
+    {
+     "t": "Cenas para gravar",
+     "x": "- **Cena 1:** plano lento circulando a árvore.\n- **Cena 2:** o vaso e o entorno.\n- **Cena 3:** plano geral com o texto final."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Você preservaria uma árvore na sua obra?\nMe conta aqui nos comentários."
+    }
+   ],
+   "pagina": "438851988c4e81f7a073c958d4765ca8",
+   "prioridade": "alta"
+  },
+  {
+   "id": "roteiro-56",
+   "etapa": "roteiro",
+   "numero": 56,
+   "titulo": "Escolha das plantas no garden",
    "formato": "Reels",
    "funcao": "Converter",
    "blocos": [
     {
-     "t": "Gancho (0 a 3 s), escolha um",
-     "x": "1. Arquiteto, seu cliente já te perguntou: e lá fora, o que a gente coloca?\n2. Arquiteto, você não precisa dominar paisagismo para entregar uma área externa impecável.\n3. Arquiteto, e se você tivesse uma paisagista para decidir com você, sem perder a autoria do projeto?\n4. Arquiteto, quantas vezes a área externa ficou para o fim do seu projeto?"
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar no garden, com a Camila escolhendo e comparando as mudas."
     },
     {
-     "t": "Corpo",
-     "x": "A área externa pede decisões muito específicas: a planta que aguenta o vento e a maresia, o móvel feito para o sol, a luz que valoriza a fachada sem ofuscar.\n\nE quando isso é resolvido às pressas, o problema aparece depois da entrega. E quem assina é você.\n\nEu sou a Camila, arquiteta e paisagista, e a consultoria para arquitetos existe para esse ponto.\n\nEu entro no seu projeto como especialista: leio a sua arquitetura e escolho com você as plantas, o mobiliário externo e a iluminação. [ajuste: em uma frase, o que o arquiteto recebe no final.]\n\nO projeto continua seu. O cliente continua seu. Eu só somo.\n\nAtendo presencialmente em Florianópolis e região, e online para escritórios do Brasil e do exterior."
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Escolher planta é mais do que escolher a mais bonita.\n2. Duas mudas da mesma planta. Só uma vai para a obra.\n3. Por que eu vou pessoalmente escolher cada planta?\n4. No garden, eu olho coisas que a foto não mostra.\n5. Olha a diferença entre essas duas mudas."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **Onde estamos:** o garden e o que vai ser escolhido hoje.\n- **A comparação:** duas mudas da mesma espécie, lado a lado.\n- **O que eu olho:** folhas cheias desde baixo, saúde, formato e raiz.\n- **Por que acompanho a compra:** para chegar na obra exatamente o que foi projetado.\n- **Fechamento:** a escolha certa no garden evita troca e frustração depois."
     },
     {
      "t": "Chamada final",
-     "x": "Quer entregar o lado de fora com a mesma segurança do lado de dentro?\nClique no link da bio e me chame no WhatsApp."
+     "x": "Quer alguém cuidando de cada detalhe do seu espaço externo?\nClique no link da bio e me chame no WhatsApp."
     }
    ],
-   "pagina": "438851988c4e811d8726c3b8ac83107f",
-   "prioridade": "altissima"
+   "pagina": "438851988c4e81f2a70dc0a23592ce82",
+   "prioridade": "alta"
+  },
+  {
+   "id": "roteiro-58",
+   "etapa": "roteiro",
+   "numero": 58,
+   "titulo": "A luz do espaço externo é pensada antes das plantas",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar à noite, com a Camila ao lado de uma luminária acesa."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. À noite, o espaço externo muda. E isso foi planejado.\n2. Cada luz aqui tem um trabalho.\n3. Essa luz não está aqui por acaso.\n4. O seu espaço externo some quando escurece?\n5. A luz certa dá outra vida ao espaço externo à noite."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **Guiar:** luz nos caminhos, para andar com segurança.\n- **Destacar:** luz nas plantas e árvores que merecem aparecer.\n- **Aconchegar:** luz onde as pessoas ficam, para conversar e descansar.\n- **Planejada junto:** a luz foi desenhada junto com as plantas, não depois.\n- **Fechamento:** o espaço é usado de dia e de noite."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Quer aproveitar o seu espaço externo também à noite?\nClique no link da bio e me chame no WhatsApp."
+    }
+   ],
+   "pagina": "438851988c4e81ee835ee27ccf8c5238",
+   "prioridade": "media"
+  },
+  {
+   "id": "roteiro-59",
+   "etapa": "roteiro",
+   "numero": 59,
+   "titulo": "Iluminação nas palmeiras",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "Vídeo sem fala, só imagem e som ambiente. Escolher um texto para a tela e seguir as cenas. Gravar à noite, junto às palmeiras: primeiro com a luz apagada, depois acesa."
+    },
+    {
+     "t": "Texto na tela, escolha um",
+     "x": "1. Essa palmeira tem luz própria.\n2. Olha o que acontece quando a luz acende.\n3. Luz de baixo para cima."
+    },
+    {
+     "t": "Cenas para gravar",
+     "x": "- **Cena 1:** a palmeira com a luz apagada.\n- **Cena 2:** a luz acende.\n- **Cena 3:** a câmera sobe do tronco até a copa iluminada."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Antes ou depois: qual você prefere?\nMe conta aqui nos comentários."
+    }
+   ],
+   "pagina": "438851988c4e812ab812c04e9ccdb0d9",
+   "prioridade": "media"
+  },
+  {
+   "id": "roteiro-60",
+   "etapa": "roteiro",
+   "numero": 60,
+   "titulo": "Espeto, balizador e arandela: cada luz com sua função",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar à noite, com close de cada luminária acesa e a Camila explicando."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Três luzes, três trabalhos diferentes.\n2. Nem toda luz do espaço externo serve para a mesma coisa.\n3. Espeto, balizador e arandela: você sabe a diferença?\n4. Por que tem três tipos de luz aqui?\n5. Cada luz tem uma função. Olha só."
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **Espeto:** fincado no chão, ilumina a planta de baixo para cima.\n- **Balizador:** baixinho, marca o caminho com segurança.\n- **Arandela:** na parede, ilumina o ambiente.\n- **Fechamento:** juntas, deixam o espaço bonito e seguro à noite."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Você conhecia esses três tipos de luz?\nMe conta aqui nos comentários."
+    }
+   ],
+   "pagina": "438851988c4e812a992ef09e686a672c",
+   "prioridade": "media"
+  },
+  {
+   "id": "roteiro-61",
+   "etapa": "roteiro",
+   "numero": 61,
+   "titulo": "Por que a luz do espaço externo é quente",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "São tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar à noite, com a Camila de frente e a luz quente ao fundo."
+    },
+    {
+     "t": "Gancho (0 a 3 s), escolha um",
+     "x": "1. Por que a luz do espaço externo não é branca?\n2. Luz branca na área externa deixa tudo frio.\n3. Tem um número que muda o clima da sua casa à noite: 3000K.\n4. Essa cor de luz foi escolhida de propósito.\n5. Luz fria ou luz quente na área externa?"
+    },
+    {
+     "t": "Tópicos para falar",
+     "x": "- **O que é:** a cor da luz. 3000K é a luz mais amarelada, quente.\n- **Por que quente:** deixa o espaço aconchegante e valoriza o verde das plantas.\n- **E a luz branca:** deixa o ambiente frio e as plantas sem vida.\n- **Fechamento:** um detalhe pequeno que muda a sensação de estar ali."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Na sua área externa, a luz é branca ou amarela?\nMe conta aqui nos comentários."
+    }
+   ],
+   "pagina": "438851988c4e818ab90ddc4a374de001",
+   "prioridade": "media"
+  },
+  {
+   "id": "roteiro-62",
+   "etapa": "roteiro",
+   "numero": 62,
+   "titulo": "Antes e depois da Casa Cacupé",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "Vídeo sem fala, só imagem e som ambiente. Escolher um texto para a tela e seguir as cenas. Gravar daqui a alguns meses, repetindo os ângulos das fotos de antes (27/08 e 03/11): primeiro horizontal, depois vertical."
+    },
+    {
+     "t": "Texto na tela, escolha um",
+     "x": "1. Do terreno ao espaço externo.\n2. Mesmo lugar. Alguns meses depois.\n3. Era assim. Ficou assim."
+    },
+    {
+     "t": "Cenas para gravar",
+     "x": "- **Cena 1:** a foto de antes.\n- **Cena 2:** transição para o depois, no mesmo enquadramento.\n- **Cena 3:** plano geral do espaço pronto."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Quer essa transformação na sua casa?\nClique no link da bio e me chame no WhatsApp."
+    }
+   ],
+   "pagina": "438851988c4e8198b7cde68e7b288d9b",
+   "prioridade": "baixa"
+  },
+  {
+   "id": "roteiro-63",
+   "etapa": "roteiro",
+   "numero": 63,
+   "titulo": "O primeiro fim de tarde no espaço pronto",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Como usar",
+     "x": "Vídeo sem fala, só imagem e som ambiente. Escolher um texto para a tela e seguir as cenas. Gravar no espaço pronto, no fim da tarde, com planos lentos."
+    },
+    {
+     "t": "Texto na tela, escolha um",
+     "x": "1. Esse é o espaço que a gente imaginou.\n2. O fim de tarde que estava no projeto.\n3. Agora é só aproveitar."
+    },
+    {
+     "t": "Cenas para gravar",
+     "x": "- **Cena 1:** folhagem contra a luz do fim da tarde.\n- **Cena 2:** o pergolado e o painel.\n- **Cena 3:** plano geral do espaço."
+    },
+    {
+     "t": "Chamada final",
+     "x": "Quer um fim de tarde assim na sua casa?\nClique no link da bio e me chame no WhatsApp."
+    }
+   ],
+   "pagina": "438851988c4e81338b72ef430a9a71b4",
+   "prioridade": "baixa"
   },
   {
    "id": "captacao-13-stories",
@@ -1004,6 +1304,258 @@
    ],
    "pastaMaterial": "",
    "pagina": "42b851988c4e81c5a5b5cc79ab920fa3",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-37",
+   "etapa": "captacao",
+   "numero": 37,
+   "titulo": "Serviço · Consultoria de paisagismo",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Gancho (0 a 3 s)**\nA planta mais bonita do garden pode ser a pior escolha para a sua casa.\n\n**Corpo**\nSol, vento, tamanho do espaço e a sua rotina mudam tudo na hora de escolher. E escolher no olho costuma sair caro.\n\nÉ para isso que existe a consultoria de paisagismo.\n\nEu vou até a sua casa, olho o espaço com você, entendo suas necessidades e depois te apresento: quais plantas, vasos, mobiliário e luminárias usar e onde colocar.\n\nVocê recebe os desenhos técnicos, quantitativo e descrição detalhada de cada item, para poder executar corretamente da forma como planejamos.\n\nÉ para quem já tem a casa pronta, ou está terminando a obra, e quer acertar sem precisar de um projeto completo.\n\nAtendo de preferência presencialmente, em Florianópolis e região. E também online, para o Brasil e o exterior, com as fotos e medidas orientadas por mim.\n\nMas atenção: se o seu espaço precisa de elementos construídos, infraestrutura ou de começar do zero, a consultoria não basta. Aí o caminho é o projeto, e é dele que eu falo no próximo vídeo.\n\n**Chamada final**\nQuer saber se a consultoria resolve o seu caso?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81b6900ccc6d10048a2d",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-38",
+   "etapa": "captacao",
+   "numero": 38,
+   "titulo": "Serviço · Projeto de paisagismo completo",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Gancho (0 a 3 s)**\nVocê sabe exatamente como quer a sua sala de estar. Mas e o lado de fora?\n\n**Corpo**\nÉ para isso que existe o projeto de paisagismo completo: pensar o lado de fora com o mesmo cuidado que você pensou a casa, e do jeito que a sua família vive.\n\nTudo começa com uma conversa. Eu quero entender como vocês usam a casa, o que gostariam de viver lá fora e o que não querem de jeito nenhum.\n\nDepois eu estudo o espaço e a arquitetura, para o exterior parecer parte da casa, e não algo colocado depois.\n\nAí vem a parte que mais tranquiliza: eu te mostro o projeto em imagens 3D. Você vê a sua área externa pronta antes de ela existir, e a gente ajusta o que for preciso.\n\nCom tudo aprovado, você recebe o projeto detalhado, com cada planta, cada medida e cada material, para a execução acontecer sem improviso. E também um manual de manutenção, para o espaço continuar bonito sem pesar na rotina.\n\nE quanto antes o projeto entra, mais possibilidades você tem. Se a casa ainda está no projeto arquitetônico ou em fase inicial de obra, esse é o melhor momento.\n\nAtendo presencialmente em Florianópolis e região, e online para o Brasil e o exterior.\n\nNo próximo vídeo, eu falo da parte que transforma esse espaço à noite.\n\n**Chamada final**\nSe você quer um espaço externo pensado para a sua casa e para a sua rotina,\nclique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e8150aa98f494eb2de7fc",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-39",
+   "etapa": "captacao",
+   "numero": 39,
+   "titulo": "Serviço · Projeto luminotécnico",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Gancho (0 a 3 s)**\nVocê investiu na sua área externa, mas só aproveita ela de dia?\n\n**Corpo**\nÉ isso que o projeto luminotécnico resolve: a luz pensada para o seu espaço e para poderem aproveitar e curtir o espaço externo também à noite.\n\nE não é colocar mais luz. Um refletor branco na parede ilumina, mas ofusca e deixa tudo sem graça.\n\nNo projeto, cada luz tem uma função. Uma guia o caminho. Outra destaca uma árvore ou a fachada. Outra deixa aconchegante onde a família se reúne.\n\nEu defino o tipo de luminária, a posição e a cor da luz. Te mostro tudo em imagem antes. E entrego o projeto para a obra instalar do jeito certo.\n\nUm detalhe importante: os pontos de energia precisam ser previstos durante a obra, antes do piso e do plantio.\n\nDá para contratar junto com o projeto de paisagismo, ou separado, se o seu espaço já está pronto.\n\nNo próximo vídeo, eu conto por que um projeto bem feito pode não sair do papel do jeito que foi pensado.\n\n**Chamada final**\nQuer aproveitar a sua área externa também à noite?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81c38639f7a679c800df",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-40",
+   "etapa": "captacao",
+   "numero": 40,
+   "titulo": "Serviço · Acompanhamento de obra",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Gancho (0 a 3 s)**\nVocê não tem tempo de ficar na obra todo dia. E nem precisa.\n\n**Corpo**\nEntre o projeto e o espaço pronto existe a obra. E é nela que aparecem decisões que não estavam no papel.\n\nA planta do projeto que não tem no fornecedor. O solo que precisa ser preparado. Às vezes, até entulho da construção enterrado bem onde vai entrar uma árvore.\n\nSe ninguém que conhece o projeto estiver lá, essas decisões ficam com quem não participou dele.\n\nÉ para isso que existe o acompanhamento de obra.\n\nEu venho nas etapas importantes da implantação, oriento a equipe, confiro o solo, as plantas e o posicionamento, e resolvo para você o que só aparece na hora.\n\nEle é contratado à parte do projeto, por visita. A quantidade de visitas vai depender do desenvolvimento e da demanda que surgir durante a obra.\n\nE se você é arquiteto, o próximo vídeo é para você.\n\n**Chamada final**\nVai começar a implantação do seu projeto?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81709ff5ff96accb4d8e",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-41",
+   "etapa": "captacao",
+   "numero": 41,
+   "titulo": "Serviço · Consultoria de paisagismo para arquitetos",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Gancho (0 a 3 s)**\nArquiteto, quantas vezes a área externa ficou para o fim do seu projeto?\n\n**Corpo**\nA área externa pede decisões muito específicas: a planta que aguenta o vento e a maresia, o móvel feito para o sol e a chuva, a iluminação que valoriza a fachada sem ofuscar.\n\nE quando isso é resolvido às pressas, o problema aparece depois da entrega. E quem assina é você.\n\nEu sou a Camila, arquiteta e paisagista, e a consultoria para arquitetos existe para esse ponto.\n\nEu entro no seu projeto como especialista: leio a sua arquitetura e escolho com você as plantas, o mobiliário externo e a iluminação. No final você recebe seu projeto com as especificações detalhadas de cada um desses itens.\n\nO projeto continua seu. O cliente continua seu. Eu só chego para somar.\n\nAtendo presencialmente em Florianópolis e região, e online para escritórios do Brasil e do exterior.\n\n**Chamada final**\nQuer entregar o lado de fora com a mesma segurança do lado de dentro?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e811d8726c3b8ac83107f",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-43",
+   "etapa": "captacao",
+   "numero": 43,
+   "titulo": "Casa Cacupé · Privacidade com as palavras da Camila",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: escolher o gancho e seguir os tópicos com as próprias palavras.\n\n**Gancho (0 a 3 s)**\nAqui não se tinha privacidade, era completamente exposto aos vizinhos. Olha como a gente resolveu sem fechar a casa.\n\n**Tópicos para falar**\n- **O problema:** de onde se via a casa (vizinho, rua, prédio) e qual área ficava exposta.\n- **O que o cliente queria:** usar a casa com tranquilidade, sem perder luz e ventilação.\n- **Por que não muro alto:** o que a casa perderia se fosse fechada.\n- **A solução:** a barreira verde em camadas de altura, mostrando onde fica cada uma.\n- **As plantas:** areca-bambu e camélia. Por que cada uma foi escolhida e onde entra.\n- **O critério da escolha:** a planta precisa ser cheia desde baixo.\n- **O tempo:** quando a barreira fecha por completo e como vai ficar.\n- **Fechamento:** a sensação de usar o espaço sem se sentir observada.\n\n**Chamada final**\nQuer resolver a privacidade da sua área externa?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81f4a554f95089a1dec4",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-45",
+   "etapa": "captacao",
+   "numero": 45,
+   "titulo": "Vasos sob medida: o espaço vazio que já foi pensado",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: seguir os tópicos com as próprias palavras. Gravar na obra, no espaço onde os vasos vão entrar.\n\n**Gancho (0 a 3 s)**\nAqui vai entrar um vaso que não existe em loja. A gente desenhou ele para esse espaço.\n\n**Tópicos para falar**\n- **O espaço:** onde ela está, o tamanho do espaço e o que ele pede.\n- **Por que sob medida:** vaso pronto não tem o tamanho nem a proporção certa para esse lugar.\n- **Como ele foi pensado:** medidas, proporção com a casa e quantidade de planta que vai receber.\n- **O que não aparece:** furo e prato para a água não acumular e a raiz não apodrecer.\n- **Fechamento:** quando os vasos chegarem, o espaço vai parecer que sempre foi assim.\n\n**Chamada final**\nVocê sabia que dá para fazer vasos personalizados?\nMe conta aqui nos comentários."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e814687b1e98a6eb45260",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-48",
+   "etapa": "captacao",
+   "numero": 48,
+   "titulo": "Jardim de inverno com luz para as plantas",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: seguir os tópicos com as próprias palavras. Gravar no jardim de inverno, mostrando as lâmpadas (se já estiverem instaladas).\n\n**Gancho (0 a 3 s)**\nVocê sabia que existe luz que ajuda a planta a fazer fotossíntese?\n\n**Tópicos para falar**\n- **O espaço:** um ambiente coberto, com claridade que vem da rua, mas não o dia inteiro.\n- **O problema:** com pouca luz, a planta enfraquece, perde folhas e cresce torta.\n- **A solução:** lâmpadas que ajudam a planta a fazer fotossíntese, como um reforço do sol.\n- **Fechamento:** plantas mais saudáveis num lugar onde, sozinhas, teriam dificuldade.\n\n**Chamada final**\nVocê conhecia essa solução?\nMe conta aqui nos comentários."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e8122ba8cf43ee92a2ffc",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-50",
+   "etapa": "captacao",
+   "numero": 50,
+   "titulo": "Do desenho ao projeto: como nasce o espaço externo",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: seguir os tópicos com as próprias palavras. Gravar no escritório, na mesa, com a planta impressa e o 3D no celular ou no computador.\n\n**Gancho (0 a 3 s)**\nVocê sabe ler uma planta de paisagismo? Eu te mostro.\n\n**Tópicos para falar**\n- **A planta:** o desenho do espaço visto de cima.\n- **A circulação:** por onde as pessoas vão passar.\n- **As plantas altas:** onde ficam e por quê: privacidade, sombra ou destaque.\n- **O que cobre o chão:** as forrações e onde entram.\n- **O 3D:** mostrar a imagem ao lado do papel: o cliente vê o resultado antes da obra.\n- **Fechamento:** quando a obra começa, tudo já foi decidido.\n\n**Chamada final**\nQuer ver o seu espaço externo antes da obra começar?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81bea98dc4f53ef97360",
+   "prioridade": "altissima"
+  },
+  {
+   "id": "captacao-54",
+   "etapa": "captacao",
+   "numero": 54,
+   "titulo": "Plantio em vasos camada por camada",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: seguir os tópicos com as próprias palavras. Gravar na obra, num canteiro ou vaso sendo plantado.\n\n**Gancho (0 a 3 s)**\nPlantar não é só colocar a muda na terra.\n\n**Tópicos para falar**\n- **A drenagem:** a primeira camada, para a água escoar.\n- **A manta geotêxtil:** para separar as camadas e permitir o escoamento.\n- **A terra preparada:** com matéria orgânica e adubo.\n- **A muda:** na altura certa, nem funda demais nem rasa demais.\n- **A cobertura:** casca de pinus por cima, para segurar a umidade e evitar mato.\n- **Fechamento:** cada camada tem uma função, e todas ajudam a planta a crescer saudável.\n\n**Chamada final**\nVocê sabia que o plantio tem ordem?\nMe conta aqui nos comentários."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e811fb555fec6cc603670",
+   "prioridade": "alta"
+  },
+  {
+   "id": "captacao-55",
+   "etapa": "captacao",
+   "numero": 55,
+   "titulo": "Um dia de obra em 15 segundos",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nVídeo sem fala, só imagem e som ambiente. Tripé fixo na obra, gravando em tempo corrido enquanto o videomaker faz os outros vídeos.\n\n**Texto na tela**\nAssim nasce um espaço externo.\n\n**Cenas para gravar**\n- **Cena 1:** manhã: o espaço no início do dia.\n- **Cena 2:** meio do dia: a equipe trabalhando.\n- **Cena 3:** fim do dia: o que mudou.\n\n**Chamada final**\nQuer ver como essa obra termina?\nSiga o perfil para acompanhar."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81eb9ff5d1efe525f298",
+   "prioridade": "baixa"
+  },
+  {
+   "id": "captacao-57",
+   "etapa": "captacao",
+   "numero": 57,
+   "titulo": "Quando a planta do projeto não está disponível",
+   "formato": "Reels",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "**Como usar**\nSão tópicos para dar direção à fala, para a Camila não se perder: escolher um dos ganchos e seguir os tópicos com as próprias palavras. Gravar no garden ou na obra, mostrando a planta substituta (e a foto da original do projeto).\n\n**Gancho (0 a 3 s), escolha um**\n1. E quando a planta do projeto não está disponível?\n2. Trocar uma planta não é pegar qualquer uma parecida.\n\n**Tópicos para falar**\n- **O que aconteceu:** a planta prevista não estava disponível ou não era do porte desejado.\n- **O raciocínio da troca:** mesmo porte, mesma textura e mesma função no projeto.\n- **O critério:** precisa tem as mesmas características de boa adaptação ao espaço.\n- **O resultado:** a substituta já no lugar.\n- **Fechamento:** a planta muda, mas o projeto continua o mesmo.\n\n**Chamada final**\nQuer um projeto que se resolve até nos imprevistos?\nClique no link da bio e me chame no WhatsApp."
+    },
+    {
+     "t": "Material Necessário",
+     "x": "- Narração\n- Vídeos\n- Imagens\n- Música"
+    }
+   ],
+   "pastaMaterial": "",
+   "pagina": "438851988c4e81c891baf4f12568fa81",
    "prioridade": "altissima"
   },
   {
