@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-17",
+ "atualizadoEm": "2026-12-21",
  "itens": [
   {
    "id": "ideia-19",
@@ -1584,6 +1584,26 @@
     ]
    },
    "pagina": "407851988c4e81008776e769b6ba13ee"
+  },
+  {
+   "id": "criativo-64",
+   "etapa": "criativo",
+   "numero": 64,
+   "titulo": "[Tela dupla] Palestra: a importância do planejamento paisagístico",
+   "formato": "Reels [Tela dupla]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Calçada rachada por raiz, vaso que não comporta a planta, área que alaga toda vez que chove, árvore crescendo embaixo da fiação. O que essas situações têm em comum? Todas poderiam ter sido evitadas com planejamento paisagístico.\n\nNesta palestra, falei sobre por que o paisagismo começa antes da obra: quando ele chega junto com a arquitetura, a gente antecipa necessidades, evita retrabalho e valoriza o projeto como um todo. E falei também do outro lado do paisagismo: o que a gente sente em contato com a natureza.\n\nUm bom projeto evita problemas. Um espaço bem planejado transforma a maneira como a gente vive.\n\nSe você está começando a planejar a sua casa e quer pensar o espaço externo desde o início, clique na bio e fale comigo.\n\n#paisagismo #planejamentopaisagistico #arquiteturaepaisagismo #espacoexterno #projetopaisagistico #paisagismoflorianopolis #crkpaisagismo"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-64-palestra-teladupla.mp4",
+    "poster": "videos/criativo-64-palestra-teladupla.jpg"
+   },
+   "pagina": "43d851988c4e811bb4efc0f070c61f8e"
   }
  ]
 }
