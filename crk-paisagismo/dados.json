@@ -1686,42 +1686,34 @@
    "pagina": "43e851988c4e815c8288dc01f5abc892"
   },
   {
-   "id": "criativo-69-v2",
+   "id": "criativo-69-v3",
    "etapa": "criativo",
    "numero": 69,
    "titulo": "[Enquete] O que essas situações têm em comum? (dia 1: pergunta)",
-   "formato": "Stories [Enquete]",
+   "formato": "Stories (sequência)",
    "funcao": "Atrair",
    "blocos": [
     {
-     "t": "Story dia 1 (pergunta)",
-     "x": "Agora com 15 s: a pausa original da Camila e a imagem parada no fim, para dar tempo da enquete.\n\nFigurinha (manual): Quiz — \"O que essas situações têm em comum?\" Opções: Falta de manutenção · Falta de planejamento paisagístico (correta) · Plantas erradas."
-    }
-   ],
-   "midia": {
-    "tipo": "video",
-    "arquivo": "videos/criativo-69-enquete-pergunta-v2.mp4",
-    "poster": "videos/criativo-69-enquete-pergunta-v2.jpg"
-   },
-   "pagina": "43e851988c4e81c580abcbf009c6acbb"
-  },
-  {
-   "id": "criativo-69-resposta-v2",
-   "etapa": "criativo",
-   "numero": 69,
-   "titulo": "[Enquete] O que essas situações têm em comum? (dia 2: resposta)",
-   "formato": "Stories [Resposta]",
-   "funcao": "Atrair",
-   "blocos": [
+     "t": "Sequência de stories (8)",
+     "x": "1. Abertura em vídeo: \"Vou começar mostrando um pouquinho das situações que são bem comuns de aparecer pra mim.\"\n2 a 6. Uma situação por story: calçada rachada por raízes, vaso pequeno demais, área que alaga, falta de privacidade, copa na fiação.\n7. Pergunta com enquete: \"O que essas situações têm em comum?\"\n8. Resposta com explicação: \"A falta de planejamento paisagístico. O jardim não começa depois da obra pronta...\""
+    },
     {
-     "t": "Story dia 2 (resposta)",
-     "x": "Repete a pergunta, traz a resposta e a explicação: \"O jardim não começa depois da obra pronta. A gente precisa planejar antes da obra, porque senão a gente tem muito retrabalho.\" (13 s)\n\nTexto opcional: \"Quem acertou? Com projeto, essas situações nem chegam a aparecer.\""
+     "t": "Figurinha (manual)",
+     "x": "No story 7: Quiz \"O que essas situações têm em comum?\" Opções: Falta de manutenção · Falta de planejamento paisagístico (correta) · Plantas erradas."
     }
    ],
    "midia": {
-    "tipo": "video",
-    "arquivo": "videos/criativo-69-enquete-resposta-v2.mp4",
-    "poster": "videos/criativo-69-enquete-resposta-v2.jpg"
+    "tipo": "sequencia",
+    "arquivos": [
+     "videos/criativo-69-seq-01-abertura.mp4",
+     "videos/criativo-69-seq-02.jpg",
+     "videos/criativo-69-seq-03.jpg",
+     "videos/criativo-69-seq-04.jpg",
+     "videos/criativo-69-seq-05.jpg",
+     "videos/criativo-69-seq-06.jpg",
+     "videos/criativo-69-enquete-pergunta-v2.mp4",
+     "videos/criativo-69-enquete-resposta-v2.mp4"
+    ]
    },
    "pagina": "43e851988c4e81c580abcbf009c6acbb"
   },
