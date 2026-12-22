@@ -1686,7 +1686,7 @@
    "pagina": "43e851988c4e815c8288dc01f5abc892"
   },
   {
-   "id": "criativo-69",
+   "id": "criativo-69-v2",
    "etapa": "criativo",
    "numero": 69,
    "titulo": "[Enquete] O que essas situações têm em comum? (dia 1: pergunta)",
@@ -1695,18 +1695,18 @@
    "blocos": [
     {
      "t": "Story dia 1 (pergunta)",
-     "x": "Figurinha (manual): Quiz — \"O que essas situações têm em comum?\" Opções: Falta de manutenção · Falta de planejamento paisagístico (correta) · Plantas erradas."
+     "x": "Agora com 15 s: a pausa original da Camila e a imagem parada no fim, para dar tempo da enquete.\n\nFigurinha (manual): Quiz — \"O que essas situações têm em comum?\" Opções: Falta de manutenção · Falta de planejamento paisagístico (correta) · Plantas erradas."
     }
    ],
    "midia": {
     "tipo": "video",
-    "arquivo": "videos/criativo-69-enquete-pergunta.mp4",
-    "poster": "videos/criativo-69-enquete-pergunta.jpg"
+    "arquivo": "videos/criativo-69-enquete-pergunta-v2.mp4",
+    "poster": "videos/criativo-69-enquete-pergunta-v2.jpg"
    },
    "pagina": "43e851988c4e81c580abcbf009c6acbb"
   },
   {
-   "id": "criativo-69-resposta",
+   "id": "criativo-69-resposta-v2",
    "etapa": "criativo",
    "numero": 69,
    "titulo": "[Enquete] O que essas situações têm em comum? (dia 2: resposta)",
@@ -1715,13 +1715,13 @@
    "blocos": [
     {
      "t": "Story dia 2 (resposta)",
-     "x": "Vídeo da resposta + texto: \"Quem acertou? Com projeto, essas situações nem chegam a aparecer.\""
+     "x": "Repete a pergunta, traz a resposta e a explicação: \"O jardim não começa depois da obra pronta. A gente precisa planejar antes da obra, porque senão a gente tem muito retrabalho.\" (13 s)\n\nTexto opcional: \"Quem acertou? Com projeto, essas situações nem chegam a aparecer.\""
     }
    ],
    "midia": {
     "tipo": "video",
-    "arquivo": "videos/criativo-69-enquete-resposta.mp4",
-    "poster": "videos/criativo-69-enquete-resposta.jpg"
+    "arquivo": "videos/criativo-69-enquete-resposta-v2.mp4",
+    "poster": "videos/criativo-69-enquete-resposta-v2.jpg"
    },
    "pagina": "43e851988c4e81c580abcbf009c6acbb"
   },
@@ -1744,26 +1744,6 @@
     "poster": "videos/criativo-70-frase.jpg"
    },
    "pagina": "43e851988c4e8151989ae993ff220b7d"
-  },
-  {
-   "id": "criativo-71",
-   "etapa": "criativo",
-   "numero": 71,
-   "titulo": "[Selfie] Prazer, eu sou a Camila",
-   "formato": "Stories [Selfie]",
-   "funcao": "Atrair",
-   "blocos": [
-    {
-     "t": "Story",
-     "x": "Salvar no destaque \"Sobre\". Figurinha (manual): Link — \"Fale comigo\" para o WhatsApp."
-    }
-   ],
-   "midia": {
-    "tipo": "video",
-    "arquivo": "videos/criativo-71-sobre.mp4",
-    "poster": "videos/criativo-71-sobre.jpg"
-   },
-   "pagina": "43e851988c4e816faab9e5e8e5336bbb"
   },
   {
    "id": "criativo-72",
