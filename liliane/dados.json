@@ -895,7 +895,7 @@
    "blocos": [
     {
      "t": "Escolha a versão",
-     "x": "Passe para o lado para ver as 5 versões com fotos diferentes. O texto é o mesmo em todas. Escreva na observação o número da versão que você prefere (01, 02, 03, 04 ou 05)."
+     "x": "Passe para o lado para ver as 8 versões com fotos diferentes. O texto é o mesmo em todas. Escreva na observação o número da versão que você prefere (de 01 a 08)."
     },
     {
      "t": "Legenda",
@@ -909,14 +909,20 @@
      "img/c60-v3-2.jpg",
      "img/c60-v3-3.jpg",
      "img/c60-v2-1.jpg",
-     "img/c60-1.jpg"
+     "img/c60-1.jpg",
+     "img/c60-v3-6.jpg",
+     "img/c60-v3-7.jpg",
+     "img/c60-v3-8.jpg"
     ],
     "rotulos": [
      "Versão 01",
      "Versão 02",
      "Versão 03",
      "Versão 04",
-     "Versão 05"
+     "Versão 05",
+     "Versão 06",
+     "Versão 07",
+     "Versão 08"
     ]
    },
    "pagina": "40785198-8c4e-81e5-b271-ce2c2d664d1e"
