@@ -944,6 +944,25 @@
     "arquivo": "videos/c89-antes-durante-depois.mp4",
     "poster": "img/c89-poster.jpg"
    }
+  },
+  {
+   "id": "c90",
+   "pagina": "43885198-8c4e-8036-ab35-d8bcf63790d1",
+   "etapa": "criativo",
+   "numero": 90,
+   "titulo": "Qual tipo de sol",
+   "formato": "Reels [Selfie]",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Quanto sol o teu jardim recebe? 🌿\n\nPode ser o dia todo, só de manhã, só de tarde ou quase nada. É por aí que começa a escolha das plantas em um projeto de paisagismo.\n\nObserva o teu espaço ao longo de um dia e me conta aqui nos comentários.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c90-qual-tipo-de-sol.mp4",
+    "poster": "img/c90-poster.jpg"
+   }
   }
  ]
 }
