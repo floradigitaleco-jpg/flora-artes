@@ -1686,7 +1686,7 @@
    "pagina": "43e851988c4e815c8288dc01f5abc892"
   },
   {
-   "id": "criativo-69-v3",
+   "id": "criativo-69-v4",
    "etapa": "criativo",
    "numero": 69,
    "titulo": "[Enquete] O que essas situações têm em comum? (dia 1: pergunta)",
@@ -1695,7 +1695,7 @@
    "blocos": [
     {
      "t": "Sequência de stories (8)",
-     "x": "1. Abertura em vídeo: \"Vou começar mostrando um pouquinho das situações que são bem comuns de aparecer pra mim.\"\n2 a 6. Uma situação por story: calçada rachada por raízes, vaso pequeno demais, área que alaga, falta de privacidade, copa na fiação.\n7. Pergunta com enquete: \"O que essas situações têm em comum?\"\n8. Resposta com explicação: \"A falta de planejamento paisagístico. O jardim não começa depois da obra pronta...\""
+     "x": "1. Abertura em vídeo: \"Vou começar mostrando um pouquinho das situações que são bem comuns de aparecer pra mim.\"\n2 a 6. Uma situação por story: calçada rachada por raízes, vaso pequeno demais, área que alaga, falta de privacidade, copa na fiação.\n7. Pergunta com enquete: \"O que essas situações têm em comum?\"\n8. Resposta com explicação (16 s): \"O que essas situações têm em comum? A falta de planejamento paisagístico. O jardim não começa depois da obra pronta. A gente precisa planejar antes da obra, porque senão a gente tem muito retrabalho. Às vezes precisa quebrar a calçada, quebrar a parede para colocar iluminação.\""
     },
     {
      "t": "Figurinha (manual)",
@@ -1712,7 +1712,7 @@
      "videos/criativo-69-seq-05.jpg",
      "videos/criativo-69-seq-06.jpg",
      "videos/criativo-69-enquete-pergunta-v2.mp4",
-     "videos/criativo-69-enquete-resposta-v2.mp4"
+     "videos/criativo-69-enquete-resposta-v3.mp4"
     ]
    },
    "pagina": "43e851988c4e81c580abcbf009c6acbb"
