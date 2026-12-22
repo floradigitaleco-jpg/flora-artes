@@ -969,6 +969,54 @@
     "arquivo": "videos/c90-qual-tipo-de-sol.mp4",
     "poster": "img/c90-poster.jpg"
    }
+  },
+  {
+   "id": "c48",
+   "pagina": "3ab85198-8c4e-80ff-b453-d4f2e759a8f7",
+   "etapa": "criativo",
+   "numero": 48,
+   "titulo": "Vocês fazem apenas o projeto ou também executam?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "Se você tem vontade de fazer um projeto de paisagismo, mas está pensando: \"Depois vou ter que correr atrás de tudo sozinho\".\n\nEssa é uma preocupação muito comum, e ela faz muita gente adiar o sonho de transformar o jardim.\n\nAqui você pode contratar somente o projeto. Depois, fica livre para executar com um profissional da sua preferência. Mas, se desejar, a nossa equipe vai realizar a implantação do projeto que desenvolvemos. Assim conseguimos acompanhar cada detalhe, tudo exatamente como planejamos.\n\nSe essa também é uma dúvida sua, me chama no WhatsApp. Vou explicar como funciona esse processo."
+    },
+    {
+     "t": "Legenda",
+     "x": "Fazemos só o projeto ou também a implantação? Essa é uma dúvida muito comum. 🌿\n\nTu pode contratar somente o projeto de paisagismo e executar com um profissional da tua preferência.\n\nMas, se desejar, a nossa equipe realiza a implantação do projeto que desenvolvemos. Assim, acompanhamos cada detalhe para que o jardim fique como foi planejado.\n\nO mais importante é ter liberdade para escolher o que faz mais sentido para a tua realidade.\n\nQuer entender como funciona esse processo? Fala comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c48-projeto-ou-execucao.mp4",
+    "poster": "img/c48-poster.jpg"
+   }
+  },
+  {
+   "id": "c50",
+   "pagina": "3ab85198-8c4e-8044-8ac9-e3768e851b1e",
+   "etapa": "criativo",
+   "numero": 50,
+   "titulo": "Você atende outras cidades?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Converter",
+   "blocos": [
+    {
+     "t": "Roteiro",
+     "x": "Se você acompanha meu trabalho, mas ainda não entendeu qual a minha localização, eu resido em Sapiranga.\n\nSei que muita gente deixa de entrar em contato por acreditar que estou muito longe, mas desenvolvo projetos para outras regiões, cidades como Porto Alegre, Serra e Litoral.\n\nSe você mora dentro desse raio de atendimento, vale a pena conversarmos. Às vezes, a distância que você imagina nem existe.\n\nMe chama no WhatsApp pelo link da bio e me conta de qual cidade você é. Vamos conversar sobre o seu projeto."
+    },
+    {
+     "t": "Legenda",
+     "x": "Recebo muitas mensagens perguntando se eu atendo só Sapiranga. A resposta é não. 🌿\n\nResido em Sapiranga e também desenvolvo projetos de paisagismo para outras regiões, como Porto Alegre, Serra e Litoral, sempre avaliando a melhor forma de acompanhar cada etapa do trabalho.\n\nSe tu mora dentro desse raio de atendimento e sonha em transformar o teu jardim, vale a pena a gente conversar. Às vezes, a distância que tu imagina nem existe.\n\nMe conta de qual cidade tu é. Fala comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom #PaisagismoPortoAlegre #PaisagismoSerraGaucha #PaisagismoLitoralGaucho"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c50-outras-cidades.mp4",
+    "poster": "img/c50-poster.jpg"
+   }
   }
  ]
 }
