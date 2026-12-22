@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-21",
+ "atualizadoEm": "2026-12-22",
  "itens": [
   {
    "id": "ideia-19",
@@ -1644,6 +1644,146 @@
     "poster": "videos/criativo-66-imagine.jpg"
    },
    "pagina": "43d851988c4e81d9801bff8cff927a12"
+  },
+  {
+   "id": "criativo-67",
+   "etapa": "criativo",
+   "numero": 67,
+   "titulo": "[Selfie] Quem nunca viu uma calçada rachada?",
+   "formato": "Reels [Selfie]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Calçada rachada por raiz, vaso que não comporta a planta, grama que virou barro, área que alaga, piscina sempre cheia de folhas, falta de privacidade, palmeira rente à casa, corredor sem espaço, árvore na fiação.\n\nQuem nunca viu uma dessas? Todas têm a mesma origem: a falta de planejamento paisagístico.\n\nCom projeto, cada escolha considera o crescimento das plantas, o caminho da água, a circulação e o jeito que a família usa o espaço. Assim esses problemas nem chegam a aparecer.\n\nQual dessas você já viu de perto? Me conta aqui nos comentários.\n\n#paisagismo #planejamentopaisagistico #espacoexterno #projetopaisagistico #paisagismoflorianopolis #crkpaisagismo"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-67-situacoes.mp4",
+    "poster": "videos/criativo-67-situacoes.jpg"
+   },
+   "pagina": "43e851988c4e81278a7fdf825554e8dc"
+  },
+  {
+   "id": "criativo-68",
+   "etapa": "criativo",
+   "numero": 68,
+   "titulo": "[Selfie] Planejar vai muito além do bonito",
+   "formato": "Reels [Selfie]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Planejar o espaço externo vai muito além de deixar bonito. Ele precisa funcionar e combinar com a rotina de quem vive ali: por onde a família circula, onde as crianças brincam, onde o pet fica, como o sol e a luz se comportam ao longo do dia.\n\nBonito é consequência de um espaço bem pensado.\n\nQuer um espaço externo que funcione para a sua rotina? Clique na bio e fale comigo.\n\n#paisagismo #planejamentopaisagistico #espacoexterno #projetopaisagistico #paisagismoflorianopolis #crkpaisagismo"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-68-alem-do-bonito.mp4",
+    "poster": "videos/criativo-68-alem-do-bonito.jpg"
+   },
+   "pagina": "43e851988c4e815c8288dc01f5abc892"
+  },
+  {
+   "id": "criativo-69",
+   "etapa": "criativo",
+   "numero": 69,
+   "titulo": "[Enquete] O que essas situações têm em comum? (dia 1: pergunta)",
+   "formato": "Stories [Enquete]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Story dia 1 (pergunta)",
+     "x": "Figurinha (manual): Quiz — \"O que essas situações têm em comum?\" Opções: Falta de manutenção · Falta de planejamento paisagístico (correta) · Plantas erradas."
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-69-enquete-pergunta.mp4",
+    "poster": "videos/criativo-69-enquete-pergunta.jpg"
+   },
+   "pagina": "43e851988c4e81c580abcbf009c6acbb"
+  },
+  {
+   "id": "criativo-69-resposta",
+   "etapa": "criativo",
+   "numero": 69,
+   "titulo": "[Enquete] O que essas situações têm em comum? (dia 2: resposta)",
+   "formato": "Stories [Resposta]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Story dia 2 (resposta)",
+     "x": "Vídeo da resposta + texto: \"Quem acertou? Com projeto, essas situações nem chegam a aparecer.\""
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-69-enquete-resposta.mp4",
+    "poster": "videos/criativo-69-enquete-resposta.jpg"
+   },
+   "pagina": "43e851988c4e81c580abcbf009c6acbb"
+  },
+  {
+   "id": "criativo-70",
+   "etapa": "criativo",
+   "numero": 70,
+   "titulo": "[Frase] Um espaço bem planejado transforma a maneira como a gente vive",
+   "formato": "Stories [Frase]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Story",
+     "x": "Sem figurinha. Texto já está no vídeo."
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-70-frase.mp4",
+    "poster": "videos/criativo-70-frase.jpg"
+   },
+   "pagina": "43e851988c4e8151989ae993ff220b7d"
+  },
+  {
+   "id": "criativo-71",
+   "etapa": "criativo",
+   "numero": 71,
+   "titulo": "[Selfie] Prazer, eu sou a Camila",
+   "formato": "Stories [Selfie]",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Story",
+     "x": "Salvar no destaque \"Sobre\". Figurinha (manual): Link — \"Fale comigo\" para o WhatsApp."
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-71-sobre.mp4",
+    "poster": "videos/criativo-71-sobre.jpg"
+   },
+   "pagina": "43e851988c4e816faab9e5e8e5336bbb"
+  },
+  {
+   "id": "criativo-72",
+   "etapa": "criativo",
+   "numero": 72,
+   "titulo": "[Selfie] Para arquitetos: paisagismo desde o início",
+   "formato": "Stories [Selfie]",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Story",
+     "x": "Figurinha (manual): Link — \"Vamos conversar sobre parceria?\" para o WhatsApp."
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-72-arquitetos.mp4",
+    "poster": "videos/criativo-72-arquitetos.jpg"
+   },
+   "pagina": "43e851988c4e81ec8f25cf74e7ebbf0b"
   }
  ]
 }
