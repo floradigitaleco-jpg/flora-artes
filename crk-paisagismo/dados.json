@@ -1764,6 +1764,26 @@
     "poster": "videos/criativo-72-arquitetos.jpg"
    },
    "pagina": "43e851988c4e81ec8f25cf74e7ebbf0b"
+  },
+  {
+   "id": "criativo-73",
+   "etapa": "criativo",
+   "numero": 73,
+   "titulo": "Bastidores do dia de gravação",
+   "formato": "Reels",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Você vê o vídeo pronto. Aqui está tudo o que aconteceu antes dele.\n\nTeve palavra que travou, frase que só saiu depois de muitas tentativas, branco no meio da fala e muita risada. E teve obra, planta chegando e muito assunto bom sobre paisagismo para dividir com você.\n\nVem conteúdo novo por aí.\n\nQual tema você quer ver primeiro? Me conta aqui nos comentários.\n\n#paisagismo #bastidores #espacoexterno #projetopaisagistico #paisagismoflorianopolis #crkpaisagismo"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/criativo-73-bastidores-gravacao.mp4",
+    "poster": "videos/criativo-73-bastidores-gravacao.jpg"
+   },
+   "pagina": "43e851988c4e81b8aee7da39a9c50706"
   }
  ]
 }
