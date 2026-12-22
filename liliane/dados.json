@@ -1017,6 +1017,63 @@
     "arquivo": "videos/c50-outras-cidades.mp4",
     "poster": "img/c50-poster.jpg"
    }
+  },
+  {
+   "id": "c91",
+   "pagina": "43885198-8c4e-8002-8fd7-e3e595f0fdbb",
+   "etapa": "criativo",
+   "numero": 91,
+   "titulo": "Tipos de sol: meia-sombra",
+   "formato": "Reels [Selfie]",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Meia-sombra ou sol pleno: qual é o caso do teu espaço? 🌿\n\nAs plantas de meia-sombra e de sombra costumam ter a folha mais escura. Na natureza, elas vivem na sombra e, por isso, podem se adaptar também dentro de casa.\n\nFilodendro, pacová, zamioculca e costela-de-adão são bons exemplos.\n\nQuer conversar sobre o teu espaço? Fala comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c91-meia-sombra.mp4",
+    "poster": "img/c91-poster.jpg"
+   }
+  },
+  {
+   "id": "c92",
+   "pagina": "43885198-8c4e-806d-89ca-f9dad38bc3f9",
+   "etapa": "criativo",
+   "numero": 92,
+   "titulo": "Tipos de sol: sol pleno",
+   "formato": "Reels [Selfie]",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "O teu jardim recebe sol na maior parte do dia? 🌿\n\nAs plantas de sol pleno costumam trazer mais cor, flor e fruto. E, por ficarem mais expostas, também precisam de mais irrigação. As duas coisas andam juntas.\n\nSol, iluminação e irrigação: é olhando para tudo isso que o projeto de paisagismo fica bonito.\n\nMe conta aqui: como é o sol no teu espaço?\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c92-sol-pleno.mp4",
+    "poster": "img/c92-poster.jpg"
+   }
+  },
+  {
+   "id": "c93",
+   "pagina": "43885198-8c4e-80f8-b12e-fec014fb3853",
+   "etapa": "criativo",
+   "numero": 93,
+   "titulo": "Tipos de sol: plantas de sol pleno",
+   "formato": "Reels [Selfie]",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Quais plantas gostam de sol pleno? 🌿\n\nEntre as flores, moreia, agapanto e lavanda. Entre as frutíferas, pitanga, araçá, laranja e bergamota, que precisam do sol para o fruto ficar mais doce.\n\nE quanto mais sol, mais água a planta vai pedir.\n\nQual dessas tu teria no teu jardim?\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+    }
+   ],
+   "midia": {
+    "tipo": "video",
+    "arquivo": "videos/c93-plantas-sol-pleno.mp4",
+    "poster": "img/c93-poster.jpg"
+   }
   }
  ]
 }
