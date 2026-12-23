@@ -1,6 +1,6 @@
 {
  "cliente": "Liliane Amarante",
- "atualizadoEm": "2026-12-22",
+ "atualizadoEm": "2026-12-23",
  "itens": [
   {
    "id": "i14-v2",
@@ -260,6 +260,33 @@
     }
    ],
    "pagina": "42a85198-8c4e-81fa-a572-cceb1c087ea4"
+  },
+  {
+   "id": "i94",
+   "etapa": "ideia",
+   "numero": 94,
+   "titulo": "Por que eu uso: Palmeira Fênix",
+   "formato": "Carrossel",
+   "funcao": "Qualificar",
+   "blocos": [
+    {
+     "t": "Dor da persona",
+     "x": "quem vê uma palmeira bonita na entrada de uma casa, mas não entende por que ela está ali nem se faria sentido no próprio jardim."
+    },
+    {
+     "t": "Função e por quê",
+     "x": "Qualificar. O formato exclusivo \"Por que eu uso\" mostra o critério da Liliane por trás da escolha: o que a planta resolve no projeto, e não só a beleza dela."
+    },
+    {
+     "t": "Por que abordar",
+     "x": "a palmeira fênix já aparece nos projetos dela como ponto focal do acesso principal, trazendo verticalidade e equilíbrio, e ainda não virou conteúdo do formato."
+    },
+    {
+     "t": "Gancho",
+     "x": "\"Por que eu escolho a palmeira fênix para valorizar uma entrada?\""
+    }
+   ],
+   "pagina": "43885198-8c4e-80af-a2e9-ea9e434c02cb"
   },
   {
    "id": "r12",
@@ -952,9 +979,9 @@
    }
   },
   {
-   "id": "c90",
+   "id": "a90",
    "pagina": "43885198-8c4e-8036-ab35-d8bcf63790d1",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 90,
    "titulo": "Qual tipo de sol",
    "formato": "Reels [Selfie]",
@@ -971,7 +998,7 @@
    }
   },
   {
-   "id": "c48",
+   "id": "c48-v2",
    "pagina": "3ab85198-8c4e-80ff-b453-d4f2e759a8f7",
    "etapa": "criativo",
    "numero": 48,
@@ -985,7 +1012,7 @@
     },
     {
      "t": "Legenda",
-     "x": "Fazemos só o projeto ou também a implantação? Essa é uma dúvida muito comum. 🌿\n\nTu pode contratar somente o projeto de paisagismo e executar com um profissional da tua preferência.\n\nMas, se desejar, a nossa equipe realiza a implantação do projeto que desenvolvemos. Assim, acompanhamos cada detalhe para que o jardim fique como foi planejado.\n\nO mais importante é ter liberdade para escolher o que faz mais sentido para a tua realidade.\n\nQuer entender como funciona esse processo? Fala comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
+     "x": "Fazemos só o projeto ou também a implantação? Essa é uma dúvida muito comum. 🌿\n\nVocê pode contratar somente o projeto de paisagismo e executar com um profissional da sua preferência.\n\nMas, se desejar, a nossa equipe realiza a implantação do projeto que desenvolvemos. Assim, acompanhamos cada detalhe para que o jardim fique como foi planejado.\n\nE um ponto importante: não executamos projetos de outros profissionais, porque a nossa equipe atende somente à demanda dos nossos próprios projetos.\n\nQuer entender como funciona esse processo? Fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom"
     }
    ],
    "midia": {
@@ -995,7 +1022,7 @@
    }
   },
   {
-   "id": "c50",
+   "id": "c50-v2",
    "pagina": "3ab85198-8c4e-8044-8ac9-e3768e851b1e",
    "etapa": "criativo",
    "numero": 50,
@@ -1009,7 +1036,7 @@
     },
     {
      "t": "Legenda",
-     "x": "Recebo muitas mensagens perguntando se eu atendo só Sapiranga. A resposta é não. 🌿\n\nResido em Sapiranga e também desenvolvo projetos de paisagismo para outras regiões, como Porto Alegre, Serra e Litoral, sempre avaliando a melhor forma de acompanhar cada etapa do trabalho.\n\nSe tu mora dentro desse raio de atendimento e sonha em transformar o teu jardim, vale a pena a gente conversar. Às vezes, a distância que tu imagina nem existe.\n\nMe conta de qual cidade tu é. Fala comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom #PaisagismoPortoAlegre #PaisagismoSerraGaucha #PaisagismoLitoralGaucho"
+     "x": "Recebo muitas mensagens perguntando se eu atendo só Sapiranga. A resposta é não. 🌿\n\nResido em Sapiranga e também desenvolvo projetos de paisagismo para outras regiões, como Porto Alegre, Serra e Litoral, sempre avaliando a melhor forma de acompanhar cada etapa do trabalho.\n\nSe você mora dentro desse raio de atendimento e sonha em transformar o seu jardim, vale a pena conversarmos. Às vezes, a distância que você imagina nem existe.\n\nMe conta de qual cidade você é. Fale comigo pelo WhatsApp. Link na bio.\n\n#ProjetoDePaisagismo #PaisagismoResidencial #PaisagismoSapiranga #PaisagismoNovoHamburgo #PaisagismoCampoBom #PaisagismoPortoAlegre #PaisagismoSerraGaucha #PaisagismoLitoralGaucho"
     }
    ],
    "midia": {
@@ -1019,9 +1046,9 @@
    }
   },
   {
-   "id": "c91",
+   "id": "a91",
    "pagina": "43885198-8c4e-8002-8fd7-e3e595f0fdbb",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 91,
    "titulo": "Tipos de sol: meia-sombra",
    "formato": "Reels [Selfie]",
@@ -1038,9 +1065,9 @@
    }
   },
   {
-   "id": "c92",
+   "id": "a92",
    "pagina": "43885198-8c4e-806d-89ca-f9dad38bc3f9",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 92,
    "titulo": "Tipos de sol: sol pleno",
    "formato": "Reels [Selfie]",
@@ -1057,9 +1084,9 @@
    }
   },
   {
-   "id": "c93",
+   "id": "a93",
    "pagina": "43885198-8c4e-80f8-b12e-fec014fb3853",
-   "etapa": "criativo",
+   "etapa": "aprovado",
    "numero": 93,
    "titulo": "Tipos de sol: plantas de sol pleno",
    "formato": "Reels [Selfie]",
