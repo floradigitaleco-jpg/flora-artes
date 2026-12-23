@@ -283,7 +283,7 @@
    "prioridade": "média"
   },
   {
-   "id": "roteiro-74",
+   "id": "roteiro-74-v2",
    "etapa": "roteiro",
    "numero": 74,
    "titulo": "Quatro coisas que eu desejo para a sua casa neste Natal",
@@ -291,12 +291,24 @@
    "funcao": "Atrair",
    "blocos": [
     {
-     "t": "Para postar em 25/12: o que precisamos de você",
-     "x": "**1. Uma foto sua de Natal para a capa,** da infância ou de anos anteriores. Conte o ano, o lugar e quem aparece nela.\n**2. A frase da capa:** escreva A ou B na observação.\n**3. A legenda está em primeira pessoa.** Ajuste o que não soar como você."
+     "t": "Para postar em 25/12: falta escolher a legenda",
+     "x": "O roteiro e a capa A já estão aprovados por você.\n**1. Legenda nova:** escreva 1, 2 ou 3 na observação.\n**2. Foto da capa:** mande para a Domi uma foto sua de Natal, com o ano, o lugar e quem aparece nela."
+    },
+    {
+     "t": "Legenda · opção 1",
+     "x": "Este ano eu quis desejar feliz Natal com coisas simples, que cabem em qualquer casa.\nSe alguma delas fez você pensar em alguém, manda este post para essa pessoa.\nE me conta aqui nos comentários: o que você deseja neste Natal?"
+    },
+    {
+     "t": "Legenda · opção 2",
+     "x": "Nenhum desses desejos precisa de embrulho.\nQual deles você quer para a sua casa? E o que mais você deseja neste Natal? Me conta aqui nos comentários."
+    },
+    {
+     "t": "Legenda · opção 3",
+     "x": "Obrigada por ter me acompanhado por aqui este ano.\nDesejo um Natal tranquilo para você e para quem estiver na sua casa.\nE você, o que deseja neste Natal? Me conta aqui nos comentários."
     },
     {
      "t": "Slide 1 · Capa",
-     "x": "**Opção A:** “Quatro coisas que eu desejo para a sua casa neste Natal”\n**Opção B:** “Este ano, meus desejos de Natal são bem específicos”\nImagem: a sua foto de um Natal antigo, com a textura original e sem filtro pesado."
+     "x": "“Quatro coisas que eu desejo para a sua casa neste Natal”\nImagem: a sua foto de um Natal antigo, com a textura original e sem filtro pesado."
     },
     {
      "t": "Slide 2 · Presença",
@@ -317,10 +329,6 @@
     {
      "t": "Slide 6 · Fechamento",
      "x": "“Feliz Natal.”\nCamila Koerich\nCRK Paisagismo\nImagem: fundo bege da marca, com bastante espaço vazio e logo pequena embaixo."
-    },
-    {
-     "t": "Legenda",
-     "x": "Quando penso em um espaço externo, penso primeiro em quem vai estar nele. No Natal, isso fica ainda mais claro para mim.\nQue a sua casa tenha, nestes dias, o que você mais precisa: gente por perto, silêncio ou um pouco dos dois.\nE você, o que deseja neste Natal? Me conta aqui nos comentários."
     }
    ],
    "pagina": "43f851988c4e818cb531e3d4087fdd02",
