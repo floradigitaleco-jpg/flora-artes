@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-22",
+ "atualizadoEm": "2026-12-23",
  "itens": [
   {
    "id": "ideia-19",
@@ -281,6 +281,51 @@
    ],
    "pagina": "42c851988c4e818a9bb4c56a1a12d14f",
    "prioridade": "média"
+  },
+  {
+   "id": "roteiro-74",
+   "etapa": "roteiro",
+   "numero": 74,
+   "titulo": "Quatro coisas que eu desejo para a sua casa neste Natal",
+   "formato": "Carrossel",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Para postar em 25/12: o que precisamos de você",
+     "x": "**1. Uma foto sua de Natal para a capa,** da infância ou de anos anteriores. Conte o ano, o lugar e quem aparece nela.\n**2. A frase da capa:** escreva A ou B na observação.\n**3. A legenda está em primeira pessoa.** Ajuste o que não soar como você."
+    },
+    {
+     "t": "Slide 1 · Capa",
+     "x": "**Opção A:** “Quatro coisas que eu desejo para a sua casa neste Natal”\n**Opção B:** “Este ano, meus desejos de Natal são bem específicos”\nImagem: a sua foto de um Natal antigo, com a textura original e sem filtro pesado."
+    },
+    {
+     "t": "Slide 2 · Presença",
+     "x": "“Que a conversa passe da mesa para a varanda, e que ninguém lembre de procurar o celular.”\nImagem: varanda ou área de convivência de um projeto real, com mesa ou cadeiras em uso e luz quente de fim de tarde ou noite."
+    },
+    {
+     "t": "Slide 3 · Descanso",
+     "x": "“Que você ache a melhor sombra da casa e fique ali sem planejar nada. Nem a próxima reforma.”\nImagem: poltrona, rede ou banco na sombra de uma árvore ou pergolado, com a luz passando pelas folhas."
+    },
+    {
+     "t": "Slide 4 · Memória",
+     "x": "“Que uma planta lembre você de alguém, e que dê tempo de contar essa história para quem estiver perto.”\nImagem: detalhe próximo de folha ou flor, de preferência com uma mão tocando, com luz suave."
+    },
+    {
+     "t": "Slide 5 · O que cresce com o tempo",
+     "x": "“Que você tenha calma com o que plantou este ano. Nem tudo que está crescendo já aparece.”\nImagem: muda recém-plantada, broto novo ou terra em volta de uma planta jovem, vista de perto."
+    },
+    {
+     "t": "Slide 6 · Fechamento",
+     "x": "“Feliz Natal.”\nCamila Koerich\nCRK Paisagismo\nImagem: fundo bege da marca, com bastante espaço vazio e logo pequena embaixo."
+    },
+    {
+     "t": "Legenda",
+     "x": "Quando penso em um espaço externo, penso primeiro em quem vai estar nele. No Natal, isso fica ainda mais claro para mim.\nQue a sua casa tenha, nestes dias, o que você mais precisa: gente por perto, silêncio ou um pouco dos dois.\nE você, o que deseja neste Natal? Me conta aqui nos comentários."
+    }
+   ],
+   "pagina": "43f851988c4e818cb531e3d4087fdd02",
+   "prioridade": "altissima",
+   "ordem": 0
   },
   {
    "id": "roteiro-14",
