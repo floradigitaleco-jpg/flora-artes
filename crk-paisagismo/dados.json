@@ -283,59 +283,6 @@
    "prioridade": "média"
   },
   {
-   "id": "roteiro-74-v2",
-   "etapa": "roteiro",
-   "numero": 74,
-   "titulo": "Quatro coisas que eu desejo para a sua casa neste Natal",
-   "formato": "Carrossel",
-   "funcao": "Atrair",
-   "blocos": [
-    {
-     "t": "Para postar em 25/12: falta escolher a legenda",
-     "x": "O roteiro e a capa A já estão aprovados por você.\n**1. Legenda nova:** escreva 1, 2 ou 3 na observação.\n**2. Foto da capa:** mande para a Domi uma foto sua de Natal, com o ano, o lugar e quem aparece nela."
-    },
-    {
-     "t": "Legenda · opção 1",
-     "x": "Este ano eu quis desejar feliz Natal com coisas simples, que cabem em qualquer casa.\nSe alguma delas fez você pensar em alguém, manda este post para essa pessoa.\nE me conta aqui nos comentários: o que você deseja neste Natal?"
-    },
-    {
-     "t": "Legenda · opção 2",
-     "x": "Nenhum desses desejos precisa de embrulho.\nQual deles você quer para a sua casa? E o que mais você deseja neste Natal? Me conta aqui nos comentários."
-    },
-    {
-     "t": "Legenda · opção 3",
-     "x": "Obrigada por ter me acompanhado por aqui este ano.\nDesejo um Natal tranquilo para você e para quem estiver na sua casa.\nE você, o que deseja neste Natal? Me conta aqui nos comentários."
-    },
-    {
-     "t": "Slide 1 · Capa",
-     "x": "“Quatro coisas que eu desejo para a sua casa neste Natal”\nImagem: a sua foto de um Natal antigo, com a textura original e sem filtro pesado."
-    },
-    {
-     "t": "Slide 2 · Presença",
-     "x": "“Que a conversa passe da mesa para a varanda, e que ninguém lembre de procurar o celular.”\nImagem: varanda ou área de convivência de um projeto real, com mesa ou cadeiras em uso e luz quente de fim de tarde ou noite."
-    },
-    {
-     "t": "Slide 3 · Descanso",
-     "x": "“Que você ache a melhor sombra da casa e fique ali sem planejar nada. Nem a próxima reforma.”\nImagem: poltrona, rede ou banco na sombra de uma árvore ou pergolado, com a luz passando pelas folhas."
-    },
-    {
-     "t": "Slide 4 · Memória",
-     "x": "“Que uma planta lembre você de alguém, e que dê tempo de contar essa história para quem estiver perto.”\nImagem: detalhe próximo de folha ou flor, de preferência com uma mão tocando, com luz suave."
-    },
-    {
-     "t": "Slide 5 · O que cresce com o tempo",
-     "x": "“Que você tenha calma com o que plantou este ano. Nem tudo que está crescendo já aparece.”\nImagem: muda recém-plantada, broto novo ou terra em volta de uma planta jovem, vista de perto."
-    },
-    {
-     "t": "Slide 6 · Fechamento",
-     "x": "“Feliz Natal.”\nCamila Koerich\nCRK Paisagismo\nImagem: fundo bege da marca, com bastante espaço vazio e logo pequena embaixo."
-    }
-   ],
-   "pagina": "43f851988c4e818cb531e3d4087fdd02",
-   "prioridade": "altissima",
-   "ordem": 0
-  },
-  {
    "id": "roteiro-14",
    "etapa": "roteiro",
    "numero": 14,
@@ -1610,6 +1557,36 @@
    "pastaMaterial": "",
    "pagina": "438851988c4e81c891baf4f12568fa81",
    "prioridade": "altissima"
+  },
+  {
+   "id": "criativo-74",
+   "etapa": "criativo",
+   "numero": 74,
+   "titulo": "4 coisas que eu desejo para a sua casa neste Natal",
+   "formato": "Carrossel",
+   "funcao": "Atrair",
+   "blocos": [
+    {
+     "t": "Legenda",
+     "x": "Neste Natal, quero te desejar algo diferente dos outros anos.\nQue você tenha tempo para uma conversa sem pressa.\nQue tenha, no seu espaço, uma sombra boa para descansar.\nQue venham boas lembranças, e alguém por perto para ouvir as histórias.\nE que você tenha calma com o que ainda está crescendo.\nE você, o que deseja neste Natal? Me conta aqui nos comentários."
+    }
+   ],
+   "midia": {
+    "tipo": "carrossel",
+    "arquivos": [
+     "criativos/i74-1.jpg",
+     "criativos/i74-2.jpg",
+     "criativos/i74-3.jpg",
+     "criativos/i74-4.jpg",
+     "criativos/i74-5.jpg",
+     "criativos/i74-6.jpg",
+     "criativos/i74-7.jpg",
+     "criativos/i74-8.jpg",
+     "criativos/i74-9.jpg"
+    ]
+   },
+   "pagina": "43f851988c4e818cb531e3d4087fdd02",
+   "ordem": 0
   },
   {
    "id": "criativo-20",
