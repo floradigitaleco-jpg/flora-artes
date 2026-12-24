@@ -1,6 +1,6 @@
 {
  "cliente": "CRK Paisagismo",
- "atualizadoEm": "2026-12-23",
+ "atualizadoEm": "2026-12-24",
  "itens": [
   {
    "id": "ideia-19",
@@ -1559,7 +1559,7 @@
    "prioridade": "altissima"
   },
   {
-   "id": "criativo-74",
+   "id": "criativo-74-v2",
    "etapa": "criativo",
    "numero": 74,
    "titulo": "4 coisas que eu desejo para a sua casa neste Natal",
@@ -1574,15 +1574,15 @@
    "midia": {
     "tipo": "carrossel",
     "arquivos": [
-     "criativos/i74-1.jpg",
-     "criativos/i74-2.jpg",
-     "criativos/i74-3.jpg",
-     "criativos/i74-4.jpg",
-     "criativos/i74-5.jpg",
-     "criativos/i74-6.jpg",
-     "criativos/i74-7.jpg",
-     "criativos/i74-8.jpg",
-     "criativos/i74-9.jpg"
+     "criativos/i74v2-1.jpg",
+     "criativos/i74v2-2.jpg",
+     "criativos/i74v2-3.jpg",
+     "criativos/i74v2-4.jpg",
+     "criativos/i74v2-5.jpg",
+     "criativos/i74v2-6.jpg",
+     "criativos/i74v2-7.jpg",
+     "criativos/i74v2-8.jpg",
+     "criativos/i74v2-9.jpg"
     ]
    },
    "pagina": "43f851988c4e818cb531e3d4087fdd02",
